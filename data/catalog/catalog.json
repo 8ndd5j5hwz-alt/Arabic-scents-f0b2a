@@ -1,0 +1,7305 @@
+{
+ "brands": [
+  {
+   "slug": "assaf",
+   "nameEn": "Assaf",
+   "nameAr": "عساف",
+   "website": "https://assaf.ae"
+  },
+  {
+   "slug": "laverne",
+   "nameEn": "Laverne",
+   "nameAr": "لافيرن",
+   "website": "https://laverne.com"
+  },
+  {
+   "slug": "ibraq",
+   "nameEn": "Ibraq",
+   "nameAr": "إبراق",
+   "website": "https://saudi.ibraqperfumes.com"
+  },
+  {
+   "slug": "almajed-oud",
+   "nameEn": "Almajed Oud",
+   "nameAr": "الماجد للعود",
+   "website": "https://sa.almajed4oud.com"
+  }
+ ],
+ "products": [
+  {
+   "number": 1,
+   "brand": "assaf",
+   "nameEn": "Wild Colt",
+   "nameAr": "وايلد كولت",
+   "sourceNameEn": "WILD COLT",
+   "sourceNameAr": "وايلد كولت",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Wild Colt opens sharp and smoky, vetiver and incense up front, before a warm oud heart gives it real weight. It dries down to davana and leather that stay close to the skin for hours. Unisex, and best on evenings and in cold weather.",
+   "descriptionAr": "يفتح وايلد كولت على نجيل الهند الحاد والبخور الجاف، ثم يظهر قلب عود دافئ يعطي العطر ثقله الشرقي، وينتهي على دافانا وليذر يبقيان ملتصقين بالجلد ساعات. عطر للجنسين، لمن يحب الحضور الغامق في المساء والشتاء.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Vetiver",
+      "Oud",
+      "Incense",
+      "Davana",
+      "Leather"
+     ],
+     [
+      "نجيل الهند",
+      "العود",
+      "البخور",
+      "دافانا",
+      "الليذر"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "001_01.png",
+     "folder": "perfume-assets/001",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/wild-colt-200-ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 2,
+   "brand": "assaf",
+   "nameEn": "Miss Gris",
+   "nameAr": "مس قريس",
+   "sourceNameEn": "Miss Gris",
+   "sourceNameAr": "مس قريس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Miss Gris opens on pear, peach and bergamot, moves into tuberose, jasmine and orchid, and settles on white musk, amber and vanilla. A soft fruity-floral musk for women, close to the skin, for daytime and daily wear.",
+   "descriptionAr": "مس قريس يفتح بالكمثرى والخوخ والبرغموت، ثم قلب من الفل والياسمين والأوركيد، وينتهي على مسك أبيض وعنبر وفانيليا. عطر نسائي فاكهي زهري مسكي، ناعم وقريب من البشرة، يناسب النهار والاستخدام اليومي.",
+   "notes": {
+    "top": [
+     [
+      "Pear",
+      "Peach",
+      "Bergamot"
+     ],
+     [
+      "كمثرى",
+      "خوخ",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Tuberose",
+      "Jasmine",
+      "Orchid"
+     ],
+     [
+      "فل",
+      "ياسمين",
+      "أوركيد"
+     ]
+    ],
+    "base": [
+     [
+      "White Musk",
+      "Amber",
+      "Vanilla"
+     ],
+     [
+      "مسك أبيض",
+      "عنبر",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "002_01.jpg",
+     "folder": "perfume-assets/002",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/miss-gris-1",
+   "imageSource": "official brand site",
+   "notesSource": "scentssaudi.com listing",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": "الصور من صفحة عساف الرسمية، والنوتات من صفحة الموزع scentssaudi.com لأن الصفحة الرسمية مش منزّلة هرم عطري."
+  },
+  {
+   "number": 3,
+   "brand": "assaf",
+   "nameEn": "Gris Erik",
+   "nameAr": "قريس اريك",
+   "sourceNameEn": "GRIS ERIK 200 ML",
+   "sourceNameAr": "قريس اريك",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 200,
+   "descriptionEn": "Gris Erik is woody to its bones. Bergamot and rose open it, patchouli and oakmoss fill the middle with a damp warmth, and it lands on creamy sandalwood, amber and cedar. Unisex, and an easy choice for anyone who wants a quiet woody scent for day or night.",
+   "descriptionAr": "قريس إريك عطر خشبي بامتياز: يفتح بالبرغموت والورد ثم يملأ الباتشولي وطحلب البلوط منتصفه بدفء رطب، وتستقر الرائحة على صندل كريمي وعنبر وأرز. يناسب الجنسين، ويصلح لمن يريد عطراً خشبياً هادئاً للنهار والليل.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Sandalwood",
+      "Amber",
+      "Cedar",
+      "Bergamot",
+      "Patchouli",
+      "Oakmoss",
+      "Rose"
+     ],
+     [
+      "صندل",
+      "عنبر",
+      "أرز",
+      "برغموت",
+      "باتشولي",
+      "طحلب البلوط",
+      "ورد"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "003_01.png",
+     "folder": "perfume-assets/003",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/gris-erik-200-ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 4,
+   "brand": "assaf",
+   "nameEn": "Crown Spirit",
+   "nameAr": "كراون سبريت",
+   "sourceNameEn": "CROWN SPIRIT",
+   "sourceNameAr": "كراون سبريت",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Crown Spirit starts sweet and bright, black grape and bergamot over rose, then opens into soft jasmine held up by guaiac wood and patchouli. Amber, cedar and musk close it. A confident women's scent for occasions and evenings.",
+   "descriptionAr": "كراون سبيريت يبدأ بحلاوة العنب الأسود ونضارة البرغموت مع الورد، ثم يتفتح على ياسمين ناعم يسنده خشب الغاياك والباتشولي، وينتهي على عنبر وأرز ومسك. عطر نسائي واثق، مناسب للمناسبات والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Black Grape",
+      "Bergamot",
+      "Rose"
+     ],
+     [
+      "عنب أسود",
+      "برغموت",
+      "ورد"
+     ]
+    ],
+    "heart": [
+     [
+      "Guaiac Wood",
+      "Jasmine",
+      "Patchouli"
+     ],
+     [
+      "غاياك",
+      "ياسمين",
+      "باتشولي"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Cedar",
+      "Musk"
+     ],
+     [
+      "عنبر",
+      "أرز",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "004_01.jpg",
+     "folder": "perfume-assets/004",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/crown-spirit",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 5,
+   "brand": "assaf",
+   "nameEn": "Miss Sakura",
+   "nameAr": "مس ساكورا",
+   "sourceNameEn": "Miss Sakura - 100 ML",
+   "sourceNameAr": "مس ساكورا",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Miss Sakura is a spring greeting. A light cherry blossom opening gives way to soft jasmine, and everything settles on quiet white musk. A delicate women's scent for daytime, for anyone who likes something clean that stays close.",
+   "descriptionAr": "مس ساكورا تحية ربيعية: زهرة الكرز الخفيفة تفتح العطر، ثم يلحق بها ياسمين ناعم، ويستقر كل شيء على مسك أبيض هادئ. عطر نسائي رقيق للنهار، لمن تحب رائحة نظيفة قريبة لا تسبق صاحبتها.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Cherry Blossom",
+      "Jasmine",
+      "Musk"
+     ],
+     [
+      "زهرة الكرز",
+      "ياسمين",
+      "مسك"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "005_01.jpg",
+     "folder": "perfume-assets/005",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/miss-sakura-100-ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 6,
+   "brand": "assaf",
+   "nameEn": "Pink Lady",
+   "nameAr": "بينك ليدي",
+   "sourceNameEn": "EDP PINK LADY 100ML",
+   "sourceNameAr": "بينك ليدي Pink Lady",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Pink Lady is a white floral with a modern edge. Orange blossom and bergamot open it, patchouli and vanilla deepen the heart, and it finishes warm on the skin. Good for every day, for anyone who wants clear femininity without shouting.",
+   "descriptionAr": "بينك ليدي عطر نسائي للأزهار البيضاء: يفتح ببرعم زهرة البرتقال والبرغموت، ثم يتعمق بالباتشولي والفانيليا في قلبه، وينتهي دافئاً على البشرة. مناسب للاستخدام اليومي ولمن يريد أنوثة واضحة بلا مبالغة.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "White Flowers",
+      "Patchouli",
+      "Vanilla",
+      "Orange Bud",
+      "Bergamot"
+     ],
+     [
+      "أزهار بيضاء",
+      "باتشولي",
+      "فانيليا",
+      "برعم البرتقال",
+      "برغموت"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "006_01.png",
+     "folder": "perfume-assets/006",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/edp-pink-lady-100ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 7,
+   "brand": "assaf",
+   "nameEn": "Noble",
+   "nameAr": "نوبل",
+   "sourceNameEn": "NOBLE",
+   "sourceNameAr": "نوبل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Noble opens quietly with iris and jasmine, vanilla takes over the middle with its warmth, and white musk closes with a clean touch. Unisex, made for mornings and understated days, and it holds well on fabric.",
+   "descriptionAr": "نوبل يبدأ بالسوسن والياسمين في افتتاحية هادئة، ثم تتوسط الفانيليا المشهد بدفئها، ويغلق المسك الأبيض الرحلة بلمسة نظيفة. عطر للجنسين يناسب الصباح والإطلالات الهادئة، وثباته جيد على القماش.",
+   "notes": {
+    "top": [
+     [
+      "Iris",
+      "Jasmine"
+     ],
+     [
+      "سوسن",
+      "ياسمين"
+     ]
+    ],
+    "heart": [
+     [
+      "Vanilla"
+     ],
+     [
+      "فانيليا"
+     ]
+    ],
+    "base": [
+     [
+      "White Musk"
+     ],
+     [
+      "مسك أبيض"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "007_01.jpg",
+     "folder": "perfume-assets/007",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/noble-2",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 8,
+   "brand": "assaf",
+   "nameEn": "Feeling",
+   "nameAr": "فيلينق",
+   "sourceNameEn": "FEELING 100ML",
+   "sourceNameAr": "فيلينق",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Feeling opens bright with grapefruit, lychee and rhubarb, then shows a floral heart of Turkish rose and peony, settling on creamy vanilla and musk. A modern women's scent for daytime, for anyone drawn to soft fruity florals.",
+   "descriptionAr": "فيلينق يفتح مشرقاً بالجريب فروت والليتشي والراوند، ثم يكشف قلباً زهرياً من الورد التركي والفاوانيا، ويستقر على فانيليا ومسك كريمي. عطر نسائي عصري للنهار، ولمن تحب رائحة فاكهية زهرية ناعمة.",
+   "notes": {
+    "top": [
+     [
+      "Grapefruit",
+      "Lychee",
+      "Rhubarb"
+     ],
+     [
+      "جريب فروت",
+      "ليتشي",
+      "راوند"
+     ]
+    ],
+    "heart": [
+     [
+      "Turkish Rose",
+      "Peony"
+     ],
+     [
+      "ورد تركي",
+      "فاوانيا"
+     ]
+    ],
+    "base": [
+     [
+      "Vanilla",
+      "Musk"
+     ],
+     [
+      "فانيليا",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "008_01.webp",
+     "folder": "perfume-assets/008",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/edp-feeling-100ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 9,
+   "brand": "assaf",
+   "nameEn": "Frankel Aventus",
+   "nameAr": "فرانكل افنتوس",
+   "sourceNameEn": "FRANKEL AVENTUS",
+   "sourceNameAr": "فرانكل افنتوس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Frankel Aventus opens cool: iris and lemon, then violet and basil with a vetiver edge that keeps it fresh. Amber, vanilla, cedar and musk carry the finish. A summer scent that lasts, for men who want presence without weight.",
+   "descriptionAr": "فرانكل أفنتوس عطر رجالي بارد في افتتاحيته: سوسن ولمون، ثم بنفسج وريحان مع لمسة فيتيفر تمنحه انتعاشاً، وينتهي على عنبر وفانيليا وأرز ومسك. صيفي، ثابت، ويناسب من يريد حضوراً واضحاً دون ثقل.",
+   "notes": {
+    "top": [
+     [
+      "Iris",
+      "Lemon"
+     ],
+     [
+      "سوسن",
+      "ليمون"
+     ]
+    ],
+    "heart": [
+     [
+      "Violet",
+      "Basil",
+      "Vetiver"
+     ],
+     [
+      "بنفسج",
+      "ريحان",
+      "فيتيفر"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Vanilla",
+      "Cedar",
+      "Musk"
+     ],
+     [
+      "عنبر",
+      "فانيليا",
+      "أرز",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "009_01.jpg",
+     "folder": "perfume-assets/009",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/frankel-aventus-200-ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 10,
+   "brand": "assaf",
+   "nameEn": "King Enable",
+   "nameAr": "King Enable",
+   "sourceNameEn": "KING ENABLE - 100 ML",
+   "sourceNameAr": "KING ENABLE - 100 ML",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "King Enable is a men's scent that opens bright and citrusy, turns warm through spices and woods in the middle, and finishes on amber and musk with clear staying power. Made for evenings and occasions, and for anyone who likes modern orientals.",
+   "descriptionAr": "كنق إنيبل عطر رجالي بافتتاحية حمضية مشرقة ثم قلب دافئ من التوابل والأخشاب، وينتهي على عنبر ومسك يمنحان ثباتاً واضحاً. يناسب المساء والمناسبات، ولمن يحب العطور الشرقية الحديثة.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Citrus",
+      "Spices",
+      "Woods",
+      "Amber",
+      "Musk"
+     ],
+     [
+      "حمضيات",
+      "توابل",
+      "أخشاب",
+      "عنبر",
+      "مسك"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "010_01.png",
+     "folder": "perfume-assets/010",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/king-enable-100-ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand description (no published pyramid)",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي KING ENABLE، ولا توجد نوتات منشورة على الصفحة الرسمية."
+  },
+  {
+   "number": 11,
+   "brand": "assaf",
+   "nameEn": "Wild Colt Elixer",
+   "nameAr": "وايلد كولت الكسير",
+   "sourceNameEn": "WILD COLT ELIXER",
+   "sourceNameAr": "وايلد كولت الكسير",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Wild Colt Elixir is the heavier reading of Wild Colt: vetiver and incense first, a warm oud heart, then davana and leather underneath. Unisex, for winter nights, and for anyone who wants a trail that stays in the room.",
+   "descriptionAr": "وايلد كولت إليكسير هو النسخة الأثقل من وايلد كولت: نجيل الهند والبخور في المقدمة، عود دافئ في القلب، ودافانا وليذر في القاعدة. للجنسين، لسهرات الشتاء ولمن يريد أثراً يبقى في المكان.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Vetiver",
+      "Oud",
+      "Incense",
+      "Davana",
+      "Leather"
+     ],
+     [
+      "نجيل الهند",
+      "العود",
+      "البخور",
+      "دافانا",
+      "الليذر"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "011_01.png",
+     "folder": "perfume-assets/011",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/edp-wild-colt-elixer-200ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 12,
+   "brand": "assaf",
+   "nameEn": "Wild Colt Boss",
+   "nameAr": "وايلد كولت بوس",
+   "sourceNameEn": "Wild Colt Boss",
+   "sourceNameAr": "وايلد كولت بوس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Wild Colt Boss opens with bergamot, pink pepper and pineapple, then caramel and cedar come through the heart. It settles on patchouli, vetiver, oakmoss and leather. Sweet and woody at once, a men's scent for cold evenings.",
+   "descriptionAr": "وايلد كولت بوس يفتح بالبرغموت والفلفل الوردي والأناناس، ثم يظهر الكراميل وخشب الأرز في قلبه، ويستقر على باتشولي وفيتيفر وطحلب وجلد. عطر رجالي حلو وخشبي معاً، مناسب للمساء البارد.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Pink Pepper",
+      "Pineapple"
+     ],
+     [
+      "برغموت",
+      "فلفل وردي",
+      "أناناس"
+     ]
+    ],
+    "heart": [
+     [
+      "Caramel",
+      "Cedar"
+     ],
+     [
+      "كراميل",
+      "أرز"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Vetiver",
+      "Moss",
+      "Leather"
+     ],
+     [
+      "باتشولي",
+      "فيتيفر",
+      "طحلب",
+      "جلد"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "012_01.png",
+     "folder": "perfume-assets/012",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/wild-colt-boss",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 13,
+   "brand": "assaf",
+   "nameEn": "Frankel Aventus Black Elixir",
+   "nameAr": "فرانكل افنتوس بلاك الكسير",
+   "sourceNameEn": "FRANKEL AVENTUS BLACK ELIXIR",
+   "sourceNameAr": "فرانكل افنتوس بلاك الكسير",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Black Elixir is the dark version of Frankel Aventus: the same cool iris and lemon opening, but a deeper violet and basil heart, and a heavier, longer amber base of vanilla, cedar and musk. Men's, for evenings.",
+   "descriptionAr": "بلاك إلكسير نسخة داكنة من فرانكل أفنتوس: نفس الافتتاحية الباردة من السوسن والليمون، لكن القلب البنفسجي والريحان يصبحان أعمق، والقاعدة العنبرية بالفانيليا والأرز والمسك أثقل وأطول. رجالي، للمساء.",
+   "notes": {
+    "top": [
+     [
+      "Iris",
+      "Lemon"
+     ],
+     [
+      "سوسن",
+      "ليمون"
+     ]
+    ],
+    "heart": [
+     [
+      "Violet",
+      "Basil"
+     ],
+     [
+      "بنفسج",
+      "ريحان"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Vanilla",
+      "Cedar",
+      "Musk"
+     ],
+     [
+      "عنبر",
+      "فانيليا",
+      "أرز",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "013_01.webp",
+     "folder": "perfume-assets/013",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/edp-frankel-black-elixir-200ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي FRANKEL AVENTUS BLACK ELIXIR؛ لا يوجد صنف منفصل باسم Black Elixir."
+  },
+  {
+   "number": 14,
+   "brand": "assaf",
+   "nameEn": "Arrogate Pink",
+   "nameAr": "اروقيت بينك",
+   "sourceNameEn": "ARROGATE PINK",
+   "sourceNameAr": "اروقيت بينك",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Arrogate Pink starts with orange flower, orange blossom and almond, opens into jasmine, apricot and violet, and finishes on musk and sandalwood. A soft, moderately sweet women's scent for daytime and everyday wear.",
+   "descriptionAr": "أروقيت بينك يبدأ بزهر النارنج وزهر البرتقال واللوز، ثم يتفتح على ياسمين ومشمش وبنفسج، وينتهي على مسك وصندل. عطر نسائي ناعم وحلو باعتدال، يناسب النهار والاستخدام اليومي.",
+   "notes": {
+    "top": [
+     [
+      "Neroli",
+      "Orange Blossom",
+      "Almond"
+     ],
+     [
+      "زهر النارنج",
+      "زهر البرتقال",
+      "لوز"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Apricot",
+      "Violet"
+     ],
+     [
+      "ياسمين",
+      "مشمش",
+      "بنفسج"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Sandalwood"
+     ],
+     [
+      "مسك",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "014_01.png",
+     "folder": "perfume-assets/014",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/arrogate-pink-200ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 15,
+   "brand": "assaf",
+   "nameEn": "Arrogate Comete",
+   "nameAr": "اروقيت كوميت",
+   "sourceNameEn": "ARROGATE COMETE",
+   "sourceNameAr": "اروقيت كوميت",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Arrogate Comete opens on sharp saffron, moves into orange blossom and red rose, and lands on cedar and amber. A modern scent that leans masculine: cool at the start, warm at the end, and unlike what is already on the shelf.",
+   "descriptionAr": "أروقيت كوميت يفتح بالزعفران الحاد، ثم قلب من زهر البرتقال والورد الأحمر، وينتهي على أرز وعنبر. عطر حديث يميل إلى الرجالي، بارد في بدايته ودافئ في نهايته، ويناسب من يريد رائحة مختلفة عن المعتاد.",
+   "notes": {
+    "top": [
+     [
+      "Saffron"
+     ],
+     [
+      "زعفران"
+     ]
+    ],
+    "heart": [
+     [
+      "Orange Blossom",
+      "Red Rose"
+     ],
+     [
+      "زهر البرتقال",
+      "ورد أحمر"
+     ]
+    ],
+    "base": [
+     [
+      "Cedar",
+      "Amber"
+     ],
+     [
+      "أرز",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "015_01.jpg",
+     "folder": "perfume-assets/015",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/edp-arrogate-comete-200ml-copy",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 16,
+   "brand": "assaf",
+   "nameEn": "Arrogate Addict Elixir",
+   "nameAr": "اروقيت ادكت الكسير",
+   "sourceNameEn": "Arrogate Addict Elixir",
+   "sourceNameAr": "اروقيت ادكت الكسير",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Arrogate Addict Elixir opens with bergamot and orange, softens through orange blossom and geranium, and settles on dry amber and tonka. An elegant men's scent that works day or night, and it holds on clothes for hours.",
+   "descriptionAr": "أروقيت أدكت إلكسير يبدأ بالبرغموت والبرتقال، ثم يلين بزهر البرتقال والجيرانيوم، ويستقر على عنبر جاف وحبة التونكا. عطر رجالي أنيق يصلح للنهار والمساء، وثباته على الملابس طويل.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Orange"
+     ],
+     [
+      "برغموت",
+      "برتقال"
+     ]
+    ],
+    "heart": [
+     [
+      "Orange Blossom",
+      "Geranium"
+     ],
+     [
+      "زهر البرتقال",
+      "جيرانيوم"
+     ]
+    ],
+    "base": [
+     [
+      "Dry Amber",
+      "Tonka"
+     ],
+     [
+      "عنبر جاف",
+      "تونكا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "016_01.png",
+     "folder": "perfume-assets/016",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/arrogate-addict-elixir",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي Arrogate Addict Elixir."
+  },
+  {
+   "number": 17,
+   "brand": "assaf",
+   "nameEn": "Miss Arrogate",
+   "nameAr": "مس أروقيت",
+   "sourceNameEn": "MISS ARROGATE",
+   "sourceNameAr": "مس أروقيت",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Miss Arrogate opens with grapefruit and bergamot, moves into ylang ylang and Indian sambac jasmine, and closes on Damask rose. A fresh, cool women's scent with a polished feel, good for hot days and lighter occasions.",
+   "descriptionAr": "مس أروقيت تبدأ بالجريب فروت والبرغموت، ثم قلب من اليلانج يلانج وياسمين السامباك الهندي، وتنتهي على ورد دمشقي. عطر نسائي منعش وبارد بطابع فخم، يناسب النهار الحار والمناسبات الخفيفة.",
+   "notes": {
+    "top": [
+     [
+      "Grapefruit",
+      "Bergamot"
+     ],
+     [
+      "جريب فروت",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Ylang Ylang",
+      "Sambac Jasmine"
+     ],
+     [
+      "يلانج",
+      "ياسمين سامباك"
+     ]
+    ],
+    "base": [
+     [
+      "Damask Rose"
+     ],
+     [
+      "ورد دمشقي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "017_01.png",
+     "folder": "perfume-assets/017",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/miss-arrogate",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 18,
+   "brand": "assaf",
+   "nameEn": "Arrogate Pink Diva",
+   "nameAr": "أروقيت بينك ديفا",
+   "sourceNameEn": "Arrogate Pink Diva",
+   "sourceNameAr": "أروقيت بينك ديفا",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Arrogate Pink Diva opens with orange, peach and berries, opens up into rose, iris and gardenia, and closes on sandalwood, musk and patchouli. A bold, sweet women's scent with strong projection, best in the evening.",
+   "descriptionAr": "أروقيت بينك ديفا تفتح بالبرتقال والخوخ والتوت، ثم قلب من الورد والسوسن والغاردينيا، وقاعدة صندل ومسك وباتشولي. عطر نسائي جريء وحلو، ثابت وفواح، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Orange",
+      "Peach",
+      "Berry"
+     ],
+     [
+      "برتقال",
+      "خوخ",
+      "توت"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Iris",
+      "Gardenia"
+     ],
+     [
+      "ورد",
+      "سوسن",
+      "غاردينيا"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Musk",
+      "Patchouli"
+     ],
+     [
+      "صندل",
+      "مسك",
+      "باتشولي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "018_01.png",
+     "folder": "perfume-assets/018",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/arrogate-pink-diva",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي Arrogate Pink Diva (وليس Miss Arrogate Diva)."
+  },
+  {
+   "number": 19,
+   "brand": "assaf",
+   "nameEn": "Addict Blue",
+   "nameAr": "اديكت بلو",
+   "sourceNameEn": "Addict Blue",
+   "sourceNameAr": "اديكت بلو",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Addict Blue opens on bergamot and orange, softens with geranium and orange blossom, and finishes on dry amber and tonka. A men's scent balanced between freshness and warmth, made for evenings and occasions.",
+   "descriptionAr": "أدكت بلو يفتح بحمضيات البرغموت والبرتقال، ثم يلين بإبرة الراعي وزهر البرتقال، وينتهي على عنبر جاف وحبة التونكا. عطر رجالي متوازن بين الانتعاش والدفء، مناسب للأمسيات والمناسبات.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Orange"
+     ],
+     [
+      "برغموت",
+      "برتقال"
+     ]
+    ],
+    "heart": [
+     [
+      "Geranium",
+      "Orange Blossom"
+     ],
+     [
+      "إبرة الراعي",
+      "زهر برتقال"
+     ]
+    ],
+    "base": [
+     [
+      "Dry Amber",
+      "Tonka"
+     ],
+     [
+      "عنبر جاف",
+      "تونكا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "019_01.png",
+     "folder": "perfume-assets/019",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/addict-blue",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 20,
+   "brand": "assaf",
+   "nameEn": "Tobacco Jam 50",
+   "nameAr": "توباكو جام 50",
+   "sourceNameEn": "Tobacco Jam 50",
+   "sourceNameAr": "توباكو جام 50",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Tobacco Jam opens with bergamot and lavender, passes through amber and patchouli, and ends on vanilla and tobacco. Unisex, it gives tobacco a sweet, warm reading. Best in winter and at night, for anyone who likes gourmand orientals.",
+   "descriptionAr": "توباكو جام يفتح بالبرغموت واللافندر، ثم يتوسطه العنبر والباتشولي، وينتهي بفانيليا وتبغ. عطر للجنسين يقدم التبغ في صورة حلوة دافئة، يناسب الشتاء والمساء ولمن يحب العطور الغورماند الشرقية.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Lavender"
+     ],
+     [
+      "برغموت",
+      "لافندر"
+     ]
+    ],
+    "heart": [
+     [
+      "Amber",
+      "Patchouli"
+     ],
+     [
+      "عنبر",
+      "باتشولي"
+     ]
+    ],
+    "base": [
+     [
+      "Vanilla",
+      "Tobacco"
+     ],
+     [
+      "فانيليا",
+      "تبغ"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "020_01.png",
+     "folder": "perfume-assets/020",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/tobacco-jam-50",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 21,
+   "brand": "assaf",
+   "nameEn": "Aura Pegasus",
+   "nameAr": "أورا بيقاسوس",
+   "sourceNameEn": "Aura Pegasus",
+   "sourceNameAr": "أورا بيقاسوس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Aura Pegasus opens on bergamot and pineapple, moves into lavender, jasmine and blackcurrant, and ends on patchouli, cedar and oakmoss. A unisex scent at 35% concentration: bright at the top, earthy at the base, best for daytime and summer.",
+   "descriptionAr": "أورا بيقاسوس يفتح بالبرغموت والأناناس، ثم قلب من الخزامى والياسمين والكشمش الأسود، وينتهي على باتشولي وخشب الأرز وطحلب السنديان. عطر للجنسين بتركيز 35%، منعش في بدايته وأرضي في قاعدته، يناسب النهار والصيف.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Pineapple"
+     ],
+     [
+      "برغموت",
+      "أناناس"
+     ]
+    ],
+    "heart": [
+     [
+      "Lavender",
+      "Jasmine",
+      "Blackcurrant"
+     ],
+     [
+      "خزامى",
+      "ياسمين",
+      "كشمش أسود"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Cedar",
+      "Oakmoss"
+     ],
+     [
+      "باتشولي",
+      "أرز",
+      "طحلب السنديان"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "021_01.jpg",
+     "folder": "perfume-assets/021",
+     "archive": "part1"
+    },
+    {
+     "file": "021_02.jpg",
+     "folder": "perfume-assets/021",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://ar.parfoom.com/perfumes/assaf/aura-pegasus",
+   "imageSource": "parfoom.com",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مفيش صفحة للصنف على موقع عساف. الصور والنوتات من قاعدة بارفوم (Parfoom)."
+  },
+  {
+   "number": 22,
+   "brand": "assaf",
+   "nameEn": "Copacabana",
+   "nameAr": "كوباكابانا",
+   "sourceNameEn": "Copacabana",
+   "sourceNameAr": "كوباكابانا",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Copacabana opens on cedarwood, pineapple and bergamot, moves into rose and jasmine, and ends on patchouli, vetiver and sandalwood. A unisex scent drawn from Copacabana beach: fruity, woody and fresh, for daytime and summer. The bottle is labelled Copacabana Intense, which is how this scent is sold.",
+   "descriptionAr": "كوباكابانا يفتح بخشب الأرز والأناناس والبرغموت، ثم قلب من الورد والياسمين، وينتهي على باتشولي ونجيل الهند وخشب الصندل. عطر للجنسين مستوحى من شاطئ كوباكابانا، فاكهي خشبي منعش، يناسب النهار والصيف.",
+   "notes": {
+    "top": [
+     [
+      "Cedarwood",
+      "Pineapple",
+      "Bergamot"
+     ],
+     [
+      "خشب الأرز",
+      "أناناس",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Jasmine"
+     ],
+     [
+      "ورد",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Vetiver",
+      "Sandalwood"
+     ],
+     [
+      "باتشولي",
+      "نجيل الهند",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "022_01.jpg",
+     "folder": "perfume-assets/022",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://ar.parfoom.com/perfumes/assaf/copacapana",
+   "imageSource": "gulfamber.com + og-perfume.com",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مفيش صفحة للصنف على موقع عساف. النوتات من قاعدة بارفوم، والصورة من متجر Gulf Amber. كل صور المتاجر لنفس الصنف بتبان عليها كلمة INTENSE على الزجاجة، فمفيش نسخة تانية مختلفة بنفس الاسم."
+  },
+  {
+   "number": 23,
+   "brand": "assaf",
+   "nameEn": "Miss Flora",
+   "nameAr": "مس فلورا",
+   "sourceNameEn": "EDP MISS FLORA 100ML",
+   "sourceNameAr": "مس فلورا",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Miss Flora opens with orange blossom and almond, opens into jasmine, violet and apricot, and settles on sandalwood and musk. A soft woody floral for women, made for daytime and for anyone who wants a quiet feminine scent that lasts.",
+   "descriptionAr": "مس فلورا تفتح بزهر البرتقال واللوز، ثم قلب من الياسمين والبنفسج والمشمش، وتستقر على صندل ومسك. عطر نسائي خشبي زهري ناعم، يناسب النهار ولمن تريد رائحة أنثوية هادئة تدوم.",
+   "notes": {
+    "top": [
+     [
+      "Orange Blossom",
+      "Almond"
+     ],
+     [
+      "زهر برتقال",
+      "لوز"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Violet",
+      "Apricot"
+     ],
+     [
+      "ياسمين",
+      "بنفسج",
+      "مشمش"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Musk"
+     ],
+     [
+      "صندل",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "023_01.png",
+     "folder": "perfume-assets/023",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://assaf.ae/ar/products/edp-miss-flora-100ml",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 24,
+   "brand": "assaf",
+   "nameEn": "Wild Kiss",
+   "nameAr": "وايلد كيس",
+   "sourceNameEn": "Wild Kiss",
+   "sourceNameAr": "وايلد كيس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Wild Kiss opens on lemon, rose and mandarin, moves into jasmine and white flowers, and ends on musk, cashmeran and amber. A bold, sweet feminine scent for the evening.",
+   "descriptionAr": "وايلد كيس يفتح بالليمون والورد واليوسفي، ثم قلب من الياسمين والأزهار البيضاء، وينتهي على المسك والكشمير والعنبر. عطر نسائي جرئ وحلو، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Lemon",
+      "Rose",
+      "Mandarin",
+      "Vanilla"
+     ],
+     [
+      "ليمون",
+      "ورد",
+      "يوسفي",
+      "فانيليا"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "White Flowers"
+     ],
+     [
+      "ياسمين",
+      "أزهار بيضاء"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Cashmeran",
+      "Amber"
+     ],
+     [
+      "مسك",
+      "كشمير",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "024_01.jpg",
+     "folder": "perfume-assets/024",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://ar.parfoom.com/perfumes/assaf/wild-kiss",
+   "imageSource": "parfoom.com",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مفيش صفحة للصنف على موقع عساف. الصور والنوتات من قاعدة بارفوم."
+  },
+  {
+   "number": 25,
+   "brand": "assaf",
+   "nameEn": "Wanted Lady",
+   "nameAr": "وانتد ليدي",
+   "sourceNameEn": "Wanted Lady",
+   "sourceNameAr": "وانتد ليدي",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Wanted Lady is built on orange blossom, neroli and white flowers with a jasmine touch, a dense white-floral accord at extrait strength. A magnetic, long-lasting feminine scent for the evening.",
+   "descriptionAr": "وانتد ليدي مبني على زهر البرتقال والنيرولي والأزهار البيضاء بلمسة ياسمين، تركيبة زهرية بيضاء كثيفة بتركيز إكستريت. عطر نسائي جاذب وثابت، يناسب المساء.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Orange Blossom",
+      "Neroli",
+      "White Flowers",
+      "Jasmine"
+     ],
+     [
+      "زهر البرتقال",
+      "نيرولي",
+      "أزهار بيضاء",
+      "ياسمين"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "025_01.jpg",
+     "folder": "perfume-assets/025",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://ar.parfoom.com/perfumes/assaf/wanted",
+   "imageSource": "parfoom.com",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مفيش صفحة للصنف على موقع عساف. الصور والنوتات من قاعدة بارفوم."
+  },
+  {
+   "number": 26,
+   "brand": "laverne",
+   "nameEn": "Miss Laverne",
+   "nameAr": "مس لافيرن",
+   "sourceNameEn": "Miss Laverne",
+   "sourceNameAr": "مس لافيرن",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Miss Laverne opens bright with berries and orange blossom, then opens into rose and jasmine. Iris and cashmeran soften the middle, and it settles on musk and tonka close to the skin. A gentle everyday women's scent with no sharp edges.",
+   "descriptionAr": "مس لافيرن تبدأ بالتوت وزهر البرتقال في افتتاحية مضيئة، ثم تتفتح على ورد وياسمين، ويأتي السوسن والكشمير ليمنحاها ملمساً هادئاً قبل أن تستقر على مسك وتونكا قريبين من الجلد. عطر نسائي يومي، ناعم بلا حدة.",
+   "notes": {
+    "top": [
+     [
+      "Berry",
+      "Orange Blossom"
+     ],
+     [
+      "توت",
+      "زهر برتقال"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Jasmine"
+     ],
+     [
+      "ورد",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Iris",
+      "Cashmeran",
+      "Musk",
+      "Tonka"
+     ],
+     [
+      "سوسن",
+      "كشمير",
+      "مسك",
+      "تونكا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "026_01.jpg",
+     "folder": "perfume-assets/026",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/gZQqbXv",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 27,
+   "brand": "laverne",
+   "nameEn": "I Was Here",
+   "nameAr": "آي واز هير",
+   "sourceNameEn": "I WAS HERE",
+   "sourceNameAr": "آي واز هير",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "I Was Here opens quietly on rosewood and lavender, clears into rose and cedar in the middle, and closes on oud, sandalwood, amber and musk. Unisex, with a trail that does not disappear quickly. Best at night and in cold weather.",
+   "descriptionAr": "آي واز هير يبدأ بخشب الورد والخزامى بهدوء، ثم يتضح الورد مع خشب الأرز في القلب، وينتهي على عود وصندل وعنبر ومسك. عطر للجنسين يترك أثراً لا يختفي سريعاً، ويناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Rosewood",
+      "Lavender"
+     ],
+     [
+      "خشب الورد",
+      "خزامى"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Cedar"
+     ],
+     [
+      "ورد",
+      "أرز"
+     ]
+    ],
+    "base": [
+     [
+      "Oud",
+      "Sandalwood",
+      "Amber",
+      "Musk"
+     ],
+     [
+      "عود",
+      "صندل",
+      "عنبر",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "027_01.jpg",
+     "folder": "perfume-assets/027",
+     "archive": "part1"
+    },
+    {
+     "file": "027_02.png",
+     "folder": "perfume-assets/027",
+     "archive": "part1"
+    },
+    {
+     "file": "027_03.png",
+     "folder": "perfume-assets/027",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/BAylBR",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "مؤشر (تقييمات)",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 28,
+   "brand": "laverne",
+   "nameEn": "Luminous",
+   "nameAr": "لومينوس",
+   "sourceNameEn": "LUMINOUS",
+   "sourceNameAr": "لومينوس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Luminous opens with bergamot, berries and jasmine, passes through patchouli and violet, and settles on sandalwood, vanilla and musk. Unisex with a modern feel, and it works as well in daylight as after dark.",
+   "descriptionAr": "لومينوس يفتح بالبرغموت والتوت البري والياسمين، ثم يمر بقلب من الباتشولي والبنفسج، ويستقر على صندل وفانيليا ومسك. عطر للجنسين بطابع حديث، يناسب النهار والليل معاً.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Cranberry",
+      "Jasmine"
+     ],
+     [
+      "برغموت",
+      "توت بري",
+      "ياسمين"
+     ]
+    ],
+    "heart": [
+     [
+      "Patchouli",
+      "Violet"
+     ],
+     [
+      "باتشولي",
+      "بنفسج"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Vanilla",
+      "Musk"
+     ],
+     [
+      "صندل",
+      "فانيليا",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "028_01.jpg",
+     "folder": "perfume-assets/028",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/pnxdmA",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "مؤشر (تقييمات)",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 29,
+   "brand": "laverne",
+   "nameEn": "Blue Laverne",
+   "nameAr": "بلو لافيرن",
+   "sourceNameEn": "Blue Laverne",
+   "sourceNameAr": "بلو لافيرن",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Blue Laverne moves between clean citrus and quiet woods and incense. Lemon, bergamot and bay leaf start it, patchouli, leather and jasmine carry the middle, and it closes on mandarin and incense. Calm, polished, and easy in daytime.",
+   "descriptionAr": "بلو لافيرن عطر رجالي يتحرك بين نظافة الحمضيات وهدوء الخشب والبخور: ليمون وبرغموت وزهرة البايس في البداية، ثم باتشولي وجلد وياسمين، وينتهي على ماندرين وبخور. هادئ، أنيق، ويناسب النهار.",
+   "notes": {
+    "top": [
+     [
+      "Lemon",
+      "Bergamot",
+      "Ylang Ylang"
+     ],
+     [
+      "ليمون",
+      "برغموت",
+      "زهرة البايس"
+     ]
+    ],
+    "heart": [
+     [
+      "Patchouli",
+      "Leather",
+      "Jasmine"
+     ],
+     [
+      "باتشولي",
+      "جلد",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Mandarin",
+      "Incense"
+     ],
+     [
+      "ماندرين",
+      "بخور"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "029_01.jpg",
+     "folder": "perfume-assets/029",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/VwYOxW",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "غير رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 30,
+   "brand": "laverne",
+   "nameEn": "Sunset and You",
+   "nameAr": "سن سيت اند يو",
+   "sourceNameEn": "Sunset and you",
+   "sourceNameAr": "سن سيت اند يو",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Sunset and You opens on orange, bergamot and a touch of mint, opens into jasmine, honey and lavender, and ends on patchouli, incense, tonka and tobacco. Unisex: it starts fresh and finishes warm. An evening scent.",
+   "descriptionAr": "سن سيت اند يو يفتح بالبرتقال والبرغموت مع لمسة نعناع، ثم قلب من الياسمين والعسل واللافندر، وينتهي على باتشولي وبخور وتونكا وتبغ. عطر للجنسين يبدأ منتعشاً وينتهي دافئاً، مناسب للمساء.",
+   "notes": {
+    "top": [
+     [
+      "Orange",
+      "Bergamot",
+      "Mint"
+     ],
+     [
+      "برتقال",
+      "برغموت",
+      "نعناع"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Honey",
+      "Lavender"
+     ],
+     [
+      "ياسمين",
+      "عسل",
+      "لافندر"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Incense",
+      "Tonka",
+      "Tobacco"
+     ],
+     [
+      "باتشولي",
+      "بخور",
+      "تونكا",
+      "تبغ"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "030_01.png",
+     "folder": "perfume-assets/030",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/EXQbgeY",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 31,
+   "brand": "laverne",
+   "nameEn": "Golden Sand",
+   "nameAr": "قولدن ساند",
+   "sourceNameEn": "Golden Sand",
+   "sourceNameAr": "قولدن ساند",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Golden Sand opens with bergamot, mandarin and pear, passes through peach and white flowers, and settles on musk, vanilla and patchouli. A soft fruity floral for daytime, and for anyone who likes sweetness kept in check.",
+   "descriptionAr": "قولدن ساند يفتح بالبرغموت والماندرين والكمثرى، ثم يمر بخوخ وزهور بيضاء في قلبه، ويستقر على مسك وفانيليا وباتشولي. عطر زهري فاكهي ناعم، يناسب النهار ولمن يحب الحلاوة الهادئة.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Mandarin",
+      "Pear"
+     ],
+     [
+      "برغموت",
+      "ماندرين",
+      "كمثرى"
+     ]
+    ],
+    "heart": [
+     [
+      "Peach",
+      "Lily of The Valley",
+      "Jasmine",
+      "Orange Blossom"
+     ],
+     [
+      "خوخ",
+      "زنبق الوادي",
+      "ياسمين",
+      "زهر برتقال"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Vanilla",
+      "Patchouli"
+     ],
+     [
+      "مسك",
+      "فانيليا",
+      "باتشولي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "031_01.png",
+     "folder": "perfume-assets/031",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/DpEObmV",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 32,
+   "brand": "laverne",
+   "nameEn": "Reflection",
+   "nameAr": "ريفلكشن",
+   "sourceNameEn": "Reflection",
+   "sourceNameAr": "ريفلكشن",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Reflection opens on tangerine, davana and peach, moves into lily of the valley, jasmine and ylang ylang, and ends on sandalwood, vanilla and tonka. A warm fruity-floral for women, good from day into evening.",
+   "descriptionAr": "ريفلكشن يفتح بالتانجرين والدافانا والخوخ، ثم قلب من زنبق الوادي والياسمين ويلانج يلانج، وينتهي على خشب الصندل والفانيليا وفول التونكا. عطر نسائي زهري فاكهي دافئ، يناسب النهار والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Tangerine",
+      "Davana",
+      "Peach"
+     ],
+     [
+      "تانجرين",
+      "دافانا",
+      "خوخ"
+     ]
+    ],
+    "heart": [
+     [
+      "Lily of The Valley",
+      "Jasmine",
+      "Ylang Ylang"
+     ],
+     [
+      "زنبق الوادي",
+      "ياسمين",
+      "يلانج"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Vanilla",
+      "Tonka Bean"
+     ],
+     [
+      "صندل",
+      "فانيليا",
+      "فول التونكا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "032_01.jpg",
+     "folder": "perfume-assets/032",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://ar.parfoom.com/perfumes/laverne/reflection",
+   "imageSource": "oscarfragrance.com",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مفيش صفحة للصنف على موقع لافيرن. النوتات من قاعدة بارفوم، والصورة من متجر Oscar Fragrances."
+  },
+  {
+   "number": 33,
+   "brand": "laverne",
+   "nameEn": "Midnight Ocean",
+   "nameAr": "نايت اندر ذا ستار",
+   "sourceNameEn": "Midnight Ocean - 200 ml",
+   "sourceNameAr": "نايت اندر ذا ستار",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 200,
+   "descriptionEn": "Midnight Ocean is a men's evening scent: lemon and grapefruit to start, apple, geranium, frankincense and a leather touch in the middle, then sandalwood, tonka, amber, vanilla and coconut. Warm, long-lasting, made for late nights.",
+   "descriptionAr": "ميد نايت أوشن عطر رجالي مسائي: ليمون وجريب فروت في البداية، ثم تفاح وإبرة الراعي ولبان ولمسة جلدية في القلب، وينتهي على صندل وتونكا وعنبر وفانيليا وجوز الهند. دافئ، ثابت، ويناسب السهرات.",
+   "notes": {
+    "top": [
+     [
+      "Lemon",
+      "Grapefruit"
+     ],
+     [
+      "ليمون",
+      "جريب فروت"
+     ]
+    ],
+    "heart": [
+     [
+      "Apple",
+      "Geranium",
+      "Frankincense",
+      "Leather"
+     ],
+     [
+      "تفاح",
+      "إبرة الراعي",
+      "لبان",
+      "جلد"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Tonka",
+      "Amber",
+      "Vanilla",
+      "Coconut"
+     ],
+     [
+      "صندل",
+      "تونكا",
+      "عنبر",
+      "فانيليا",
+      "جوز هند"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "033_01.png",
+     "folder": "perfume-assets/033",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/pAADyWp",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 34,
+   "brand": "laverne",
+   "nameEn": "Atlantis",
+   "nameAr": "اتلانتس",
+   "sourceNameEn": "ATLANTIS",
+   "sourceNameAr": "اتلانتس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Atlantis is a summer men's scent: bergamot, grapefruit and pink pepper up front, blackberry and green tea calming the middle, then white musk and ambroxan close to the skin. Clean and fresh, built for hot days.",
+   "descriptionAr": "أتلانتس عطر رجالي صيفي يفتح بالبرغموت والجريب فروت والفلفل الوردي، ثم يهدأ بالتوت الأسود والشاي الأخضر، ويستقر على مسك أبيض وأمبروكسان قريبين من الجلد. نظيف ومنعش، للأيام الحارة.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Grapefruit",
+      "Pink Pepper"
+     ],
+     [
+      "برغموت",
+      "جريب فروت",
+      "فلفل وردي"
+     ]
+    ],
+    "heart": [
+     [
+      "Blackberry",
+      "Green Tea"
+     ],
+     [
+      "توت أسود",
+      "شاي أخضر"
+     ]
+    ],
+    "base": [
+     [
+      "White Musk",
+      "Ambroxan"
+     ],
+     [
+      "مسك أبيض",
+      "أمبروكسان"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "034_01.jpg",
+     "folder": "perfume-assets/034",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/AzYPoYp",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 35,
+   "brand": "laverne",
+   "nameEn": "Fairless",
+   "nameAr": "فيرليس",
+   "sourceNameEn": "Fairless - 200 ml",
+   "sourceNameAr": "فيرليس - 200 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 200,
+   "descriptionEn": "Fearless opens with bergamot and mandarin, moves into sandalwood and jasmine, and closes on amber and musk. A simple, clean men's everyday scent that suits any season and anyone who wants woods without excess.",
+   "descriptionAr": "فيرليس يفتح بالبرغموت والماندرين، ثم قلب من خشب الصندل والياسمين، وينتهي على عنبر ومسك. عطر رجالي يومي بسيط ونظيف، يناسب كل الفصول ولمن يريد رائحة خشبية بلا مبالغة.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Mandarin"
+     ],
+     [
+      "برغموت",
+      "ماندرين"
+     ]
+    ],
+    "heart": [
+     [
+      "Sandalwood",
+      "Jasmine"
+     ],
+     [
+      "صندل",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Musk"
+     ],
+     [
+      "عنبر",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "035_01.jpg",
+     "folder": "perfume-assets/035",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/KRNVZln",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 36,
+   "brand": "laverne",
+   "nameEn": "In Love",
+   "nameAr": "ان لوف",
+   "sourceNameEn": "In love",
+   "sourceNameAr": "ان لوف",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "In Love opens with pink pepper, berries and peach, softens into Damask rose, iris and jasmine, and settles on tonka and cedar. A gentle fruity floral for women, made for daytime and everyday wear.",
+   "descriptionAr": "إن لوف يبدأ بالفلفل الوردي والتوت والخوخ، ثم يلين بقلب من الورد الدمشقي والسوسن والياسمين، ويستقر على تونكا وخشب الأرز. عطر نسائي زهري فاكهي ناعم، للنهار والاستخدام اليومي.",
+   "notes": {
+    "top": [
+     [
+      "Pink Pepper",
+      "Berry",
+      "Peach"
+     ],
+     [
+      "فلفل وردي",
+      "توت",
+      "خوخ"
+     ]
+    ],
+    "heart": [
+     [
+      "Damask Rose",
+      "Iris",
+      "Jasmine"
+     ],
+     [
+      "ورد دمشقي",
+      "سوسن",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Tonka",
+      "Cedar"
+     ],
+     [
+      "تونكا",
+      "أرز"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "036_01.jpg",
+     "folder": "perfume-assets/036",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/NKeOZGv",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 37,
+   "brand": "laverne",
+   "nameEn": "Lador Incense Classic",
+   "nameAr": "لادور بخور كلاسيك",
+   "sourceNameEn": "Lador Incense Classic",
+   "sourceNameAr": "لادور بخور كلاسيك",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Lador Incense Classic starts bright and light, then shows a quiet violet heart of violet, patchouli and iris, and ends on a guaiac base that leans toward incense. Unisex, dark and calm at the same time.",
+   "descriptionAr": "لادور بخور كلاسيك يبدأ مشرقاً وخفيفاً، ثم يظهر قلب بنفسجي هادئ من البنفسج والباتشولي والسوسن، وينتهي على قاعدة من خشب الغاياك تميل إلى البخور. عطر للجنسين، غامق وهادئ في الوقت نفسه.",
+   "notes": {
+    "top": [
+     [
+      "Violet",
+      "Patchouli",
+      "Iris"
+     ],
+     [
+      "بنفسج",
+      "باتشولي",
+      "سوسن"
+     ]
+    ],
+    "heart": [
+     [
+      "Guaiac Wood",
+      "Incense"
+     ],
+     [
+      "خشب الغاياك",
+      "بخور"
+     ]
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "037_01.jpg",
+     "folder": "perfume-assets/037",
+     "archive": "part1"
+    },
+    {
+     "file": "037_02.png",
+     "folder": "perfume-assets/037",
+     "archive": "part1"
+    },
+    {
+     "file": "037_03.png",
+     "folder": "perfume-assets/037",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/PdgOKDr",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 38,
+   "brand": "laverne",
+   "nameEn": "Blue Lavern Incense",
+   "nameAr": "بلو لافيرن بخور",
+   "sourceNameEn": "Blue Lavern Incense",
+   "sourceNameAr": "بلو لافيرن بخور",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Blue Laverne Incense opens with bergamot, violet leaf and raspberry, opens into jasmine, orange blossom and geranium, and closes on patchouli, benzoin and labdanum. A neutral incense scent for evenings and winter.",
+   "descriptionAr": "بلو لافيرن بخور يفتح بالبرغموت وأوراق البنفسج وتوت العليق، ثم قلب من الياسمين وزهر البرتقال وإبرة الراعي، وينتهي على باتشولي وبنزوين ولابدانوم. عطر بخوري محايد، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Violet Leaf",
+      "Raspberry"
+     ],
+     [
+      "برغموت",
+      "أوراق بنفسج",
+      "توت العليق"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Orange Blossom",
+      "Geranium"
+     ],
+     [
+      "ياسمين",
+      "زهر برتقال",
+      "إبرة الراعي"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Benzoin",
+      "Labdanum"
+     ],
+     [
+      "باتشولي",
+      "بنزوين",
+      "لابدانوم"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "038_01.jpg",
+     "folder": "perfume-assets/038",
+     "archive": "part1"
+    },
+    {
+     "file": "038_02.jpg",
+     "folder": "perfume-assets/038",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/KjjRvDy",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 39,
+   "brand": "laverne",
+   "nameEn": "Lady Rose",
+   "nameAr": "ليدي روز",
+   "sourceNameEn": "Lady Rose",
+   "sourceNameAr": "ليدي روز",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Lady Rose opens with pink pepper, lavender and blackcurrant, moves into rose, raspberry and vetiver, and ends on cocoa, patchouli, gaiac and sandalwood. A rich, sweet, powerful women's scent for the evening.",
+   "descriptionAr": "ليدي روز تفتح بالفلفل الوردي واللافندر والكشمش، ثم قلب من الورد وتوت العليق ونجيل الهند، وينتهي على كاكاو وباتشولي وجاوي وصندل. عطر نسائي غني، حلو وقوي، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Pink Pepper",
+      "Lavender",
+      "Currant"
+     ],
+     [
+      "فلفل وردي",
+      "لافندر",
+      "كشمش"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Raspberry",
+      "Vetiver"
+     ],
+     [
+      "ورد",
+      "توت العليق",
+      "نجيل الهند"
+     ]
+    ],
+    "base": [
+     [
+      "Cocoa",
+      "Patchouli",
+      "Patchouli",
+      "Sandalwood"
+     ],
+     [
+      "كاكاو",
+      "باتشولي",
+      "جاوي",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "039_01.jpg",
+     "folder": "perfume-assets/039",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/YvGRxn",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 40,
+   "brand": "laverne",
+   "nameEn": "Lady Rose Bloom",
+   "nameAr": "ليدي روز بلوم",
+   "sourceNameEn": "Lady Rose Bloom",
+   "sourceNameAr": "ليدي روز بلوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Lady Rose Bloom opens with pink pepper, blackcurrant and saffron, moves into raspberry, coffee and Bulgarian rose, and ends on cocoa, patchouli, musk and sandalwood. A sweet, dark women's scent heavy enough for the evening.",
+   "descriptionAr": "ليدي روز بلوم تفتح بالفلفل الوردي والكشمش الأسود والزعفران، ثم قلب من توت العليق والقهوة والورد البلغاري، وقاعدة كاكاو وباتشولي ومسك وصندل. عطر نسائي حلو غامق، ثقيل بما يكفي للمساء.",
+   "notes": {
+    "top": [
+     [
+      "Pink Pepper",
+      "Blackcurrant",
+      "Saffron"
+     ],
+     [
+      "فلفل وردي",
+      "كشمش أسود",
+      "زعفران"
+     ]
+    ],
+    "heart": [
+     [
+      "Raspberry",
+      "Coffee",
+      "Bulgarian Rose"
+     ],
+     [
+      "توت العليق",
+      "قهوة",
+      "ورد بلغاري"
+     ]
+    ],
+    "base": [
+     [
+      "Cocoa",
+      "Patchouli",
+      "Musk",
+      "Sandalwood"
+     ],
+     [
+      "كاكاو",
+      "باتشولي",
+      "مسك",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "040_01.jpg",
+     "folder": "perfume-assets/040",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/zvPgRlp",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 41,
+   "brand": "laverne",
+   "nameEn": "Queen Rose",
+   "nameAr": "كوين روز",
+   "sourceNameEn": "Queen Rose - 200mL",
+   "sourceNameAr": "كوين روز - 200 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 200,
+   "descriptionEn": "Queen Rose opens bright with pomegranate and berries, calms into a peony heart, and settles on musk, patchouli and sandalwood. A balanced fruity floral for women, good in daytime and at lighter occasions.",
+   "descriptionAr": "كوين روز تفتح بالرمان والتوت في إشراقة واضحة، ثم تهدأ في قلب من وردة الفاونيا، وتستقر على مسك وباتشولي وصندل. عطر نسائي فاكهي زهري متوازن، يناسب النهار والمناسبات الخفيفة.",
+   "notes": {
+    "top": [
+     [
+      "Pomegranate",
+      "Berry"
+     ],
+     [
+      "رمان",
+      "توت"
+     ]
+    ],
+    "heart": [
+     [
+      "Peony"
+     ],
+     [
+      "فاوانيا"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Patchouli",
+      "Sandalwood"
+     ],
+     [
+      "مسك",
+      "باتشولي",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "041_01.jpg",
+     "folder": "perfume-assets/041",
+     "archive": "part1"
+    },
+    {
+     "file": "041_02.png",
+     "folder": "perfume-assets/041",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/qQvRdbD",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 42,
+   "brand": "laverne",
+   "nameEn": "Orchid Valley",
+   "nameAr": "اوركيد ڤالي",
+   "sourceNameEn": "Orchid Valley",
+   "sourceNameAr": "اوركيد ڤالي",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Orchid Valley is a quiet citrus scent: a fresh opening, a heart of orange blossom and lily of the valley, and a finish of musk and guaiac wood. Unisex, good year round, for anyone who wants something clean and light.",
+   "descriptionAr": "أوركيد فالي عطر حمضي هادئ: يفتح بلمسة منعشة ثم يمر بقلب من زهر البرتقال وزنبق الوادي، وينتهي على مسك وخشب الغاياك. للجنسين، مناسب لكل الفصول ولمن يريد رائحة نظيفة خفيفة.",
+   "notes": {
+    "top": [
+     [
+      "Orange Blossom",
+      "Lily of The Valley"
+     ],
+     [
+      "زهر برتقال",
+      "زنبق الوادي"
+     ]
+    ],
+    "heart": [
+     [
+      "Musk",
+      "Guaiac Wood"
+     ],
+     [
+      "مسك",
+      "غاياك"
+     ]
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "042_01.jpg",
+     "folder": "perfume-assets/042",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/lGzErrA",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 43,
+   "brand": "laverne",
+   "nameEn": "Night Sapphire",
+   "nameAr": "نايت سافاير",
+   "sourceNameEn": "Night Sapphire",
+   "sourceNameAr": "نايت سافاير",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 200,
+   "descriptionEn": "Night Sapphire opens on mandarin, pepper and salt, moves into violet, patchouli and iris, and ends on vetiver, vanilla and amber. A 200 ml unisex scent from Laverne: dark with a soft spice, best for evenings and winter.",
+   "descriptionAr": "نايت سافاير يفتح باليوسفي والفلفل والملح، ثم قلب من البنفسج والباتشولي والسوسن، وينتهي على نجيل الهند والفانيليا والعنبر. عطر للجنسين من لافيرن بحجم 200 مل، غامق مع توابل ناعمة، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Mandarin",
+      "Pepper",
+      "Salt"
+     ],
+     [
+      "يوسفي",
+      "فلفل",
+      "ملح"
+     ]
+    ],
+    "heart": [
+     [
+      "Violet",
+      "Patchouli",
+      "Iris"
+     ],
+     [
+      "بنفسج",
+      "باتشولي",
+      "سوسن"
+     ]
+    ],
+    "base": [
+     [
+      "Vetiver",
+      "Vanilla",
+      "Amber"
+     ],
+     [
+      "نجيل الهند",
+      "فانيليا",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "043_01.jpg",
+     "folder": "perfume-assets/043",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/EZKoDaG",
+   "imageSource": "official brand site",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الصنف الرسمي موجود على موقع لافيرن، لكن الصفحة العربية عنوانها «الليل الأزرق - 200 مل» ورقم الموديل NSPR-200-SF-3700، والزجاجة نفسها مكتوب عليها NIGHT SAPPHIRE، يعني هو نفس المنتج باسم مختصر في قائمتك. الصورة من موقع لافيرن الرسمي، والنوتات من قاعدة بارفوم."
+  },
+  {
+   "number": 44,
+   "brand": "laverne",
+   "nameEn": "Secret Garden",
+   "nameAr": "سيكرت قاردن",
+   "sourceNameEn": "Secret Garden",
+   "sourceNameAr": "سيكرت قاردن",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Secret Garden opens with pink pepper and pear, opens into geranium, Damask rose and jasmine, and settles on patchouli, musk, sandalwood, vanilla and cedar. A full floral for women that carries from day into evening.",
+   "descriptionAr": "سيكرت جاردن تفتح بالفلفل الوردي والكمثرى، ثم قلب من إبرة الراعي والورد الدمشقي والياسمين، وتستقر على باتشولي ومسك وصندل وفانيليا وأرز. عطر نسائي زهري غني، يناسب النهار والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Pink Pepper",
+      "Pear"
+     ],
+     [
+      "فلفل وردي",
+      "كمثرى"
+     ]
+    ],
+    "heart": [
+     [
+      "Geranium",
+      "Damask Rose",
+      "Jasmine"
+     ],
+     [
+      "إبرة الراعي",
+      "ورد دمشقي",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Musk",
+      "Sandalwood",
+      "Vanilla",
+      "Cedar"
+     ],
+     [
+      "باتشولي",
+      "مسك",
+      "صندل",
+      "فانيليا",
+      "أرز"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "044_01.jpg",
+     "folder": "perfume-assets/044",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/XejeRWd",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 45,
+   "brand": "laverne",
+   "nameEn": "Musk Garden",
+   "nameAr": "مسك قاردن",
+   "sourceNameEn": "Musk Garden 100ml",
+   "sourceNameAr": "مسك قاردن 100 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Musk Garden opens with apple, rhubarb, berries and peach, opens into Damask rose, violet, lily of the valley and musk, and ends on musk, sandalwood and vanilla. A soft musky women's scent that stays close to the skin.",
+   "descriptionAr": "مسك جاردن تفتح بالتفاح والراوند والتوت والخوخ، ثم قلب من الورد الدمشقي والبنفسج والموغيت والمسك، وتنتهي على مسك وصندل وفانيليا. عطر نسائي مسكي ناعم، قريب من الجلد، للصباحات.",
+   "notes": {
+    "top": [
+     [
+      "Apple",
+      "Rhubarb",
+      "Berry",
+      "Peach"
+     ],
+     [
+      "تفاح",
+      "راوند",
+      "توت",
+      "خوخ"
+     ]
+    ],
+    "heart": [
+     [
+      "Damask Rose",
+      "Violet",
+      "Muguet",
+      "Musk"
+     ],
+     [
+      "ورد دمشقي",
+      "بنفسج",
+      "موغيت",
+      "مسك"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Sandalwood",
+      "Vanilla"
+     ],
+     [
+      "مسك",
+      "صندل",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "045_01.jpg",
+     "folder": "perfume-assets/045",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/onNXlwj",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 46,
+   "brand": "laverne",
+   "nameEn": "Bella",
+   "nameAr": "بيلا",
+   "sourceNameEn": "Bella",
+   "sourceNameAr": "بيلا",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Bella opens with mandarin, peach, bergamot, pear and pink pepper, moves into ambrette, orange blossom and rose, and settles on a warm base. A fruity floral for women that runs from daytime into an easy evening.",
+   "descriptionAr": "بيلا تفتح بالمندرين والخوخ والبرغموت والكمثرى والفلفل الوردي، ثم قلب من مسك الروم وزهر البرتقال والورد، وتستقر على قاعدة دافئة. عطر نسائي فاكهي زهري، يناسب النهار والمساء الخفيف.",
+   "notes": {
+    "top": [
+     [
+      "Mandarin",
+      "Peach",
+      "Bergamot",
+      "Pear",
+      "Pink Pepper"
+     ],
+     [
+      "مندرين",
+      "خوخ",
+      "برغموت",
+      "كمثرى",
+      "فلفل وردي"
+     ]
+    ],
+    "heart": [
+     [
+      "Ambrette",
+      "Orange Blossom",
+      "Rose"
+     ],
+     [
+      "مسك الروم",
+      "زهر برتقال",
+      "ورد"
+     ]
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "046_01.jpg",
+     "folder": "perfume-assets/046",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/QdBQjzq",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 47,
+   "brand": "laverne",
+   "nameEn": "Declare 50",
+   "nameAr": "ديكلير 50",
+   "sourceNameEn": "Declare 50",
+   "sourceNameAr": "ديكلير 50",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Declare 50 is a high-concentration men's scent: blackcurrant, pink pepper, Italian bergamot, mandarin and peach open it, a rich floral heart follows, and it lands on a warm base. Loud and lasting, it announces itself from the first spray.",
+   "descriptionAr": "ديكلير 50 عطر رجالي بتركيز عالٍ: يفتح بالكشمش الأسود والفلفل الوردي والبرغموت الإيطالي واليوسفي والخوخ، ثم قلب زهري غني، وينتهي على قاعدة دافئة. فواح وثابت، يعلن نفسه من أول رشة.",
+   "notes": {
+    "top": [
+     [
+      "Blackcurrant",
+      "Pink Pepper",
+      "Bergamot",
+      "Mandarin",
+      "Peach"
+     ],
+     [
+      "كشمش أسود",
+      "فلفل وردي",
+      "برغموت",
+      "يوسفي",
+      "خوخ"
+     ]
+    ],
+    "heart": [
+     [
+      "Floral Heart"
+     ],
+     [
+      "قلب زهري"
+     ]
+    ],
+    "base": [
+     [
+      "Warm Base"
+     ],
+     [
+      "قاعدة دافئة"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "047_01.jpg",
+     "folder": "perfume-assets/047",
+     "archive": "part1"
+    },
+    {
+     "file": "047_02.jpg",
+     "folder": "perfume-assets/047",
+     "archive": "part1"
+    },
+    {
+     "file": "047_03.png",
+     "folder": "perfume-assets/047",
+     "archive": "part1"
+    },
+    {
+     "file": "047_04.png",
+     "folder": "perfume-assets/047",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/mZKonyb",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي ديكلير 50 Declare 50."
+  },
+  {
+   "number": 48,
+   "brand": "laverne",
+   "nameEn": "Soir",
+   "nameAr": "سوار",
+   "sourceNameEn": "SOIR",
+   "sourceNameAr": "سوار",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Soir opens with fig and caramel, moves into tonka and woods, and ends on vanilla, amber and cardamom. Unisex, sweet and smoky, warm as a winter coat, and best on cold nights.",
+   "descriptionAr": "سوار يفتح بالتين والكارميل، ثم قلب من حبوب التونكا والأخشاب، وينتهي على فانيليا وعنبر وهيل. عطر للجنسين حلو مدخن، دافئ كمعطف شتوي، يناسب الليالي الباردة.",
+   "notes": {
+    "top": [
+     [
+      "Fig",
+      "Caramel"
+     ],
+     [
+      "تين",
+      "كارميل"
+     ]
+    ],
+    "heart": [
+     [
+      "Tonka",
+      "Woods"
+     ],
+     [
+      "تونكا",
+      "أخشاب"
+     ]
+    ],
+    "base": [
+     [
+      "Vanilla",
+      "Amber",
+      "Cardamom"
+     ],
+     [
+      "فانيليا",
+      "عنبر",
+      "هيل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "048_01.jpg",
+     "folder": "perfume-assets/048",
+     "archive": "part1"
+    },
+    {
+     "file": "048_02.png",
+     "folder": "perfume-assets/048",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/xAEmQao",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 49,
+   "brand": "laverne",
+   "nameEn": "Last Chance",
+   "nameAr": "لاست تشانس",
+   "sourceNameEn": "Last Chance",
+   "sourceNameAr": "لاست تشانس",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Last Chance opens with bergamot, moves into jasmine and lily of the valley, and settles on patchouli, vetiver, musk, sandalwood and vanilla. A warm floral for women with good staying power, for evenings and occasions.",
+   "descriptionAr": "لاست تشانس تفتح بالبرغموت، ثم قلب من الياسمين وزنبق الوادي، وتستقر على باتشولي ونجيل الهند ومسك وصندل وفانيليا. عطر نسائي زهري دافئ، ثابت، يناسب المساء والمناسبات.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot"
+     ],
+     [
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Lily of The Valley"
+     ],
+     [
+      "ياسمين",
+      "زنبق الوادي"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Vetiver",
+      "Musk",
+      "Sandalwood",
+      "Vanilla"
+     ],
+     [
+      "باتشولي",
+      "نجيل الهند",
+      "مسك",
+      "صندل",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "049_01.jpg",
+     "folder": "perfume-assets/049",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/QdgbKmV",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 50,
+   "brand": "laverne",
+   "nameEn": "Forbidden",
+   "nameAr": "فوربدن",
+   "sourceNameEn": "Forbidden",
+   "sourceNameAr": "فوربدن",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Forbidden opens with marshmallow, mandarin, grapefruit and bergamot, opens into black cherry, berries and white rose, and ends on musk and amber. A sweet evening scent for women who like gourmands, with a soft presence.",
+   "descriptionAr": "فوربدن تفتح بالمارشميلو والمندرين والجريب فروت والبرغموت، ثم قلب من الكرز الأسود والتوت والورد الأبيض، وتنتهي على مسك وعنبر. عطر نسائي مسائي حلو، ناعم الحضور، لمن تحب الروائح الغورماند.",
+   "notes": {
+    "top": [
+     [
+      "Marshmallow",
+      "Mandarin",
+      "Grapefruit",
+      "Bergamot"
+     ],
+     [
+      "مارشميلو",
+      "مندرين",
+      "جريب فروت",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Black Cherry",
+      "Berry",
+      "White Rose"
+     ],
+     [
+      "كرز أسود",
+      "توت",
+      "ورد أبيض"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Amber"
+     ],
+     [
+      "مسك",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "050_01.jpg",
+     "folder": "perfume-assets/050",
+     "archive": "part1"
+    }
+   ],
+   "sourceUrl": "https://laverne.com/ar/onQYNGp",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 51,
+   "brand": "ibraq",
+   "nameEn": "Emerald Soul Diamond",
+   "nameAr": "إيميرالد سول دايموند",
+   "sourceNameEn": "Emerald Soul Diamond",
+   "sourceNameAr": "إيميرالد سول دايموند",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Emerald Soul Diamond opens on bergamot and mandarin, then melts into amber and vanilla for a soft, radiant base. From Ibraq's Diamond collection: quiet and plush, best for evenings and occasions.",
+   "descriptionAr": "إيميرالد سول دايموند يفتح بالبرغموت والماندرين، ثم يذوب في العنبر والفانيليا بقاعدة ناعمة مشعة. عطر من مجموعة الماس عند إبراق، هادئ وفخم، يناسب المساء والمناسبات.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Mandarin"
+     ],
+     [
+      "برغموت",
+      "ماندرين"
+     ]
+    ],
+    "heart": [
+     [
+      "Amber",
+      "Vanilla"
+     ],
+     [
+      "عنبر",
+      "فانيليا"
+     ]
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "051_01.jpg",
+     "folder": "perfume-assets/051",
+     "archive": "part2"
+    },
+    {
+     "file": "051_02.jpg",
+     "folder": "perfume-assets/051",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/en/emerald-soul-diamond-150-ml/p1895361831",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": "اتلاقى على موقع إبراق السعودي الرسمي (150 مل). الصور والنوتات من الصفحة الرسمية."
+  },
+  {
+   "number": 52,
+   "brand": "ibraq",
+   "nameEn": "Pink Diamond Sakura",
+   "nameAr": "بينك دايموند - ساكورا",
+   "sourceNameEn": "Pink Diamond Sakura 150 Ml",
+   "sourceNameAr": "بينك دايموند - ساكورا 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Pink Diamond Sakura opens with peony, orange blossom and mandarin, opens into flowers, lily and cherry blossom, and settles on sandalwood, white musk and amber. A soft feminine scent with a silky pink feel, for daytime and lighter occasions.",
+   "descriptionAr": "بينك دايموند ساكورا تفتح بالفاوانيا وزهر البرتقال والماندارين، ثم قلب من الزهور والزنبق وأزهار الكرز، وتستقر على صندل ومسك أبيض وعنبر. عطر ناعم أنثوي بلمسة وردية حريرية، يناسب النهار والمناسبات الخفيفة.",
+   "notes": {
+    "top": [
+     [
+      "Peony",
+      "Orange Blossom",
+      "Mandarin"
+     ],
+     [
+      "فاوانيا",
+      "زهر برتقال",
+      "ماندارين"
+     ]
+    ],
+    "heart": [
+     [
+      "Flowers",
+      "Lily",
+      "Cherry Blossom"
+     ],
+     [
+      "زهور",
+      "زنبق",
+      "أزهار كرز"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "White Musk",
+      "Amber"
+     ],
+     [
+      "صندل",
+      "مسك أبيض",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "052_01.jpg",
+     "folder": "perfume-assets/052",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/بينك-دايموند-ساكورا-150-مل/p1769545067",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "غير رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 53,
+   "brand": "ibraq",
+   "nameEn": "Black Carbon",
+   "nameAr": "بلاك كاربون دايموند",
+   "sourceNameEn": "Black Carbon 150 Ml",
+   "sourceNameAr": "بلاك كاربون دايموند 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Black Carbon Diamond opens on bergamot, moves into rose, apple and patchouli balancing softness with depth, and ends on sandalwood, musk, incense and oud. A dark oriental for evenings and winter.",
+   "descriptionAr": "بلاك كاربون دايموند يفتح بالبرغموت، ثم قلب من الورد والتفاح والباتشولي يوازن بين النعومة والعمق، وينتهي على صندل ومسك وبخور وعود. عطر شرقي غامق، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot"
+     ],
+     [
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Apple",
+      "Patchouli"
+     ],
+     [
+      "ورد",
+      "تفاح",
+      "باتشولي"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Musk",
+      "Incense",
+      "Oud"
+     ],
+     [
+      "صندل",
+      "مسك",
+      "بخور",
+      "عود"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "053_01.jpg",
+     "folder": "perfume-assets/053",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/بلاك-كاربون-دايموند-150-مل/p1474045789",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "غير رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 54,
+   "brand": "ibraq",
+   "nameEn": "Special Musk",
+   "nameAr": "مسك إبراق الخاص",
+   "sourceNameEn": "Special Musk",
+   "sourceNameAr": "مسك إبراق الخاص",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Special Musk starts with musk, amber and birch for an immediate sense of cleanliness, moves into deer musk and lily, and ends on rose and tonka. A soft oriental musk for anyone, good daily, and it layers well under other scents.",
+   "descriptionAr": "مسك إبراق الخاص يبدأ بالمسك والعنبر وزهرة البتولا لإحساس فوري بالنظافة، ثم قلب من مسك الغزال والزنبق، وينتهي على ورد وفول التونكا. مسك شرقي ناعم للجنسين، يناسب الاستخدام اليومي وفوقه أي عطر آخر.",
+   "notes": {
+    "top": [
+     [
+      "Musk",
+      "Amber",
+      "Birch"
+     ],
+     [
+      "مسك",
+      "عنبر",
+      "زهرة البتولا"
+     ]
+    ],
+    "heart": [
+     [
+      "Deer Musk",
+      "Lily"
+     ],
+     [
+      "جلد الغزال",
+      "زنبق"
+     ]
+    ],
+    "base": [
+     [
+      "Rose",
+      "Tonka Bean"
+     ],
+     [
+      "ورد",
+      "فول التونكا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "054_01.jpg",
+     "folder": "perfume-assets/054",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/مسك-إبراهيم-القرشي-الخاص/p1061827990",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "غير رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 55,
+   "brand": "ibraq",
+   "nameEn": "Powder Musk",
+   "nameAr": "مسك بودرة وفانيلا وياسمين",
+   "sourceNameEn": "Powder Musk",
+   "sourceNameAr": "مسك بودرة وفانيلا وياسمين",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Musk Powder opens with jasmine, ylang ylang and rose, moves into cedar, iris and amber, and ends on musk, vanilla and tonka with a powdery touch. A soft powdery musk for anyone, close to the skin, best in daytime.",
+   "descriptionAr": "مسك باودر يفتح بالياسمين واليلانغ والورد، ثم قلب من خشب الأرز والسوسن والعنبر، وينتهي على مسك وفانيليا وتونكا بلمسة بودرية. مسك بودري ناعم للجنسين، قريب من الجلد، يناسب النهار.",
+   "notes": {
+    "top": [
+     [
+      "Jasmine",
+      "Ylang Ylang",
+      "Rose"
+     ],
+     [
+      "ياسمين",
+      "يلانغ",
+      "ورد"
+     ]
+    ],
+    "heart": [
+     [
+      "Cedar",
+      "Iris",
+      "Amber"
+     ],
+     [
+      "أرز",
+      "سوسن",
+      "عنبر"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Vanilla",
+      "Tonka",
+      "Powdery Notes"
+     ],
+     [
+      "مسك",
+      "فانيليا",
+      "تونكا",
+      "بودرية"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "055_01.jpg",
+     "folder": "perfume-assets/055",
+     "archive": "part2"
+    },
+    {
+     "file": "055_02.jpg",
+     "folder": "perfume-assets/055",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/مسك-باودر/p1313708912",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "غير رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 56,
+   "brand": "ibraq",
+   "nameEn": "Brazilian Tobacco",
+   "nameAr": "التوباكو البرازيلي",
+   "sourceNameEn": "Brazilian Tobacco 200 Ml",
+   "sourceNameAr": "إبراق | IBRAQ",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 200,
+   "descriptionEn": "Brazilian Tobacco opens with bergamot, lavender and pink pepper, opens into Brazilian tobacco, oud, cherry and cedar, and ends on leather, patchouli and vetiver. A warm, plush unisex scent for evenings and winter.",
+   "descriptionAr": "التوباكو البرازيلي يفتح بالبرغموت واللافندر والفلفل الوردي، ثم قلب من التوباكو البرازيلي والعود والكرز وخشب الأرز، وينتهي على جلود وباتشولي وفيتيفر. عطر للجنسين دافئ وفخم، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Lavender",
+      "Pink Pepper"
+     ],
+     [
+      "برغموت",
+      "لافندر",
+      "فلفل وردي"
+     ]
+    ],
+    "heart": [
+     [
+      "Brazilian Tobacco",
+      "Oud",
+      "Cherry",
+      "Cedar"
+     ],
+     [
+      "توباكو برازيلي",
+      "عود",
+      "كرز",
+      "أرز"
+     ]
+    ],
+    "base": [
+     [
+      "Leathers",
+      "Patchouli",
+      "Vetiver"
+     ],
+     [
+      "جلود",
+      "باتشولي",
+      "فيتيفر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "056_01.jpg",
+     "folder": "perfume-assets/056",
+     "archive": "part2"
+    },
+    {
+     "file": "056_02.jpg",
+     "folder": "perfume-assets/056",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/التوباكو-البرازيلي-200-مل/p553069206",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "غير رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 57,
+   "brand": "ibraq",
+   "nameEn": "Arabian Tobacco",
+   "nameAr": "أرابيان توباكو",
+   "sourceNameEn": "Arabian Tobacco",
+   "sourceNameAr": "أرابيان توباكو",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Arabian Tobacco opens on Arabian tobacco, iris and saffron, moves into salted caramel, rose and tonka, and ends on musk, amber, patchouli and smoked coffee. A 100 ml unisex scent: warm and sweet with a woody depth, best for winter and evenings.",
+   "descriptionAr": "أرابيان توباكو يفتح بالتبغ العربي والسوسن والزعفران، ثم قلب من الكراميل المملح والورد وفول التونكا، وينتهي على المسك والعنبر والباتشولي والقهوة المحمصة. عطر للجنسين بحجم 100 مل، دافئ وحلو مع عمق خشبي، يناسب الشتاء والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Arabian Tobacco",
+      "Iris",
+      "Saffron"
+     ],
+     [
+      "تبغ عربي",
+      "سوسن",
+      "زعفران"
+     ]
+    ],
+    "heart": [
+     [
+      "Salted Caramel",
+      "Rose",
+      "Tonka"
+     ],
+     [
+      "كراميل مملح",
+      "ورد",
+      "تونكا"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Amber",
+      "Patchouli",
+      "Smoked Coffee"
+     ],
+     [
+      "مسك",
+      "عنبر",
+      "باتشولي",
+      "قهوة محمصة"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "057_01.jpg",
+     "folder": "perfume-assets/057",
+     "archive": "part2"
+    },
+    {
+     "file": "057_02.jpg",
+     "folder": "perfume-assets/057",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/en/arabian-tobacco/p75462392",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": "اتلاقى على موقع إبراق السعودي الرسمي (100 مل، SKU 6287020284434). الصور والنوتات من الصفحة الرسمية."
+  },
+  {
+   "number": 58,
+   "brand": "ibraq",
+   "nameEn": "French Tobacco",
+   "nameAr": "التوباكو الفرنسي",
+   "sourceNameEn": "French Tobacco",
+   "sourceNameAr": "التوباكو الفرنسي",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "French Tobacco opens on blood orange, green apple and mandarin, moves into tobacco, neroli and cinnamon, and ends on guaiac wood, lemongrass and frankincense. A fruity tobacco scent, sweet and spicy, for evenings and winter.",
+   "descriptionAr": "التوباكو الفرنسي يفتح بالبرتقال الأحمر والتفاح الأخضر واليوسفي، ثم قلب من التبغ والنيرولي والقرفة، وينتهي على خشب الغاياك وعشبة الليمون واللبان. عطر تبغي فاكهي، حلو وحار، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Blood Orange",
+      "Green Apple",
+      "Mandarin"
+     ],
+     [
+      "برتقال أحمر",
+      "تفاح أخضر",
+      "يوسفي"
+     ]
+    ],
+    "heart": [
+     [
+      "Tobacco",
+      "Neroli",
+      "Cinnamon"
+     ],
+     [
+      "تبغ",
+      "نيرولي",
+      "قرفة"
+     ]
+    ],
+    "base": [
+     [
+      "Guaiac Wood",
+      "Lemongrass",
+      "Frankincense"
+     ],
+     [
+      "خشب الغاياك",
+      "عشبة الليمون",
+      "لبان"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "058_01.jpg",
+     "folder": "perfume-assets/058",
+     "archive": "part2"
+    },
+    {
+     "file": "058_02.jpg",
+     "folder": "perfume-assets/058",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://ar.parfoom.com/perfumes/ibrahim-al-qurashi/french-tobacco",
+   "imageSource": "official brand site (sitemap images)",
+   "notesSource": "parfoom.com",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "الصفحة الرسمية للصنف مش موجودة على موقع إبراق (رابط الفرنسي بيرجع لصنف أرابيان توباكو). النوتات من قاعدة بارفوم، والصور من خريطة الموقع الرسمية."
+  },
+  {
+   "number": 59,
+   "brand": "ibraq",
+   "nameEn": "White Regent Diamond",
+   "nameAr": "وايت ريجنت دايموند",
+   "sourceNameEn": "White Regent Diamond 150 Ml",
+   "sourceNameAr": "وايت ريجنت دايموند 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "White Regent Diamond opens with fig, cardamom, tea and sandalwood, moves into iris and vetiver, and ends on tonka, patchouli and vanilla. A velvety, quiet unisex scent for daytime and formal occasions.",
+   "descriptionAr": "وايت ريجنت دايموند يفتح بالتين والهيل والشاي وخشب الصندل، ثم قلب من الإيريس والفيتيفر، وينتهي على تونكا وباتشولي وفانيليا. عطر للجنسين مخملي وهادئ، يناسب النهار والمناسبات الرسمية.",
+   "notes": {
+    "top": [
+     [
+      "Fig",
+      "Cardamom",
+      "Tea",
+      "Sandalwood"
+     ],
+     [
+      "تين",
+      "هيل",
+      "شاي",
+      "صندل"
+     ]
+    ],
+    "heart": [
+     [
+      "Iris",
+      "Vetiver"
+     ],
+     [
+      "إيريس",
+      "فيتيفر"
+     ]
+    ],
+    "base": [
+     [
+      "Tonka",
+      "Patchouli",
+      "Vanilla"
+     ],
+     [
+      "تونكا",
+      "باتشولي",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "059_01.jpg",
+     "folder": "perfume-assets/059",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/وايت-ريجنت-دايموند-150-مل/p53850984",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 60,
+   "brand": "ibraq",
+   "nameEn": "Purple Heart Diamond",
+   "nameAr": "بيربل هارت دايموند",
+   "sourceNameEn": "Purple Heart Diamond 150 Ml",
+   "sourceNameAr": "بيربل هارت دايموند 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Purple Heart Diamond opens with orange blossom, pear and vanilla, opens into pink pepper, jasmine and almond, and ends on cashmere wood, cedar and patchouli. A sweet, warm feminine scent for the evening.",
+   "descriptionAr": "بيربل هارت دايموند يفتح بزهر البرتقال والكمثرى والفانيليا، ثم قلب من الفلفل الوردي والياسمين واللوز، وينتهي على كشمير وأرز وباتشولي. عطر أنثوي حلو ودافئ، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Orange Blossom",
+      "Pear",
+      "Vanilla"
+     ],
+     [
+      "زهر برتقال",
+      "كمثرى",
+      "فانيليا"
+     ]
+    ],
+    "heart": [
+     [
+      "Pink Pepper",
+      "Jasmine",
+      "Almond"
+     ],
+     [
+      "فلفل وردي",
+      "ياسمين",
+      "لوز"
+     ]
+    ],
+    "base": [
+     [
+      "Cashmeran",
+      "Cedar",
+      "Patchouli"
+     ],
+     [
+      "كشمير",
+      "أرز",
+      "باتشولي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "060_01.jpg",
+     "folder": "perfume-assets/060",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/بيربل-هارت-دايموند-150-مل/p217898256",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 61,
+   "brand": "ibraq",
+   "nameEn": "Raspberry Musk",
+   "nameAr": "مسك التوت الأحمر",
+   "sourceNameEn": "Raspberry Musk",
+   "sourceNameAr": "مسك التوت الأحمر",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Red Berry Musk opens with raspberry and iris, moves into vanilla and red berries, and ends on musk and fruity notes. A soft fruity musk for anyone, good in daytime and for anyone who likes light sweetness.",
+   "descriptionAr": "مسك التوت الأحمر يفتح بتوت العليق وأزهار السوسن، ثم قلب من الفانيليا والتوت البري الأحمر، وينتهي على مسك ونغمات فاكهية. مسك فاكهي ناعم للجنسين، يناسب النهار ولمن يحب الحلاوة الخفيفة.",
+   "notes": {
+    "top": [
+     [
+      "Raspberry",
+      "Iris"
+     ],
+     [
+      "توت العليق",
+      "سوسن"
+     ]
+    ],
+    "heart": [
+     [
+      "Vanilla",
+      "Cranberry"
+     ],
+     [
+      "فانيليا",
+      "توت بري"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Fruits"
+     ],
+     [
+      "مسك",
+      "فواكه"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "061_01.jpg",
+     "folder": "perfume-assets/061",
+     "archive": "part2"
+    },
+    {
+     "file": "061_02.jpg",
+     "folder": "perfume-assets/061",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/مسك-التوت-الأحمر/p1951149280",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 62,
+   "brand": "ibraq",
+   "nameEn": "Balas Rose",
+   "nameAr": "بلاس روز",
+   "sourceNameEn": "Balas Rose",
+   "sourceNameAr": "بلاس روز",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Plus Rose opens with rose, saffron and raspberry, moves into jasmine and vanilla, and ends on cedar, musk and birch. A regal scent with an oriental rose character, made for occasions and evenings.",
+   "descriptionAr": "بلاس روز يفتح بالورد والزعفران وتوت العليق، ثم قلب من الياسمين والفانيليا، وينتهي على خشب الأرز والمسك وخشب البتولا. عطر ملكي ثمين بطابع وردي شرقي، يناسب المناسبات والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Rose",
+      "Saffron",
+      "Raspberry"
+     ],
+     [
+      "ورد",
+      "زعفران",
+      "توت العليق"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Vanilla"
+     ],
+     [
+      "ياسمين",
+      "فانيليا"
+     ]
+    ],
+    "base": [
+     [
+      "Cedar",
+      "Musk",
+      "Birch"
+     ],
+     [
+      "أرز",
+      "مسك",
+      "بتولا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "062_01.jpg",
+     "folder": "perfume-assets/062",
+     "archive": "part2"
+    },
+    {
+     "file": "062_02.jpg",
+     "folder": "perfume-assets/062",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/بلاس-روز/p901298610",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 63,
+   "brand": "ibraq",
+   "nameEn": "Nude Coral Diamond",
+   "nameAr": "نود كورال دايموند",
+   "sourceNameEn": "Nude Coral Diamond 150 Ml",
+   "sourceNameAr": "نود كورال دايموند 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Nude Coral Diamond opens with bergamot, apple and saffron, moves into orange blossom, coconut and guaiac, and ends on vanilla, amber and cashmeran. A warm, sweet scent for evenings and winter.",
+   "descriptionAr": "نود كورال دايموند يفتح بالبرغموت والتفاح والزعفران، ثم قلب من زهر البرتقال وجوز الهند وخشب الغاياك، وينتهي على فانيليا وعنبر وكشمير. عطر دافئ حلو، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Apple",
+      "Saffron"
+     ],
+     [
+      "برغموت",
+      "تفاح",
+      "زعفران"
+     ]
+    ],
+    "heart": [
+     [
+      "Orange Blossom",
+      "Coconut",
+      "Guaiac Wood"
+     ],
+     [
+      "زهر برتقال",
+      "جوز هند",
+      "غاياك"
+     ]
+    ],
+    "base": [
+     [
+      "Vanilla",
+      "Amber",
+      "Cashmeran"
+     ],
+     [
+      "فانيليا",
+      "عنبر",
+      "كشمير"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "063_01.jpg",
+     "folder": "perfume-assets/063",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/نود-كورال-دايموند-150-مل/p1042220477",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 64,
+   "brand": "ibraq",
+   "nameEn": "Blue Diamond Aqua",
+   "nameAr": "بلو دايموند - أكوا",
+   "sourceNameEn": "Blue Diamond Aqua 150 Ml",
+   "sourceNameAr": "بلو دايموند - أكوا 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Blue Diamond Aqua opens with bergamot, marine notes and saffron, moves into rosemary, ylang ylang and citrus, and ends on incense, musk and patchouli. A fresh scent with an aquatic feel, made for daytime and summer.",
+   "descriptionAr": "بلو دايموند أكوا يفتح بالبرغموت ونفحات مائية وزعفران، ثم قلب من إكليل الجبل واليلانغ والحمضيات، وينتهي على بخور ومسك وباتشولي. عطر منعش بملمس مائي، يناسب النهار والصيف.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Marine Notes",
+      "Saffron"
+     ],
+     [
+      "برغموت",
+      "نفحات مائية",
+      "زعفران"
+     ]
+    ],
+    "heart": [
+     [
+      "Rosemary",
+      "Ylang Ylang",
+      "Citrus"
+     ],
+     [
+      "إكليل الجبل",
+      "يلانغ",
+      "حمضيات"
+     ]
+    ],
+    "base": [
+     [
+      "Incense",
+      "Musk",
+      "Patchouli"
+     ],
+     [
+      "بخور",
+      "مسك",
+      "باتشولي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "064_01.jpg",
+     "folder": "perfume-assets/064",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/بلو-دايموند-أكوا-150-مل/p1421644845",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 65,
+   "brand": "ibraq",
+   "nameEn": "Grey Pearl Diamond",
+   "nameAr": "جراي بيرل دايموند",
+   "sourceNameEn": "Grey Pearl Diamond 150 Ml",
+   "sourceNameAr": "جراي بيرل دايموند 150 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 150,
+   "descriptionEn": "Grey Pearl Diamond opens with marine notes, berries and resin, moves into jasmine, patchouli and rose, and ends on incense and spice. A modern oriental that joins freshness to tradition, best in the evening.",
+   "descriptionAr": "جري بيرل دايموند يفتح بنفحات مائية والتوت البري والصمغ، ثم قلب من الياسمين والباتشولي والورد، وينتهي على بخور وتوابل. عطر شرقي حديث يجمع النضارة والأصالة، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Marine Notes",
+      "Cranberry",
+      "Resin"
+     ],
+     [
+      "نفحات مائية",
+      "توت بري",
+      "صمغ"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Patchouli",
+      "Rose"
+     ],
+     [
+      "ياسمين",
+      "باتشولي",
+      "ورد"
+     ]
+    ],
+    "base": [
+     [
+      "Incense",
+      "Spices"
+     ],
+     [
+      "بخور",
+      "توابل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "065_01.jpg",
+     "folder": "perfume-assets/065",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/جراي-بيرل-دايموند-150-مل/p1315490906",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 66,
+   "brand": "ibraq",
+   "nameEn": "Dominican Tobacco",
+   "nameAr": "التوباكو الدومينيكي",
+   "sourceNameEn": "Dominican Tobacco 100 Ml",
+   "sourceNameAr": "التوباكو الدومينيكي 100 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Dominican Tobacco opens with cinnamon, lavender and Dominican tobacco, moves into woods and orchid, and ends on bergamot, orange blossom and saffron. A dark, warm unisex scent for winter and evenings.",
+   "descriptionAr": "التوباكو الدومينيكي يفتح بالقرفة واللافندر والتبغ الدومينيكي، ثم قلب من الأخشاب وزهرة الأوركيد، وينتهي على برغموت وزهر البرتقال والزعفران. عطر للجنسين غامق ودافئ، يناسب الشتاء والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Cinnamon",
+      "Lavender",
+      "Dominican Tobacco"
+     ],
+     [
+      "قرفة",
+      "لافندر",
+      "تبغ دومينيكي"
+     ]
+    ],
+    "heart": [
+     [
+      "Woods",
+      "Orchid"
+     ],
+     [
+      "أخشاب",
+      "أوركيد"
+     ]
+    ],
+    "base": [
+     [
+      "Bergamot",
+      "Orange Blossom",
+      "Saffron"
+     ],
+     [
+      "برغموت",
+      "زهر برتقال",
+      "زعفران"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "066_01.jpg",
+     "folder": "perfume-assets/066",
+     "archive": "part2"
+    },
+    {
+     "file": "066_02.jpg",
+     "folder": "perfume-assets/066",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/التوباكو-الدومينيكي-100-مل/p2118286759",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 67,
+   "brand": "ibraq",
+   "nameEn": "Jamaican Tobacco",
+   "nameAr": "التوباكو الجمايكي",
+   "sourceNameEn": "Jamaican Tobacco 100 Ml",
+   "sourceNameAr": "التوباكو الجمايكي 100 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Jamaican Tobacco opens with amber and patchouli, moves into cedar, oud and Jamaican tobacco, and ends on vetiver and jasmine. A woody tobacco scent with real presence, best on cold nights.",
+   "descriptionAr": "التوباكو الجامايكي يفتح بالعنبر والباتشولي، ثم قلب من خشب الأرز والعود والتبغ الجامايكي، وينتهي على نجيل الهند والياسمين. عطر تبغي خشبي، قوي الحضور، يناسب الليالي الباردة.",
+   "notes": {
+    "top": [
+     [
+      "Amber",
+      "Patchouli"
+     ],
+     [
+      "عنبر",
+      "باتشولي"
+     ]
+    ],
+    "heart": [
+     [
+      "Cedar",
+      "Oud",
+      "Jamaican Tobacco"
+     ],
+     [
+      "أرز",
+      "عود",
+      "تبغ جامايكي"
+     ]
+    ],
+    "base": [
+     [
+      "Vetiver",
+      "Jasmine"
+     ],
+     [
+      "نجيل الهند",
+      "ياسمين"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "067_01.jpg",
+     "folder": "perfume-assets/067",
+     "archive": "part2"
+    },
+    {
+     "file": "067_02.jpg",
+     "folder": "perfume-assets/067",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/التوباكو-الجمايكي-100-مل/p802624984",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 68,
+   "brand": "ibraq",
+   "nameEn": "Mexican Tobacco",
+   "nameAr": "التوباكو المكسيكي",
+   "sourceNameEn": "Mexican Tobacco 100 Ml",
+   "sourceNameAr": "التوباكو المكسيكي 100 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Mexican Tobacco opens with cedar and dark chocolate, moves into lilac and cinnamon, and ends on amber, Mexican tobacco and roses. A warm oriental for evenings and winter.",
+   "descriptionAr": "التوباكو المكسيكي يفتح بأخشاب الأرز والشوكولاتة الداكنة، ثم قلب من الليلك والقرفة، وينتهي على عنبر والتبغ المكسيكي والورود. عطر شرقي دافئ، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Cedar",
+      "Dark Chocolate"
+     ],
+     [
+      "أرز",
+      "شوكولاتة داكنة"
+     ]
+    ],
+    "heart": [
+     [
+      "Lilac",
+      "Cinnamon"
+     ],
+     [
+      "ليلك",
+      "قرفة"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Mexican Tobacco",
+      "Roses"
+     ],
+     [
+      "عنبر",
+      "تبغ مكسيكي",
+      "ورود"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "068_01.jpg",
+     "folder": "perfume-assets/068",
+     "archive": "part2"
+    },
+    {
+     "file": "068_02.jpg",
+     "folder": "perfume-assets/068",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/التوباكو-المكسيكي-100-مل/p1421789339",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 69,
+   "brand": "ibraq",
+   "nameEn": "Cuban Tobacco",
+   "nameAr": "التوباكو الكوبي",
+   "sourceNameEn": "Cuban Tobacco 100 Ml",
+   "sourceNameAr": "التوباكو الكوبي 100 مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Cuban Tobacco opens with cocoa and Cuban tobacco, moves into sandalwood, leather and vanilla, and ends on honey and coconut. A sweet tobacco unisex scent, warm and plush, made for winter and evenings.",
+   "descriptionAr": "التوباكو الكوبي يفتح بالكاكاو والتبغ الكوبي، ثم قلب من خشب الصندل والجلد والفانيليا، وينتهي على العسل وجوز الهند. عطر للجنسين حلو التبغ، دافئ وفخم، يناسب الشتاء والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Cocoa",
+      "Cuban Tobacco"
+     ],
+     [
+      "كاكاو",
+      "تبغ كوبي"
+     ]
+    ],
+    "heart": [
+     [
+      "Sandalwood",
+      "Leather",
+      "Vanilla"
+     ],
+     [
+      "صندل",
+      "جلد",
+      "فانيليا"
+     ]
+    ],
+    "base": [
+     [
+      "Honey",
+      "Coconut"
+     ],
+     [
+      "عسل",
+      "جوز هند"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "069_01.jpg",
+     "folder": "perfume-assets/069",
+     "archive": "part2"
+    },
+    {
+     "file": "069_02.jpg",
+     "folder": "perfume-assets/069",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/التوباكو-الكوبي-100-مل/p6616089",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 70,
+   "brand": "ibraq",
+   "nameEn": "Vintage Tobacco",
+   "nameAr": "فينتج توباكو",
+   "sourceNameEn": "Vintage Tobacco",
+   "sourceNameAr": "فينتج توباكو",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Vintage Tobacco opens on cognac and raspberry, moves into tonka bean and caramel, and ends on oak, praline and oud. A sweet, plush unisex tobacco for winter and evenings. Ibraq sells it as a box: a 100 ml bottle, a 30 ml vial and a card, and these are the official photos of that box.",
+   "descriptionAr": "فينتج توباكو يفتح بالكونياك وتوت العليق، ثم قلب من فول التونكا والكراميل، وينتهي على البلوط والبرالين والعود. عطر للجنسين تبغي حلو وفخم، يناسب الشتاء والمساء. بيتباع على موقع إبراق بعلبة فيها زجاجة 100 مل وفيال 30 مل وكارت، ودي الصور الرسمية للعلبة.",
+   "notes": {
+    "top": [
+     [
+      "Cognac",
+      "Raspberry"
+     ],
+     [
+      "كونياك",
+      "توت العليق"
+     ]
+    ],
+    "heart": [
+     [
+      "Tonka Bean",
+      "Caramel"
+     ],
+     [
+      "فول التونكا",
+      "كراميل"
+     ]
+    ],
+    "base": [
+     [
+      "Oak",
+      "Praline",
+      "Oud"
+     ],
+     [
+      "بلوط",
+      "برالين",
+      "عود"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "070_01.jpg",
+     "folder": "perfume-assets/070",
+     "archive": "part2"
+    },
+    {
+     "file": "070_02.jpg",
+     "folder": "perfume-assets/070",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/en/vintage-tobacco/p1126427622",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": "اتلاقى على موقع إبراق السعودي الرسمي. الصور الرسمية للعلبة (100 مل + 30 مل + كارت) لأن الصنف نفسه بيتباع كده."
+  },
+  {
+   "number": 71,
+   "brand": "ibraq",
+   "nameEn": "Happiness Dose Rose Tobacco",
+   "nameAr": "دوز روز توباكو",
+   "sourceNameEn": "Happiness Dose Rose Tobacco",
+   "sourceNameAr": "دوز روز توباكو",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Dose Rose Tobacco opens with rose, incense, saffron and clove, moves into sandalwood, caramel, amber and leather, and ends on musk, tonka, vanilla, moss and tobacco. A rich rose-tobacco scent for the evening.",
+   "descriptionAr": "دوز روز توباكو يفتح بالورد والبخور والزعفران والقرنفل، ثم قلب من الصندل والكراميل والعنبر والجلد، وينتهي على مسك وتونكا وفانيليا وطحلب وتبغ. عطر وردي تبغي غني، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Rose",
+      "Incense",
+      "Saffron",
+      "Clove"
+     ],
+     [
+      "ورد",
+      "بخور",
+      "زعفران",
+      "قرنفل"
+     ]
+    ],
+    "heart": [
+     [
+      "Sandalwood",
+      "Caramel",
+      "Amber",
+      "Leather"
+     ],
+     [
+      "صندل",
+      "كراميل",
+      "عنبر",
+      "جلد"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Tonka",
+      "Vanilla",
+      "Moss",
+      "Tobacco"
+     ],
+     [
+      "مسك",
+      "تونكا",
+      "فانيليا",
+      "طحلب",
+      "تبغ"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "071_01.jpg",
+     "folder": "perfume-assets/071",
+     "archive": "part2"
+    },
+    {
+     "file": "071_02.jpg",
+     "folder": "perfume-assets/071",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/دوز-روز-توباكو/p1291932641",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 72,
+   "brand": "ibraq",
+   "nameEn": "Confidence Dose Honey Musk",
+   "nameAr": "دوز مسك عسل",
+   "sourceNameEn": "Confidence Dose Honey Musk",
+   "sourceNameAr": "دوز مسك عسل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Honey Musk opens with saffron, honey and orange, moves into plumeria, coffee and tonka, and ends on vanilla, tobacco, musk and oakmoss. A sweet oriental for anyone, best in the evening.",
+   "descriptionAr": "جرعة ثقة مسك عسل يفتح بالزعفران والعسل والبرتقال، ثم قلب من البلوميريا والقهوة وفول التونكا، وينتهي على فانيليا وتبغ ومسك وطحلب السنديان. عطر للجنسين حلو شرقي، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Saffron",
+      "Honey",
+      "Orange"
+     ],
+     [
+      "زعفران",
+      "عسل",
+      "برتقال"
+     ]
+    ],
+    "heart": [
+     [
+      "Plumeria",
+      "Coffee",
+      "Tonka"
+     ],
+     [
+      "بلوميريا",
+      "قهوة",
+      "تونكا"
+     ]
+    ],
+    "base": [
+     [
+      "Vanilla",
+      "Tobacco",
+      "Musk",
+      "Moss"
+     ],
+     [
+      "فانيليا",
+      "تبغ",
+      "مسك",
+      "طحلب"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "072_01.jpg",
+     "folder": "perfume-assets/072",
+     "archive": "part2"
+    },
+    {
+     "file": "072_02.jpg",
+     "folder": "perfume-assets/072",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/دوز-مسك-عسل/p437575564",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 73,
+   "brand": "ibraq",
+   "nameEn": "Musk Cardamom",
+   "nameAr": "مسك الهيل",
+   "sourceNameEn": "Musk Cardamom",
+   "sourceNameAr": "مسك الهيل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 60,
+   "descriptionEn": "Musk Cardamom is a unisex scent that opens on the green breeze of cardamom, moves into a heart of cardamom seed, and ends on white musk. A green fruity scent with a quiet Arabian character, for daytime and daily wear.",
+   "descriptionAr": "مسك الهيل عطر للجنسين يفتح بنسيم الهيل الأخضر، ثم قلب من بذور الهيل، وينتهي على مسك أبيض. عطر فاكهي أخضر بطابع عربي هادئ، يناسب النهار والاستخدام اليومي.",
+   "notes": {
+    "top": [
+     [
+      "Cardamom Breeze"
+     ],
+     [
+      "نسيم الهيل"
+     ]
+    ],
+    "heart": [
+     [
+      "Cardamom Seed"
+     ],
+     [
+      "بذور الهيل"
+     ]
+    ],
+    "base": [
+     [
+      "White Musk"
+     ],
+     [
+      "مسك أبيض"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "073_01.jpg",
+     "folder": "perfume-assets/073",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://albdah.com/ar/ydZRaNp",
+   "imageSource": "albdah.com",
+   "notesSource": "albdah.com (+ ahasies.com cross-check)",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مهم: ده مش صنف من إبراق. مفيش مسك الهيل في كتالوج إبراق الرسمي (157 منتج اتفحصوا). الصورة والنوتات من البداح للعود: عطر مسك هيل 60 مل أو دو بارفوم، والنوتات متطابقة مع صفحة احاسيس عطري (30 مل) اللي بتوصفه بمسك أبيض وهيل أخضر. راجع إنه هو نفسه اللي في قائمتك."
+  },
+  {
+   "number": 74,
+   "brand": "ibraq",
+   "nameEn": "Abaq Pomegranate Musk",
+   "nameAr": "مسك عبق الرمان",
+   "sourceNameEn": "Abaq Pomegranate Musk",
+   "sourceNameAr": "مسك عبق الرمان",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": null,
+   "descriptionEn": "Pomegranate Musk opens with bergamot, blackcurrant and apple, moves into cedar, patchouli and caramel, and ends on musk, amber and pomegranate. A light, fresh fruity musk for daytime.",
+   "descriptionAr": "مسك عبق الرمان يفتح بالبرغموت والكشمش الأسود والتفاح، ثم قلب من خشب الأرز والباتشولي والكراميل، وينتهي على مسك وعنبر ورمان. مسك فاكهي خفيف ومنتعش، يناسب النهار.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Blackcurrant",
+      "Apple"
+     ],
+     [
+      "برغموت",
+      "كشمش أسود",
+      "تفاح"
+     ]
+    ],
+    "heart": [
+     [
+      "Cedar",
+      "Patchouli",
+      "Caramel"
+     ],
+     [
+      "أرز",
+      "باتشولي",
+      "كراميل"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Amber",
+      "Pomegranate"
+     ],
+     [
+      "مسك",
+      "عنبر",
+      "رمان"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "074_01.jpg",
+     "folder": "perfume-assets/074",
+     "archive": "part2"
+    },
+    {
+     "file": "074_02.jpg",
+     "folder": "perfume-assets/074",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://saudi.ibraqperfumes.com/ar/مسك-عبق-الرمان/p928672416",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي مسك عبق الرمان."
+  },
+  {
+   "number": 75,
+   "brand": "ibraq",
+   "nameEn": "Musk al Layl",
+   "nameAr": "مسك الليل",
+   "sourceNameEn": "Musk Al Layl",
+   "sourceNameAr": "مسك الليل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": null,
+   "sizeMl": 100,
+   "descriptionEn": "Musk Al Layl is a 100% concentrated fragrance oil: a warm, dark musk that holds on skin and clothes. It comes in several sizes (100 ml and 500 ml among them) and is dabbed rather than sprayed, so it works alone or layered under another scent.",
+   "descriptionAr": "مسك الليل زيت عطري مركّز 100%، رائحته مسكية دافئة وغامضة وثابتة على البشرة والملابس. بيتقدّم بأحجام مختلفة (100 مل و500 مل وغيرها)، وبيتحط بالقطرة مش بالرش، فبيستخدم لوحده أو تحت عطر تاني.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "100% Concentrated Musk Oil (seller Publishes No Pyramid)"
+     ],
+     [
+      "زيت مسك مركّز 100% (البائع مش ناشر هرم نوتات"
+     ]
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "075_01.jpg",
+     "folder": "perfume-assets/075",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://aslelotoor.com/products/%D9%85%D8%B3%D9%83-%D8%A7%D9%84%D9%84%D9%8A%D9%84-%D9%85%D9%86-%D8%AC%D8%B0%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D8%B7%D9%88%D8%B1",
+   "imageSource": "aslelotoor.com",
+   "notesSource": "aslelotoor.com seller wording (no pyramid)",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مصدر خارجي",
+   "internalNote": "مهم: ده مش صنف من إبراق. مفيش مسك الليل في كتالوج إبراق الرسمي. ده مسك الليل من دار جذور العطور (Asl Al Otoor): زيت عطري مركّز 100% بحجم 100 مل، والصورة من صفحة البائع. مفيش هرم نوتات منشور، فالوصف مبني على وصف البائع نفسه. راجع إنه هو نفسه اللي في قائمتك."
+  },
+  {
+   "number": 76,
+   "brand": "almajed-oud",
+   "nameEn": "Ruby",
+   "nameAr": "روبي",
+   "sourceNameEn": "Ruby From Prestige Collection 100Ml Edp",
+   "sourceNameAr": "عطر روبي من مجموعة بريستيج 100مل او دو بارفيوم",
+   "lineEn": "Prestige Collection",
+   "lineAr": "مجموعة بريستيج",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Prestige Ruby opens with ginger and pear, passes through orange blossom and amber, and settles on cedar and sandalwood. A warm, soft unisex scent with good staying power, for occasions and everyday wear in spring, autumn and winter.",
+   "descriptionAr": "برستيج روبي يفتح بالزنجبيل والكمثرى، ثم يتوسطه زهر البرتقال والعنبر، ويستقر على خشب الأرز والصندل. عطر للجنسين دافئ وناعم بثبات جيد، يناسب المناسبات والاستخدام اليومي في الربيع والخريف والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Ginger",
+      "Pear"
+     ],
+     [
+      "زنجبيل",
+      "كمثرى"
+     ]
+    ],
+    "heart": [
+     [
+      "Orange Blossom",
+      "Amber"
+     ],
+     [
+      "زهر برتقال",
+      "عنبر"
+     ]
+    ],
+    "base": [
+     [
+      "Cedar",
+      "Sandalwood"
+     ],
+     [
+      "أرز",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": "Amber Floral",
+   "accordAr": "عنبري زهري",
+   "images": [
+    {
+     "file": "076_01.jpg",
+     "folder": "perfume-assets/076",
+     "archive": "part2"
+    },
+    {
+     "file": "076_02.jpg",
+     "folder": "perfume-assets/076",
+     "archive": "part2"
+    },
+    {
+     "file": "076_03.jpg",
+     "folder": "perfume-assets/076",
+     "archive": "part2"
+    },
+    {
+     "file": "076_04.jpg",
+     "folder": "perfume-assets/076",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-روبي-من-مجموعة-بريستيج-100مل-او-دو-بارفيوم/p1003253434",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 77,
+   "brand": "almajed-oud",
+   "nameEn": "Dark",
+   "nameAr": "دارك",
+   "sourceNameEn": "Dark 100Ml Extrait De Parfum",
+   "sourceNameAr": "عطر دارك 100 مل اكستريت دي بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Extrait de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Dark opens on caviar, cherry and davana, an unusual start, then a warm heart of sandalwood, cinnamon and caramel, and a base of labdanum, vanilla and musk. Unisex, formal and evening, and heavy in the best way for autumn and winter.",
+   "descriptionAr": "دارك يفتح بالكافيار والكرز والدافانا في مقدمة غريبة عن المألوف، ثم قلب دافئ من الصندل والقرفة والكراميل، وينتهي على لابدانوم وفانيليا ومسك. عطر للجنسين رسمي ومسائي، ثقيل الحضور في الخريف والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Caviar",
+      "Cherry",
+      "Davana"
+     ],
+     [
+      "كافيار",
+      "كرز",
+      "دافانا"
+     ]
+    ],
+    "heart": [
+     [
+      "Sandalwood",
+      "Cinnamon",
+      "Caramel"
+     ],
+     [
+      "صندل",
+      "قرفة",
+      "كراميل"
+     ]
+    ],
+    "base": [
+     [
+      "Labdanum",
+      "Vanilla",
+      "Musk"
+     ],
+     [
+      "لابدانوم",
+      "فانيليا",
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": "Woody Amber",
+   "accordAr": "خشبي عنبري",
+   "images": [
+    {
+     "file": "077_01.jpg",
+     "folder": "perfume-assets/077",
+     "archive": "part2"
+    },
+    {
+     "file": "077_02.jpg",
+     "folder": "perfume-assets/077",
+     "archive": "part2"
+    },
+    {
+     "file": "077_03.jpg",
+     "folder": "perfume-assets/077",
+     "archive": "part2"
+    },
+    {
+     "file": "077_04.jpg",
+     "folder": "perfume-assets/077",
+     "archive": "part2"
+    },
+    {
+     "file": "077_05.jpg",
+     "folder": "perfume-assets/077",
+     "archive": "part2"
+    },
+    {
+     "file": "077_06.png",
+     "folder": "perfume-assets/077",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-دارك-100-مل-اكستريت-دي-بارفيوم/p1308124139",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 78,
+   "brand": "almajed-oud",
+   "nameEn": "Serious",
+   "nameAr": "سيريس",
+   "sourceNameEn": "Serious 100Ml Edp",
+   "sourceNameAr": "عطر سيريس 100مل او دو بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Serious starts with petitgrain, bergamot and ginger, develops into tea, orange blossom and a warm pepper note, and settles on akigalawood, soft leather and amber. A polished men's scent for the office and the evening.",
+   "descriptionAr": "سيريس يبدأ بالبيتيتغرين والبرغموت والزنجبيل، ثم يتطور إلى قلب من الشاي وزهر البرتقال مع لمسة فلفل، ويستقر على أكيغالا وود وجلد ناعم وعنبر. عطر رجالي راقٍ، يناسب المكتب والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Petitgrain",
+      "Bergamot",
+      "Ginger"
+     ],
+     [
+      "بيتيتغرين",
+      "برغموت",
+      "زنجبيل"
+     ]
+    ],
+    "heart": [
+     [
+      "Tea",
+      "Orange Blossom",
+      "Pepper"
+     ],
+     [
+      "شاي",
+      "زهر برتقال",
+      "فلفل"
+     ]
+    ],
+    "base": [
+     [
+      "Akigalawood",
+      "Leather",
+      "Amber"
+     ],
+     [
+      "أكيغالا وود",
+      "جلد",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "078_01.jpg",
+     "folder": "perfume-assets/078",
+     "archive": "part2"
+    },
+    {
+     "file": "078_02.jpg",
+     "folder": "perfume-assets/078",
+     "archive": "part2"
+    },
+    {
+     "file": "078_03.jpg",
+     "folder": "perfume-assets/078",
+     "archive": "part2"
+    },
+    {
+     "file": "078_04.jpg",
+     "folder": "perfume-assets/078",
+     "archive": "part2"
+    },
+    {
+     "file": "078_05.jpg",
+     "folder": "perfume-assets/078",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-سيريس-100مل-او-دو-بارفيوم/p1327831752",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 79,
+   "brand": "almajed-oud",
+   "nameEn": "Noir",
+   "nameAr": "نوار",
+   "sourceNameEn": "Noir From Classic Collection 150Ml Perfum",
+   "sourceNameAr": "عطر نوار من مجموعة كلاسيك 150مل بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Parfum",
+   "sizeMl": 150,
+   "descriptionEn": "Noir opens with plum, berries and bergamot, opens into rose, iris and frankincense, and ends on leather, guaiac and tobacco. A woody fruity unisex scent with a strong presence, made for evenings and winter.",
+   "descriptionAr": "نوار يفتح بالبرقوق والتوت والبرغموت، ثم قلب من الورد والأيرس واللبان، وينتهي على جلد وخشب الغاياك والتبغ. عطر للجنسين خشبي فاكهي، قوي الحضور، يناسب المساء والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Plum",
+      "Berry",
+      "Bergamot"
+     ],
+     [
+      "برقوق",
+      "توت",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Iris",
+      "Frankincense"
+     ],
+     [
+      "ورد",
+      "أيرس",
+      "لبان"
+     ]
+    ],
+    "base": [
+     [
+      "Leather",
+      "Guaiac Wood",
+      "Tobacco"
+     ],
+     [
+      "جلد",
+      "غاياك",
+      "تبغ"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "079_01.jpg",
+     "folder": "perfume-assets/079",
+     "archive": "part2"
+    },
+    {
+     "file": "079_02.jpg",
+     "folder": "perfume-assets/079",
+     "archive": "part2"
+    },
+    {
+     "file": "079_03.jpg",
+     "folder": "perfume-assets/079",
+     "archive": "part2"
+    },
+    {
+     "file": "079_04.jpg",
+     "folder": "perfume-assets/079",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/عطر-نوار-من-مجموعة-كلاسيك-150مل-بارفيوم/p272736735",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 80,
+   "brand": "almajed-oud",
+   "nameEn": "Rannan VIP",
+   "nameAr": "رنان في اي بي",
+   "sourceNameEn": "Rannan Vip 100Ml Edp",
+   "sourceNameAr": "عطر رنان في اي بي 100مل او دو بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Rannan VIP opens with mandarin, bergamot and fruit, moves into jasmine, lily of the valley and cedar, and ends on vanilla, musk and a sunny touch. A fresh women's scent for spring, autumn and everyday wear.",
+   "descriptionAr": "رنان في آي بي يفتح بالماندرين والبرغموت والفواكه، ثم قلب من الياسمين وزنبق الوادي وخشب الأرز، وينتهي على فانيليا ومسك ولمسة شمسية. عطر نسائي منعش، يناسب الربيع والخريف والاستخدام اليومي.",
+   "notes": {
+    "top": [
+     [
+      "Mandarin",
+      "Bergamot",
+      "Fruits"
+     ],
+     [
+      "ماندرين",
+      "برغموت",
+      "فواكه"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Lily of The Valley",
+      "Cedar"
+     ],
+     [
+      "ياسمين",
+      "زنبق الوادي",
+      "أرز"
+     ]
+    ],
+    "base": [
+     [
+      "Vanilla",
+      "Musk",
+      "Solar Notes"
+     ],
+     [
+      "فانيليا",
+      "مسك",
+      "نوتات شمسية"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "080_01.jpg",
+     "folder": "perfume-assets/080",
+     "archive": "part2"
+    },
+    {
+     "file": "080_02.jpg",
+     "folder": "perfume-assets/080",
+     "archive": "part2"
+    },
+    {
+     "file": "080_03.jpg",
+     "folder": "perfume-assets/080",
+     "archive": "part2"
+    },
+    {
+     "file": "080_04.jpg",
+     "folder": "perfume-assets/080",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-رنان-في-اي-بي-100مل-او-دو-بارفيوم/p165603091",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 81,
+   "brand": "almajed-oud",
+   "nameEn": "Candy Musk Gift Set",
+   "nameAr": "بوكس هدايا كاندي مسك (عطر - زيت )",
+   "sourceNameEn": "Candy Musk Gift Set Edt 150Ml Perfume Oil 15Ml",
+   "sourceNameAr": "بوكس هدايا كاندي مسك (عطر 150مل - زيت 15مل)",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Toilette",
+   "sizeMl": 150,
+   "descriptionEn": "Candy Musk pairs fresh peach with Madagascan vanilla and a base of musk and caramel. A soft, sweet unisex scent for anyone who likes light gourmands, and it comes in a box that works as a gift.",
+   "descriptionAr": "كاندي مسك يجمع الخوخ الطازج مع فانيليا مدغشقر وقاعدة من المسك والكراميل. عطر حلو ناعم للجنسين، يناسب من يحب الروائح الغورماند الخفيفة، ويأتي في علبة تصلح كهدية.",
+   "notes": {
+    "top": [
+     [
+      "Peach"
+     ],
+     [
+      "خوخ"
+     ]
+    ],
+    "heart": [
+     [
+      "Madagascar Vanilla"
+     ],
+     [
+      "فانيليا مدغشقر"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Caramel"
+     ],
+     [
+      "مسك",
+      "كراميل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "081_01.jpg",
+     "folder": "perfume-assets/081",
+     "archive": "part2"
+    },
+    {
+     "file": "081_02.jpg",
+     "folder": "perfume-assets/081",
+     "archive": "part2"
+    },
+    {
+     "file": "081_03.jpg",
+     "folder": "perfume-assets/081",
+     "archive": "part2"
+    },
+    {
+     "file": "081_04.jpg",
+     "folder": "perfume-assets/081",
+     "archive": "part2"
+    },
+    {
+     "file": "081_05.jpg",
+     "folder": "perfume-assets/081",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/بوكس-هدايا-كاندي-مسك-عطر-150مل-زيت-15مل/p999254278",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مرجّح",
+   "internalNote": "لا توجد صفحة منفصلة للعطر؛ الصور والوصف من بوكس هدايا كاندي مسك (عطر 150مل + زيت 15مل)."
+  },
+  {
+   "number": 82,
+   "brand": "almajed-oud",
+   "nameEn": "Viola",
+   "nameAr": "فيولا",
+   "sourceNameEn": "Viola From Lady Collection 100Ml Edp",
+   "sourceNameAr": "عطر فيولا من مجموعة ليدى 100مل او دو بارفيوم",
+   "lineEn": "Lady Collection",
+   "lineAr": "مجموعة ليدى",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Viola opens with cassis, passion fruit and violet, moves into peach, rose and jasmine, and settles on musk, amber and sandalwood. A warm fruity floral for women, made for spring and summer.",
+   "descriptionAr": "فيولا تفتح بالكاسيس والباشن فروت والبنفسج، ثم قلب من الخوخ والورد والياسمين، وتستقر على مسك وعنبر وصندل. عطر نسائي فاكهي زهري دافئ، يناسب الربيع والصيف.",
+   "notes": {
+    "top": [
+     [
+      "Cassis",
+      "Passion Fruit",
+      "Violet"
+     ],
+     [
+      "كاسيس",
+      "باشن فروت",
+      "بنفسج"
+     ]
+    ],
+    "heart": [
+     [
+      "Peach",
+      "Rose",
+      "Jasmine"
+     ],
+     [
+      "خوخ",
+      "ورد",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Amber",
+      "Sandalwood"
+     ],
+     [
+      "مسك",
+      "عنبر",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "082_01.jpg",
+     "folder": "perfume-assets/082",
+     "archive": "part2"
+    },
+    {
+     "file": "082_02.jpg",
+     "folder": "perfume-assets/082",
+     "archive": "part2"
+    },
+    {
+     "file": "082_03.jpg",
+     "folder": "perfume-assets/082",
+     "archive": "part2"
+    },
+    {
+     "file": "082_04.jpg",
+     "folder": "perfume-assets/082",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-فيولا-من-مجموعة-ليدى-100مل-او-دو-بارفيوم/p1332218336",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 83,
+   "brand": "almajed-oud",
+   "nameEn": "Ebaraat Samiya",
+   "nameAr": "عبارات سامية",
+   "sourceNameEn": "Ebaraat Samiya 75Ml Edp",
+   "sourceNameAr": "عطر عبارات سامية 75مل او دو بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 75,
+   "descriptionEn": "Ebaraat Samiya opens with bergamot and mandarin, opens into a floral heart of lily of the valley, jasmine and rose, and ends on patchouli, musk and dry amber. A balanced warm floral for anyone, best in autumn and winter.",
+   "descriptionAr": "عبارات سامية يفتح بالبرغموت والماندرين، ثم قلب زهري من زنبق الوادي والياسمين والورد، وينتهي على باتشولي ومسك وعنبر جاف. عطر للجنسين زهري دافئ متوازن، يناسب الخريف والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Mandarin"
+     ],
+     [
+      "برغموت",
+      "ماندرين"
+     ]
+    ],
+    "heart": [
+     [
+      "Lily of The Valley",
+      "Jasmine",
+      "Rose"
+     ],
+     [
+      "زنبق الوادي",
+      "ياسمين",
+      "ورد"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Musk",
+      "Dry Amber"
+     ],
+     [
+      "باتشولي",
+      "مسك",
+      "عنبر جاف"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "083_01.jpg",
+     "folder": "perfume-assets/083",
+     "archive": "part2"
+    },
+    {
+     "file": "083_02.jpg",
+     "folder": "perfume-assets/083",
+     "archive": "part2"
+    },
+    {
+     "file": "083_03.jpg",
+     "folder": "perfume-assets/083",
+     "archive": "part2"
+    },
+    {
+     "file": "083_04.jpg",
+     "folder": "perfume-assets/083",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-عبارات-سامية-75مل-او-دو-بارفيوم/p1142030554",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "رسمي",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 84,
+   "brand": "almajed-oud",
+   "nameEn": "Wood White",
+   "nameAr": "وود وايت",
+   "sourceNameEn": "Wood White From Wood Collection 75Ml Edp",
+   "sourceNameAr": "عطر وود وايت من مجموعة وود 75مل او دو بارفيوم",
+   "lineEn": "Wood Collection",
+   "lineAr": "مجموعة وود",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 75,
+   "descriptionEn": "Wood White opens with bergamot and grapefruit, moves into a warm heart of caramel and flowers, and closes on a woody musky base. An elegant woody oriental for anyone, good for daytime and light occasions in spring and summer.",
+   "descriptionAr": "وود وايت يفتح بالبرغموت والجريب فروت، ثم قلب دافئ من الكراميل والزهور، وينتهي على قاعدة خشبية مسكية. عطر للجنسين خشبي شرقي أنيق، يناسب النهار والمناسبات الخفيفة في الربيع والصيف.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Grapefruit"
+     ],
+     [
+      "برغموت",
+      "جريب فروت"
+     ]
+    ],
+    "heart": [
+     [
+      "Caramel",
+      "Flowers"
+     ],
+     [
+      "كراميل",
+      "زهور"
+     ]
+    ],
+    "base": [
+     [
+      "Woody Musky Base"
+     ],
+     [
+      "قاعدة خشبية مسكية"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "084_01.jpg",
+     "folder": "perfume-assets/084",
+     "archive": "part2"
+    },
+    {
+     "file": "084_02.jpg",
+     "folder": "perfume-assets/084",
+     "archive": "part2"
+    },
+    {
+     "file": "084_03.jpg",
+     "folder": "perfume-assets/084",
+     "archive": "part2"
+    },
+    {
+     "file": "084_04.jpg",
+     "folder": "perfume-assets/084",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-وود-وايت-من-مجموعة-وود-75مل-او-دو-بارفيوم/p1227438935",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 85,
+   "brand": "almajed-oud",
+   "nameEn": "Retaj",
+   "nameAr": "ريتاج",
+   "sourceNameEn": "Retaj From Classic Collection 100Ml Edp",
+   "sourceNameAr": "عطر ريتاج من مجموعة كلاسيك 100مل او دو بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Retaj opens on fresh citrus, opens into a bouquet of French flowers, and settles into warm notes. A fruity floral for everyday wear and casual outings.",
+   "descriptionAr": "ريتاج يفتح بحمضيات منعشة، ثم قلب من أزهار فرنسية راقية، ويستقر على نفحات دافئة. عطر زهري فاكهي يناسب الاستخدام اليومي والإطلالات غير الرسمية.",
+   "notes": {
+    "top": [
+     [
+      "Citrus"
+     ],
+     [
+      "حمضيات"
+     ]
+    ],
+    "heart": [
+     [
+      "French Flowers"
+     ],
+     [
+      "أزهار فرنسية"
+     ]
+    ],
+    "base": [
+     [
+      "Warm Notes"
+     ],
+     [
+      "نفحات دافئة"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": "Fruity Floral",
+   "accordAr": "زهري فاكهي",
+   "images": [
+    {
+     "file": "085_01.jpg",
+     "folder": "perfume-assets/085",
+     "archive": "part2"
+    },
+    {
+     "file": "085_02.jpg",
+     "folder": "perfume-assets/085",
+     "archive": "part2"
+    },
+    {
+     "file": "085_03.jpg",
+     "folder": "perfume-assets/085",
+     "archive": "part2"
+    },
+    {
+     "file": "085_04.jpg",
+     "folder": "perfume-assets/085",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-ريتاج-من-مجموعة-كلاسيك-100مل-او-دو-بارفيوم/p1533411480",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 86,
+   "brand": "almajed-oud",
+   "nameEn": "Miral Rouge",
+   "nameAr": "ميرال روج",
+   "sourceNameEn": "Miral Rouge 75Ml Edp",
+   "sourceNameAr": "ميرال روج 75مل",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 75,
+   "descriptionEn": "Miral Rouge is a women's scent from the Lady line: a soft fruity opening, a floral heart, and a warm base. An everyday choice for anyone who likes quiet feminine scents.",
+   "descriptionAr": "ميرال روج عطر نسائي من مجموعة ليدي، يفتح بفاكهة ناعمة ثم قلب زهري، ويستقر على قاعدة دافئة. يناسب الاستخدام اليومي لمن تحب الروائح الأنثوية الهادئة.",
+   "notes": {
+    "top": [
+     [
+      "Fruits"
+     ],
+     [
+      "فواكه"
+     ]
+    ],
+    "heart": [
+     [
+      "Floral Heart"
+     ],
+     [
+      "قلب زهري"
+     ]
+    ],
+    "base": [
+     [
+      "Warm Base (lady Collection)"
+     ],
+     [
+      "قاعدة دافئة"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": "من مجموعة ليدي",
+   "images": [
+    {
+     "file": "086_01.jpg",
+     "folder": "perfume-assets/086",
+     "archive": "part2"
+    },
+    {
+     "file": "086_02.jpg",
+     "folder": "perfume-assets/086",
+     "archive": "part2"
+    },
+    {
+     "file": "086_03.jpg",
+     "folder": "perfume-assets/086",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/عطر-ميرال-روج-75مل-او-دو-بارفيوم/p1954831382",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 87,
+   "brand": "almajed-oud",
+   "nameEn": "Rose de Mai",
+   "nameAr": "روز دي ماي",
+   "sourceNameEn": "Rose De Mai From Garden Flower Collection 100Ml Edp",
+   "sourceNameAr": "عطر روز دي ماي من مجموعة جاردن فلور 100مل او دو بارفيوم",
+   "lineEn": "Garden Flower Collection",
+   "lineAr": "مجموعة جاردن فلور",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Rose de Mai opens with grapefruit, quince and bergamot, moves into rose, peony and peach, and settles on patchouli, amber and sandalwood. A fresh, elegant floral with excellent staying power, made for daytime.",
+   "descriptionAr": "روز دي ماي تفتح بالجريب فروت والسفرجل والبرغموت، ثم قلب من الورد والفاوانيا والخوخ، وتستقر على باتشولي وعنبر وصندل. عطر زهري منعش وأنيق بثبات ممتاز، يناسب النهار.",
+   "notes": {
+    "top": [
+     [
+      "Grapefruit",
+      "Quince",
+      "Bergamot"
+     ],
+     [
+      "جريب فروت",
+      "سفرجل",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Peony",
+      "Peach"
+     ],
+     [
+      "ورد",
+      "فاوانيا",
+      "خوخ"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Amber",
+      "Sandalwood"
+     ],
+     [
+      "باتشولي",
+      "عنبر",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": "Floral Chypre",
+   "accordAr": "شيبر زهري",
+   "images": [
+    {
+     "file": "087_01.jpg",
+     "folder": "perfume-assets/087",
+     "archive": "part2"
+    },
+    {
+     "file": "087_02.jpg",
+     "folder": "perfume-assets/087",
+     "archive": "part2"
+    },
+    {
+     "file": "087_03.jpg",
+     "folder": "perfume-assets/087",
+     "archive": "part2"
+    },
+    {
+     "file": "087_04.jpg",
+     "folder": "perfume-assets/087",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-روز-دي-ماي-من-مجموعة-جاردن-فلور-100مل-او-دو-بارفيوم/p1853262087",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 88,
+   "brand": "almajed-oud",
+   "nameEn": "Rahi al Otoor",
+   "nameAr": "راهي العطور",
+   "sourceNameEn": "Rahi Al Otoor 50Ml Edp",
+   "sourceNameAr": "عطر راهي العطور 50مل او دو بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 50,
+   "descriptionEn": "Rahi opens with green tea and bergamot, passes through rose, jasmine and sandalwood, and ends on leather, musk and patchouli. A balanced woody floral for anyone, working from day into evening.",
+   "descriptionAr": "راهي يفتح بالشاي الأخضر والبرغموت، ثم يتوسطه الورد والياسمين وخشب الصندل، وينتهي على جلد ومسك وباتشولي. عطر للجنسين زهري خشبي متوازن، يناسب النهار والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Green Tea",
+      "Bergamot"
+     ],
+     [
+      "شاي أخضر",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Jasmine",
+      "Sandalwood"
+     ],
+     [
+      "ورد",
+      "ياسمين",
+      "صندل"
+     ]
+    ],
+    "base": [
+     [
+      "Leather",
+      "Musk",
+      "Patchouli"
+     ],
+     [
+      "جلد",
+      "مسك",
+      "باتشولي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "088_01.jpg",
+     "folder": "perfume-assets/088",
+     "archive": "part2"
+    },
+    {
+     "file": "088_02.jpg",
+     "folder": "perfume-assets/088",
+     "archive": "part2"
+    },
+    {
+     "file": "088_03.jpg",
+     "folder": "perfume-assets/088",
+     "archive": "part2"
+    },
+    {
+     "file": "088_04.jpg",
+     "folder": "perfume-assets/088",
+     "archive": "part2"
+    },
+    {
+     "file": "088_05.jpg",
+     "folder": "perfume-assets/088",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/عطر-راهي-العطور-50مل-او-دو-بارفيوم/p757649418",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 89,
+   "brand": "almajed-oud",
+   "nameEn": "Jawharat al Oud",
+   "nameAr": "جوهرة العود",
+   "sourceNameEn": "Jawharat Al Oud From Classic Collection 100Ml Edp",
+   "sourceNameAr": "عطر جوهرة العود من مجموعة كلاسيك 100مل او دو بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Jewel of Oud is a rich oriental built on real oud with incense and warm woods. It has a strong, opulent presence, made for occasions and cold nights, and for anyone who wants a clearly Arabian signature.",
+   "descriptionAr": "جوهرة العود عطر شرقي فاخر يقوم على العود الأصيل مع البخور والنفحات الخشبية الدافئة. حضوره قوي وفخم، ويناسب المناسبات والليالي الباردة ولمن يريد عطراً عربياً واضح الشخصية.",
+   "notes": {
+    "top": [
+     [],
+     []
+    ],
+    "heart": [
+     [],
+     []
+    ],
+    "base": [
+     [],
+     []
+    ],
+    "key": [
+     [
+      "Oud",
+      "Incense",
+      "Warm Woods"
+     ],
+     [
+      "عود",
+      "بخور",
+      "أخشاب دافئة"
+     ]
+    ]
+   },
+   "accordEn": "Woody Amber",
+   "accordAr": "عنبري خشبي",
+   "images": [
+    {
+     "file": "089_01.jpg",
+     "folder": "perfume-assets/089",
+     "archive": "part2"
+    },
+    {
+     "file": "089_02.jpg",
+     "folder": "perfume-assets/089",
+     "archive": "part2"
+    },
+    {
+     "file": "089_03.jpg",
+     "folder": "perfume-assets/089",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-جوهرة-العود-من-مجموعة-كلاسيك-100مل-او-دو-بارفيوم/p120082074",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 90,
+   "brand": "almajed-oud",
+   "nameEn": "Black Secret",
+   "nameAr": "بلاك سيكرت",
+   "sourceNameEn": "Black Secret From Classic Collection 100Ml Edp",
+   "sourceNameAr": "عطر بلاك سيكرت من مجموعة كلاسيك 100مل او دو بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Black Secret Classic opens on citrus and spice with raspberry and bergamot, opens into caramel, rose and jasmine, and ends on musk, vanilla, amber and sandalwood. A dark, magnetic unisex scent that lasts.",
+   "descriptionAr": "بلاك سيكرت كلاسيك يفتح بالحمضيات والتوابل مع توت العليق والبرغموت، ثم قلب من الكراميل والورد والياسمين، وينتهي على مسك وفانيليا وعنبر وصندل. عطر للجنسين غامض وجاذب، ثابت طويلاً.",
+   "notes": {
+    "top": [
+     [
+      "Raspberry",
+      "Bergamot"
+     ],
+     [
+      "توت العليق",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Caramel",
+      "Rose",
+      "Jasmine"
+     ],
+     [
+      "كراميل",
+      "ورد",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Vanilla",
+      "Amber",
+      "Sandalwood"
+     ],
+     [
+      "مسك",
+      "فانيليا",
+      "عنبر",
+      "صندل"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "090_01.jpg",
+     "folder": "perfume-assets/090",
+     "archive": "part2"
+    },
+    {
+     "file": "090_02.jpg",
+     "folder": "perfume-assets/090",
+     "archive": "part2"
+    },
+    {
+     "file": "090_03.jpg",
+     "folder": "perfume-assets/090",
+     "archive": "part2"
+    },
+    {
+     "file": "090_04.jpg",
+     "folder": "perfume-assets/090",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-بلاك-سيكرت-من-مجموعة-كلاسيك-100مل-او-دو-بارفيوم/p928742795",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 91,
+   "brand": "almajed-oud",
+   "nameEn": "Shehana VIP",
+   "nameAr": "شيهانة في اي بي",
+   "sourceNameEn": "Shehanavip 75Ml Edp",
+   "sourceNameAr": "عطر شيهانة في اي بي 75مل او دو بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 75,
+   "descriptionEn": "Shihana VIP opens with mandarin, blackcurrant and freesia, moves into jasmine, almond and rose, and settles on sandalwood, musk and vanilla. A sweet fruity floral for women, best in autumn and winter.",
+   "descriptionAr": "شيهانة في آي بي تفتح بالماندرين والكشمش الأسود والفريزيا، ثم قلب من الياسمين واللوز والورد، وتستقر على صندل ومسك وفانيليا. عطر نسائي زهري فاكهي حلو، يناسب الخريف والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Mandarin",
+      "Blackcurrant",
+      "Freesia"
+     ],
+     [
+      "ماندرين",
+      "كشمش أسود",
+      "فريزيا"
+     ]
+    ],
+    "heart": [
+     [
+      "Jasmine",
+      "Almond",
+      "Rose"
+     ],
+     [
+      "ياسمين",
+      "لوز",
+      "ورد"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Musk",
+      "Vanilla"
+     ],
+     [
+      "صندل",
+      "مسك",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "091_01.jpg",
+     "folder": "perfume-assets/091",
+     "archive": "part2"
+    },
+    {
+     "file": "091_02.jpg",
+     "folder": "perfume-assets/091",
+     "archive": "part2"
+    },
+    {
+     "file": "091_03.jpg",
+     "folder": "perfume-assets/091",
+     "archive": "part2"
+    },
+    {
+     "file": "091_04.jpg",
+     "folder": "perfume-assets/091",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/عطر-شيهانة-في-اي-بي-75مل-او-دو-بارفيوم/p1787563620",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 92,
+   "brand": "almajed-oud",
+   "nameEn": "Royal Patchouli",
+   "nameAr": "ملكي باتشولي",
+   "sourceNameEn": "Royal Patchouli From Legacy Collection 100Ml Edp",
+   "sourceNameAr": "عطر ملكي باتشولي من مجموعة الإرث 100مل او دو بارفيوم",
+   "lineEn": "Legacy Collection",
+   "lineAr": "مجموعة الإرث",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Malaki Patchouli opens with pineapple, apple and raspberry, moves into violet, cardamom and orange blossom, and ends on patchouli, vetiver and vanilla. A fruity woody unisex scent for daytime and occasions.",
+   "descriptionAr": "ملكي باتشولي يفتح بالأناناس والتفاح وتوت العليق، ثم قلب من البنفسج والهيل وزهر البرتقال، وينتهي على باتشولي ونجيل الهند وفانيليا. عطر للجنسين فاكهي خشبي، يناسب النهار والمناسبات.",
+   "notes": {
+    "top": [
+     [
+      "Pineapple",
+      "Apple",
+      "Raspberry"
+     ],
+     [
+      "أناناس",
+      "تفاح",
+      "توت العليق"
+     ]
+    ],
+    "heart": [
+     [
+      "Violet",
+      "Cardamom",
+      "Orange Blossom"
+     ],
+     [
+      "بنفسج",
+      "هيل",
+      "زهر برتقال"
+     ]
+    ],
+    "base": [
+     [
+      "Patchouli",
+      "Vetiver",
+      "Vanilla"
+     ],
+     [
+      "باتشولي",
+      "نجيل الهند",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "092_01.jpg",
+     "folder": "perfume-assets/092",
+     "archive": "part2"
+    },
+    {
+     "file": "092_02.jpg",
+     "folder": "perfume-assets/092",
+     "archive": "part2"
+    },
+    {
+     "file": "092_03.jpg",
+     "folder": "perfume-assets/092",
+     "archive": "part2"
+    },
+    {
+     "file": "092_04.jpg",
+     "folder": "perfume-assets/092",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-ملكي-باتشولي-من-مجموعة-الإرث-100مل-او-دو-بارفيوم/p905704214",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 93,
+   "brand": "almajed-oud",
+   "nameEn": "Gold Stone",
+   "nameAr": "جولد ستون",
+   "sourceNameEn": "Gold Stone From Classic Collection 100Ml Edp",
+   "sourceNameAr": "عطر جولد ستون من مجموعة كلاسيك 100مل او دو بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Gold Stone opens with berries, mandarin and cassis, opens into orange blossom, rose and jasmine, and settles on musk, vanilla and amber. A soft fruity floral for anyone, good through spring, summer and autumn.",
+   "descriptionAr": "جولد ستون يفتح بالتوت والماندرين والكاسيس، ثم قلب من زهر البرتقال والورد والياسمين، ويستقر على مسك وفانيليا وعنبر. عطر للجنسين زهري فاكهي ناعم، يناسب الربيع والصيف والخريف.",
+   "notes": {
+    "top": [
+     [
+      "Berry",
+      "Mandarin",
+      "Cassis"
+     ],
+     [
+      "توت",
+      "ماندرين",
+      "كاسيس"
+     ]
+    ],
+    "heart": [
+     [
+      "Orange Blossom",
+      "Rose",
+      "Jasmine"
+     ],
+     [
+      "زهر برتقال",
+      "ورد",
+      "ياسمين"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Vanilla",
+      "Amber"
+     ],
+     [
+      "مسك",
+      "فانيليا",
+      "عنبر"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "093_01.jpg",
+     "folder": "perfume-assets/093",
+     "archive": "part2"
+    },
+    {
+     "file": "093_02.jpg",
+     "folder": "perfume-assets/093",
+     "archive": "part2"
+    },
+    {
+     "file": "093_03.jpg",
+     "folder": "perfume-assets/093",
+     "archive": "part2"
+    },
+    {
+     "file": "093_04.jpg",
+     "folder": "perfume-assets/093",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-جولد-ستون-من-مجموعة-كلاسيك-100مل-او-دو-بارفيوم/p1884349118",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 94,
+   "brand": "almajed-oud",
+   "nameEn": "Powdery Pink",
+   "nameAr": "بودري بينك",
+   "sourceNameEn": "Powdery Pink From Lady Collection 95Ml Edp",
+   "sourceNameAr": "عطر بودري بينك 95مل او دو بارفيوم",
+   "lineEn": "Lady Collection",
+   "lineAr": "مجموعة ليدي",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 95,
+   "descriptionEn": "Powdery Pink opens with black grape, bergamot and mandarin, moves into peach, jasmine and vanilla, and settles on musk and a powdery veil. A delicate powdery women's scent for daytime and everyday wear.",
+   "descriptionAr": "بودري بنك تفتح بالعنب الأسود والبرغموت واليوسفي، ثم قلب من الخوخ والياسمين والفانيليا، وتستقر على مسك وعبير بودري. عطر نسائي بودري رقيق، يناسب النهار والاستخدام اليومي.",
+   "notes": {
+    "top": [
+     [
+      "Black Grape",
+      "Bergamot",
+      "Mandarin"
+     ],
+     [
+      "عنب أسود",
+      "برغموت",
+      "يوسفي"
+     ]
+    ],
+    "heart": [
+     [
+      "Peach",
+      "Jasmine",
+      "Vanilla"
+     ],
+     [
+      "خوخ",
+      "ياسمين",
+      "فانيليا"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Powdery Notes"
+     ],
+     [
+      "مسك",
+      "بودرية"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "094_01.jpg",
+     "folder": "perfume-assets/094",
+     "archive": "part2"
+    },
+    {
+     "file": "094_02.jpg",
+     "folder": "perfume-assets/094",
+     "archive": "part2"
+    },
+    {
+     "file": "094_03.jpg",
+     "folder": "perfume-assets/094",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/عطر-بودري-بينك-95مل-او-دو-بارفيوم/p190452558",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "الاسم الرسمي بودري بينك Powdery Pink."
+  },
+  {
+   "number": 95,
+   "brand": "almajed-oud",
+   "nameEn": "Glow",
+   "nameAr": "جلو",
+   "sourceNameEn": "Glow 100Ml Edp",
+   "sourceNameAr": "عطر جلو 100مل او دو بارفيوم",
+   "lineEn": null,
+   "lineAr": null,
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Glo opens with pink pepper and a strawberry touch, moves into a gourmand praline heart, and ends on soft musk. A sweet, elegant unisex scent for evenings and for anyone who likes creamy fragrances.",
+   "descriptionAr": "جلو يفتح بالفلفل الوردي مع لمسة فراولة، ثم قلب غورماند من البرالين، وينتهي على مسك ناعم. عطر للجنسين حلو وأنيق، يناسب المساء ولمن يحب الروائح الكريمية.",
+   "notes": {
+    "top": [
+     [
+      "Pink Pepper",
+      "Strawberry"
+     ],
+     [
+      "فلفل وردي",
+      "فراولة"
+     ]
+    ],
+    "heart": [
+     [
+      "Praline"
+     ],
+     [
+      "برالين"
+     ]
+    ],
+    "base": [
+     [
+      "Musk"
+     ],
+     [
+      "مسك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "095_01.jpg",
+     "folder": "perfume-assets/095",
+     "archive": "part2"
+    },
+    {
+     "file": "095_02.jpg",
+     "folder": "perfume-assets/095",
+     "archive": "part2"
+    },
+    {
+     "file": "095_03.jpg",
+     "folder": "perfume-assets/095",
+     "archive": "part2"
+    },
+    {
+     "file": "095_04.jpg",
+     "folder": "perfume-assets/095",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-جلو-100مل-او-دو-بارفيوم/p1754936885",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 96,
+   "brand": "almajed-oud",
+   "nameEn": "Royal",
+   "nameAr": "رويال",
+   "sourceNameEn": "Royal From Classic Collection 100Ml Edp",
+   "sourceNameAr": "عطر رويال من مجموعة كلاسيك 100مل او دو بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Royal opens with pineapple, ginger and bergamot, opens into lavender, nutmeg and orange blossom, and ends on sandalwood, patchouli and guaiac. A warm citrus-woody men's scent for the evening.",
+   "descriptionAr": "رويال يفتح بالأناناس والزنجبيل والبرغموت، ثم قلب من الخزامي وجوزة الطيب وزهر البرتقال، وينتهي على صندل وباتشولي وخشب الغاياك. عطر رجالي حمضي خشبي دافئ، يناسب المساء.",
+   "notes": {
+    "top": [
+     [
+      "Pineapple",
+      "Ginger",
+      "Bergamot"
+     ],
+     [
+      "أناناس",
+      "زنجبيل",
+      "برغموت"
+     ]
+    ],
+    "heart": [
+     [
+      "Lavender",
+      "Nutmeg",
+      "Orange Blossom"
+     ],
+     [
+      "خزامي",
+      "جوزة الطيب",
+      "زهر برتقال"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Patchouli",
+      "Guaiac Wood"
+     ],
+     [
+      "صندل",
+      "باتشولي",
+      "غاياك"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "096_01.jpg",
+     "folder": "perfume-assets/096",
+     "archive": "part2"
+    },
+    {
+     "file": "096_02.jpg",
+     "folder": "perfume-assets/096",
+     "archive": "part2"
+    },
+    {
+     "file": "096_03.jpg",
+     "folder": "perfume-assets/096",
+     "archive": "part2"
+    },
+    {
+     "file": "096_04.jpg",
+     "folder": "perfume-assets/096",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-رويال-من-مجموعة-كلاسيك-100مل-او-دو-بارفيوم/p1364036134",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 97,
+   "brand": "almajed-oud",
+   "nameEn": "Ice",
+   "nameAr": "أيس",
+   "sourceNameEn": "Ice From Wood Collection 150Ml Edp",
+   "sourceNameAr": "عطر أيس من مجموعة وود 150مل او دو بارفيوم",
+   "lineEn": "Wood Collection",
+   "lineAr": "مجموعة وود",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 150,
+   "descriptionEn": "Ice opens with bergamot, pink pepper and pear blossom, moves into tuberose, jasmine and ylang ylang, and ends on amber, patchouli and vanilla. A fresh floral amber for anyone, made for daytime.",
+   "descriptionAr": "آيس يفتح بالبرغموت والفلفل الوردي وزهر الكمثرى، ثم قلب من توبي روز والياسمين واليلانغ، وينتهي على عنبر وباتشولي وفانيليا. عطر للجنسين زهري عنبري منعش، يناسب النهار.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Pink Pepper",
+      "Pear Blossom"
+     ],
+     [
+      "برغموت",
+      "فلفل وردي",
+      "زهر كمثرى"
+     ]
+    ],
+    "heart": [
+     [
+      "Toffee Rose",
+      "Jasmine",
+      "Ylang Ylang"
+     ],
+     [
+      "توبي روز",
+      "ياسمين",
+      "يلانغ"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Patchouli",
+      "Vanilla"
+     ],
+     [
+      "عنبر",
+      "باتشولي",
+      "فانيليا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "097_01.jpg",
+     "folder": "perfume-assets/097",
+     "archive": "part2"
+    },
+    {
+     "file": "097_02.jpg",
+     "folder": "perfume-assets/097",
+     "archive": "part2"
+    },
+    {
+     "file": "097_03.png",
+     "folder": "perfume-assets/097",
+     "archive": "part2"
+    },
+    {
+     "file": "097_04.jpg",
+     "folder": "perfume-assets/097",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-أيس-من-مجموعة-وود-150مل-او-دو-بارفيوم/p231170622",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 98,
+   "brand": "almajed-oud",
+   "nameEn": "Abaq",
+   "nameAr": "عبق",
+   "sourceNameEn": "Abaq From Legacy Collection 100Ml Edp",
+   "sourceNameAr": "عطر عبق من مجموعة الإرث 100مل او دو بارفيوم",
+   "lineEn": "Legacy Collection",
+   "lineAr": "مجموعة الإرث",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Abaq opens with bergamot and spices, moves into a warm heart of rosewood and cinnamon, and ends on cedar, sandalwood, patchouli and musk. A woody spicy unisex scent with staying power, best in autumn and winter.",
+   "descriptionAr": "عبق يفتح بالبرغموت والتوابل، ثم قلب دافئ من خشب الورد والقرفة، وينتهي على أرز وصندل وباتشولي ومسك. عطر للجنسين خشبي توابلي، ثابت، يناسب الخريف والشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Spices"
+     ],
+     [
+      "برغموت",
+      "توابل"
+     ]
+    ],
+    "heart": [
+     [
+      "Rosewood",
+      "Cinnamon"
+     ],
+     [
+      "خشب الورد",
+      "قرفة"
+     ]
+    ],
+    "base": [
+     [
+      "Sandalwood",
+      "Patchouli",
+      "Cedar"
+     ],
+     [
+      "صندل",
+      "باتشولي",
+      "أرز"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "098_01.webp",
+     "folder": "perfume-assets/098",
+     "archive": "part2"
+    },
+    {
+     "file": "098_02.webp",
+     "folder": "perfume-assets/098",
+     "archive": "part2"
+    },
+    {
+     "file": "098_03.webp",
+     "folder": "perfume-assets/098",
+     "archive": "part2"
+    },
+    {
+     "file": "098_04.webp",
+     "folder": "perfume-assets/098",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-عبق-من-مجموعة-الإرث-100مل-او-دو-بارفيوم/p2131861697",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مرجّح",
+   "internalNote": "اخترت عطر عبق من مجموعة الإرث 100مل؛ يوجد أيضاً عبق 75مل."
+  },
+  {
+   "number": 99,
+   "brand": "almajed-oud",
+   "nameEn": "Hakem",
+   "nameAr": "حاكم",
+   "sourceNameEn": "Hakem From Classic Collection 100Ml Edp",
+   "sourceNameAr": "عطر حاكم من مجموعة كلاسيك 100مل او دو بارفيوم",
+   "lineEn": "Classic Collection",
+   "lineAr": "مجموعة كلاسيك",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Hakem opens with saffron, fig and mandarin, moves into rose, geranium and warm pepper, and ends on amber, moss and patchouli. A woody oriental for men, formal and evening, made for winter.",
+   "descriptionAr": "حاكم يفتح بالزعفران والتين واليوسفي، ثم قلب من الورد وإبرة الراعي مع فلفل دافئ، وينتهي على عنبر وطحالب وباتشولي. عطر رجالي شرقي خشبي، رسمي ومسائي، يناسب الشتاء.",
+   "notes": {
+    "top": [
+     [
+      "Saffron",
+      "Fig",
+      "Mandarin"
+     ],
+     [
+      "زعفران",
+      "تين",
+      "يوسفي"
+     ]
+    ],
+    "heart": [
+     [
+      "Rose",
+      "Geranium",
+      "Pepper"
+     ],
+     [
+      "ورد",
+      "إبرة الراعي",
+      "فلفل"
+     ]
+    ],
+    "base": [
+     [
+      "Amber",
+      "Mosses",
+      "Patchouli"
+     ],
+     [
+      "عنبر",
+      "طحالب",
+      "باتشولي"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "099_01.jpg",
+     "folder": "perfume-assets/099",
+     "archive": "part2"
+    },
+    {
+     "file": "099_02.jpg",
+     "folder": "perfume-assets/099",
+     "archive": "part2"
+    },
+    {
+     "file": "099_03.jpg",
+     "folder": "perfume-assets/099",
+     "archive": "part2"
+    },
+    {
+     "file": "099_04.jpg",
+     "folder": "perfume-assets/099",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://sa.almajed4oud.com/ar/عطر-حاكم-من-مجموعة-كلاسيك-100مل-او-دو-بارفيوم/p161079711",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  },
+  {
+   "number": 100,
+   "brand": "almajed-oud",
+   "nameEn": "Mirage",
+   "nameAr": "سراب",
+   "sourceNameEn": "Mirage From Legacy Collection 100Ml Edp",
+   "sourceNameAr": "عطر سراب من مجموعة الإرث 100مل او دو بارفيوم",
+   "lineEn": "Legacy Collection",
+   "lineAr": "مجموعة الإرث",
+   "concentration": "Eau de Parfum",
+   "sizeMl": 100,
+   "descriptionEn": "Mirage opens with bergamot and pink pepper, moves into a warm French floral heart with a touch of amber, and ends on musk, vetiver and akigala wood. A woody spicy unisex scent that works day and night.",
+   "descriptionAr": "ميراج (سراب) يفتح بالبرغموت والفلفل الوردي، ثم قلب زهري فرنسي دافئ بلمسة عنبر، وينتهي على مسك ونجيل الهند وخشب الأكيغالا. عطر للجنسين خشبي توابلي، يناسب النهار والمساء.",
+   "notes": {
+    "top": [
+     [
+      "Bergamot",
+      "Pink Pepper"
+     ],
+     [
+      "برغموت",
+      "فلفل وردي"
+     ]
+    ],
+    "heart": [
+     [
+      "White Flowers",
+      "Amber"
+     ],
+     [
+      "زهور بيضاء",
+      "عنبر"
+     ]
+    ],
+    "base": [
+     [
+      "Musk",
+      "Vetiver",
+      "Akigalawood"
+     ],
+     [
+      "مسك",
+      "نجيل الهند",
+      "أكيغالا"
+     ]
+    ],
+    "key": [
+     [],
+     []
+    ]
+   },
+   "accordEn": null,
+   "accordAr": null,
+   "images": [
+    {
+     "file": "100_01.jpg",
+     "folder": "perfume-assets/100",
+     "archive": "part2"
+    },
+    {
+     "file": "100_02.jpg",
+     "folder": "perfume-assets/100",
+     "archive": "part2"
+    },
+    {
+     "file": "100_03.jpg",
+     "folder": "perfume-assets/100",
+     "archive": "part2"
+    },
+    {
+     "file": "100_04.jpg",
+     "folder": "perfume-assets/100",
+     "archive": "part2"
+    }
+   ],
+   "sourceUrl": "https://global.almajed4oud.com/ar/عطر-سراب-من-مجموعة-الإرث-100مل-او-دو-بارفيوم/p480631098",
+   "imageSource": "official brand site",
+   "notesSource": "official brand site",
+   "catalogKind": "إضافة من التشكيلة",
+   "dataStatus": "مطابق",
+   "internalNote": null
+  }
+ ]
+}

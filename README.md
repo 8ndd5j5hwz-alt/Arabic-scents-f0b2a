@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ARABIC SCENTS — العطور العربية
 
-## Getting Started
+Bilingual (English / Arabic RTL) luxury perfume store with a real-time 3D hero, 3D product viewer, full e-commerce flow and an admin dashboard.
 
-First, run the development server:
+**Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · three.js + React Three Fiber + drei · GSAP · Motion · Lenis · Drizzle ORM on PostgreSQL (PGlite locally) · jose + bcrypt auth.
+
+---
+
+## 1. Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local          # set ADMIN_EMAIL / ADMIN_PASSWORD at least
+npm run db:setup                    # migrations + starter content + 100-product catalogue + admin user
+npm run dev                         # http://localhost:3000  ·  admin: /admin
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+With no `DATABASE_URL` the app uses an embedded PGlite database in `./.data/` (one process at a time; stop `npm run dev` before running `db:setup`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Useful scripts: `npm run build`, `npm run lint`, `npm run typecheck`, `npm run db:generate` (after editing `src/lib/db/schema.ts`).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Graphics tier can be forced for testing with `?gfx=high`, `?gfx=low` or `?gfx=none` (static fallback, as used without WebGL).
 
-## Learn More
+## 2. Deploy
 
-To learn more about Next.js, take a look at the following resources:
+Recommended: **Vercel + Neon (or Supabase) Postgres + Supabase Storage** for uploads.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Create a Postgres database and copy its connection string.
+2. Create a Supabase Storage bucket called `media` (public read).
+3. In the host, set the variables from `.env.example`: `DATABASE_URL`, `AUTH_SECRET` (`openssl rand -base64 48`), `NEXT_PUBLIC_SITE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_BUCKET`, `NEXT_PUBLIC_MEDIA_HOST`, optionally `NEXT_PUBLIC_GTM_ID`.
+4. Initialise the database once from your machine: `DATABASE_URL=… ADMIN_EMAIL=… ADMIN_PASSWORD=… npm run db:setup`.
+5. Deploy (`npm run build` / `npm start` on any Node 20+ host, or push to Vercel).
+6. Sign in at `/admin`, set prices, stock, shipping rates, contact details and currency.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+On a single VPS (no Supabase) uploads are written to `public/uploads/` — keep that folder on persistent disk.
 
-## Deploy on Vercel
+## 3. Content & assets
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| What | Where |
+| --- | --- |
+| Product photos (from the two archive zips) | copy to `public/assets/products/NNN/NNN_01.jpg` … then `npm run db:setup` (attaches them to products that have none) — or upload per product in Admin |
+| 3D bottle models | Admin → product → upload `.glb` (≤ 40 MB, Draco/meshopt compressed recommended). Without one, an illustrative procedural bottle is shown and labelled as such |
+| Hero / campaign / collection films | Admin → Banners & videos / Collections (MP4 + WebM + poster). Without a film, a labelled procedural scene is shown |
+| Editorial pages, FAQ, policies | Admin → Editorial pages (EN + AR). Policy pages ship as DRAFT and must be reviewed |
+| Brand marks | `public/assets/brand/` (from the Brand Identity PDF) |
+| Catalogue source | `data/catalog/` (`scripts/catalog_to_json.py` converts the spreadsheet to `catalog.json`) |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Re-running `db:setup` never overwrites admin edits, prices or stock. `CATALOG_OVERWRITE=1` re-applies catalogue text deliberately.
+
+## 4. Commerce rules
+
+* Prices are stored per size in minor units; a size without a price shows “Price coming soon” and cannot be bought.
+* Totals, coupons, shipping and stock are always recalculated on the server (`src/lib/pricing.ts`, `src/lib/actions/checkout.ts`); stock is decremented in a transaction and returned when an order is cancelled with “restock”.
+* Payment: cash on delivery is live. The card gateway is a prepared integration point in `src/lib/payments.ts` (Stripe / Checkout.com / Tap / PayTabs / Paymob) — to be connected once merchant credentials exist.
+* Reviews are only published after moderation; there is no seeded or invented review content.
+
+## 5. Roles
+
+* `admin` — everything (orders, customers, coupons, shipping, settings, deletes).
+* `editor` — catalogue, collections, brands, banners, editorial content, review moderation.
+* `customer` — storefront account and order history.
+
+## 6. Structure
+
+```
+src/app/[lang]/…      storefront (en, ar)        src/app/admin/…        dashboard
+src/app/api/…         search, quick view, quote   src/lib/actions/…      server actions
+src/components/three  3D scenes                   src/lib/db             schema, client, seed data
+src/lib/i18n          dictionaries                scripts/               db setup, catalogue import
+```

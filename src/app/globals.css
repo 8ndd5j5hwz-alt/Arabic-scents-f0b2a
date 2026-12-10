@@ -1,26 +1,239 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ───────────────────────── ARABIC SCENTS — design tokens ───────────────────────── */
+@theme {
+  --color-ink: #080808;
+  --color-ink-2: #15110e;
+  --color-ink-3: #1e1813;
+  --color-ivory: #f2eee5;
+  --color-ivory-dim: #bdb6a8;
+  --color-gold: #b89a62;
+  --color-champagne: #d6c19a;
+  --color-oud: #38271f;
+  --color-line: rgb(184 154 98 / 0.22);
+  --color-danger: #d27a6b;
+  --color-success: #a9b98a;
+
+  --font-display: var(--font-cormorant), "Times New Roman", serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-arabic-display: var(--font-amiri), var(--font-naskh), serif;
+  --font-arabic: var(--font-naskh), serif;
+
+  --text-display: clamp(3rem, 8.5vw, 8.5rem);
+  --text-h1: clamp(2.4rem, 5.4vw, 5.2rem);
+  --text-h2: clamp(2rem, 3.8vw, 3.6rem);
+  --text-h3: clamp(1.5rem, 2.2vw, 2.1rem);
+
+  --tracking-luxe: 0.32em;
+  --tracking-wide2: 0.18em;
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --animate-shimmer: shimmer 3.2s var(--ease-silk) infinite;
+  --animate-drift: drift 18s ease-in-out infinite alternate;
+  --animate-rise: rise 14s linear infinite;
+  --animate-beam: beam 9s ease-in-out infinite alternate;
+
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Keyframes (kept global so procedural scenes can reference them by name) */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes drift {
+  0% { transform: translate3d(-3%, 2%, 0) scale(1); }
+  100% { transform: translate3d(3%, -2%, 0) scale(1.08); }
+}
+@keyframes rise {
+  0% { transform: translate3d(0, 20%, 0) scale(0.9); opacity: 0; }
+  20% { opacity: 0.55; }
+  100% { transform: translate3d(4%, -60%, 0) scale(1.4); opacity: 0; }
+}
+@keyframes beam {
+  0% { opacity: 0.25; transform: skewX(-12deg) translateX(-4%); }
+  100% { opacity: 0.6; transform: skewX(-12deg) translateX(4%); }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Arabic: swap the type families everywhere */
+:root[dir="rtl"] {
+  --font-display: var(--font-amiri), var(--font-naskh), serif;
+  --font-sans: var(--font-naskh), var(--font-manrope), sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
   }
+  body {
+    background: var(--color-ink);
+    color: var(--color-ivory);
+    font-family: var(--font-sans);
+    font-feature-settings: "kern", "liga";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 1px solid var(--color-champagne);
+    outline-offset: 3px;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+  /* Brand guide §06: Arabic set slightly larger than Latin, with more generous leading, no diacritics in headings */
+  :root[dir="rtl"] h1, :root[dir="rtl"] h2, :root[dir="rtl"] h3, :root[dir="rtl"] h4 {
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+  :root[dir="rtl"] body { font-size: 1.06rem; line-height: 1.9; }
+  img { max-width: 100%; }
+  input, select, textarea { font: inherit; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .container-luxe {
+    width: 100%;
+    max-width: 1520px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+  }
+  .display-caps { text-transform: uppercase; letter-spacing: 0.08em; }
+  :root[dir="rtl"] .display-caps { text-transform: none; letter-spacing: 0; }
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    letter-spacing: var(--tracking-luxe);
+    text-transform: uppercase;
+    color: var(--color-gold);
+  }
+  :root[dir="rtl"] .eyebrow { letter-spacing: 0.08em; font-size: 0.8rem; }
+
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 3.25rem;
+    padding: 0 2.1rem;
+    font-size: 0.7rem;
+    letter-spacing: var(--tracking-wide2);
+    text-transform: uppercase;
+    transition: color 0.5s var(--ease-luxe), background-color 0.5s var(--ease-luxe), border-color 0.5s var(--ease-luxe);
+    overflow: hidden;
+    isolation: isolate;
+    white-space: nowrap;
+  }
+  :root[dir="rtl"] .btn { letter-spacing: 0.04em; font-size: 0.85rem; }
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.6s var(--ease-luxe);
+  }
+  .btn:hover::before { transform: scaleX(1); transform-origin: left; }
+  :root[dir="rtl"] .btn::before { transform-origin: left; }
+  :root[dir="rtl"] .btn:hover::before { transform-origin: right; }
+  .btn:disabled { opacity: 0.45; pointer-events: none; }
+
+  /* Guide §05: gold is for threads & small details only, never large fills */
+  .btn-gold { background: var(--color-ivory); color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-gold); }
+  .btn-gold::before { background: var(--color-champagne); }
+  .btn-ghost { border: 1px solid rgb(214 193 154 / 0.45); color: var(--color-ivory); }
+  .btn-ghost::before { background: var(--color-ivory); }
+  .btn-ghost:hover { color: var(--color-ink); border-color: var(--color-ivory); }
+  .btn-ivory { background: transparent; color: var(--color-champagne); border: 1px solid var(--color-gold); }
+  .btn-ivory::before { background: rgb(184 154 98 / 0.14); }
+
+  .link-luxe {
+    position: relative;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.5s var(--ease-luxe);
+    padding-bottom: 2px;
+  }
+  .link-luxe:hover { background-size: 100% 1px; background-position: 0 100%; }
+
+  .field {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid rgb(214 193 154 / 0.3);
+    padding: 0.85rem 0;
+    color: var(--color-ivory);
+    transition: border-color 0.3s;
+    border-radius: 0;
+  }
+  .field::placeholder { color: rgb(189 182 168 / 0.55); }
+  .field:focus { outline: none; border-color: var(--color-champagne); }
+  .field-box {
+    width: 100%;
+    background: rgb(21 17 14 / 0.7);
+    border: 1px solid rgb(214 193 154 / 0.2);
+    padding: 0.8rem 1rem;
+    color: var(--color-ivory);
+    transition: border-color 0.3s;
+  }
+  .field-box:focus { outline: none; border-color: var(--color-champagne); }
+  select.field-box option { background: var(--color-ink-2); }
+  .label {
+    display: block;
+    font-size: 0.66rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-ivory-dim);
+    margin-bottom: 0.35rem;
+  }
+  :root[dir="rtl"] .label { letter-spacing: 0; font-size: 0.8rem; }
+
+  .gold-text {
+    background: linear-gradient(100deg, #8c7244 0%, #d6c19a 30%, #f3e6c8 50%, #d6c19a 70%, #8c7244 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hairline { height: 1px; background: linear-gradient(90deg, transparent, var(--color-gold), transparent); opacity: 0.5; }
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("/assets/patterns/grain.svg");
+    opacity: 0.08;
+    mix-blend-mode: overlay;
+  }
+  .prose-luxe p { margin-bottom: 1.1em; line-height: 1.85; color: rgb(242 238 229 / 0.78); }
+  .prose-luxe h3 { margin: 2em 0 0.6em; font-size: 1.6rem; color: var(--color-champagne); }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+}
+
+/* Lenis smooth scroll */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }

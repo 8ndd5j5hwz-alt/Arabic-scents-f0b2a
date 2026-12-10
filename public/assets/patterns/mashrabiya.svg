@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none" stroke="#B89A62" stroke-width="1">
+  <!-- 8-point star lattice (khatam) — ARABIC SCENTS pattern library -->
+  <g transform="translate(60 60)">
+    <rect x="-26" y="-26" width="52" height="52"/>
+    <rect x="-26" y="-26" width="52" height="52" transform="rotate(45)"/>
+    <circle r="12"/>
+  </g>
+  <path d="M0 0 L23 23 M120 0 L97 23 M0 120 L23 97 M120 120 L97 97 M60 0 V23 M60 120 V97 M0 60 H23 M120 60 H97"/>
+</svg>
