@@ -24,7 +24,11 @@ async function create(): Promise<DB> {
     // Hosted preview without Postgres: load the bundled snapshot into memory (changes are not kept).
     const fs = await import("node:fs");
     const path = await import("node:path");
-    const file = fs.readFileSync(path.join(process.cwd(), "data/preview-db.tar.gz"));
+    const rel = "data/preview-db.tar.gz";
+    const candidates = [process.cwd(), process.env.LAMBDA_TASK_ROOT ?? "", "/var/task"].filter(Boolean).map((d) => path.join(d, rel));
+    const found = candidates.find((f) => fs.existsSync(f));
+    if (!found) throw new Error("Preview database snapshot not found: " + candidates.join(", "));
+    const file = fs.readFileSync(found);
     const client = await PGlite.create({ loadDataDir: new Blob([file]) });
     return drizzle(client, { schema }) as unknown as DB;
   }
@@ -41,7 +45,12 @@ export function isPreview() {
 }
 
 export function getDb(): Promise<DB> {
-  if (!g.__asDb) g.__asDb = create();
+  if (!g.__asDb) {
+    g.__asDb = create().catch((e) => {
+      g.__asDb = undefined; // retry on the next request instead of caching the failure
+      throw e;
+    });
+  }
   return g.__asDb;
 }
 
