@@ -91,3 +91,14 @@ src/lib/i18n          dictionaries                scripts/               db setu
 2. With no `DATABASE_URL`, the site runs in **preview mode**: it loads the bundled snapshot `data/preview-db.tar.gz` into an in-memory PGlite. Orders and admin edits are NOT kept (they reset when the function restarts). A banner says so.
 3. To go live, set `DATABASE_URL` (e.g. a free Neon Postgres), `AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `NEXT_PUBLIC_SITE_URL` in Netlify env vars and redeploy; run `npm run db:setup` once against that database.
 4. Rebuild the snapshot after catalogue changes: `ADMIN_EMAIL=... ADMIN_PASSWORD=... npm run db:snapshot`.
+
+## Cloudflare Pages (free, static)
+
+Connect the repository in Cloudflare → Workers & Pages → Create → Pages → Connect to Git, then:
+- Framework preset: **None**
+- Build command: `npm run build:cf`
+- Build output directory: `out`
+
+`build:cf` builds Next.js, crawls every page against the bundled preview database into `./out`, and adds `_worker.js`
+(search, wishlist, quick view and filter pages). The static site has no admin and no checkout; prices and orders need the
+server version with a real Postgres.
