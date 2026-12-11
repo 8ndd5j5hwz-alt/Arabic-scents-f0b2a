@@ -2,6 +2,7 @@ import "server-only";
 import { cookies } from "next/headers";
 import { SignJWT, jwtVerify } from "jose";
 import bcrypt from "bcryptjs";
+import { createHash } from "node:crypto";
 import { eq } from "drizzle-orm";
 import { cache } from "react";
 import { getDb, schema } from "./db";
@@ -13,7 +14,10 @@ export type Role = "customer" | "editor" | "admin";
 export type Session = { userId: string; role: Role; name: string; email: string };
 
 function secret() {
-  const s = process.env.AUTH_SECRET;
+  // Prefer AUTH_SECRET. If only DATABASE_URL is set (e.g. a quick Vercel preview), derive a stable secret from it.
+  const s =
+    process.env.AUTH_SECRET ||
+    (process.env.DATABASE_URL ? createHash("sha256").update(`as-session:${process.env.DATABASE_URL}`).digest("base64") : undefined);
   if (!s || s.length < 32) {
     if (process.env.NODE_ENV === "production" && process.env.NEXT_PHASE !== "phase-production-build") {
       throw new Error("AUTH_SECRET must be set to a random string of at least 32 characters");

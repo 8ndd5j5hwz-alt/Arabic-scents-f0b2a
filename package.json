@@ -9,7 +9,8 @@
     "lint": "eslint",
     "db:generate": "drizzle-kit generate",
     "db:setup": "tsx --env-file-if-exists=.env.local scripts/db-setup.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "vercel-build": "node -e \"if(!process.env.DATABASE_URL){console.error('DATABASE_URL is missing: add a Postgres database in Vercel > Storage');process.exit(1)}\" && tsx scripts/db-setup.ts && next build"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",

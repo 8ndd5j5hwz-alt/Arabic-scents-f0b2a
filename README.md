@@ -23,6 +23,17 @@ Graphics tier can be forced for testing with `?gfx=high`, `?gfx=low` or `?gfx=no
 
 ## 2. Deploy
 
+### Quick preview on Vercel (about 5 minutes)
+
+1. vercel.com → Add New → Project → import the `Arabic-scents` GitHub repo.
+2. Before deploying, open Environment Variables and add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (10+ characters).
+3. Deploy once (it stops and asks for a database), then Storage → Create → Neon Postgres → connect to the project, and Redeploy.
+   The `vercel-build` script creates the tables, the catalogue and the admin account automatically.
+
+Uploads from the admin need Supabase Storage on Vercel (below); everything else works in the preview.
+
+### Full production setup
+
 Recommended: **Vercel + Neon (or Supabase) Postgres + Supabase Storage** for uploads.
 
 1. Create a Postgres database and copy its connection string.
