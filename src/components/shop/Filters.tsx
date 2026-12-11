@@ -13,12 +13,14 @@ export function Filters({
   families,
   categories,
   hideCollection = false,
+  hideBrand = false,
 }: {
   brands: Opt[];
   collections: Opt[];
   families: Opt[];
   categories: Opt[];
   hideCollection?: boolean;
+  hideBrand?: boolean;
 }) {
   const { t } = useStore();
   const sp = useSearchParams();
@@ -63,7 +65,7 @@ export function Filters({
 
   const panel = (
     <div>
-      {group("brand", t.shop.brand, brands)}
+      {!hideBrand && group("brand", t.shop.brand, brands)}
       {!hideCollection && group("collection", t.shop.collection, collections)}
       {group("family", t.shop.family, families)}
       {categories.length > 0 && group("category", t.shop.category, categories)}

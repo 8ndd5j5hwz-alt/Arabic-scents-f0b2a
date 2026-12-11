@@ -2,6 +2,16 @@ import type { Dictionary } from "./en";
 
 const ar: Dictionary = {
   brand: { name: "العطور العربية", nameAlt: "ARABIC SCENTS", tagline: "دار العطور العربية" },
+  houses: {
+    eyebrow: "دور العطور",
+    title: "دور العطور",
+    subtitle: "أربع دور عربية على رف واحد مختار.",
+    fragrances: "{n} عطرًا",
+    discover: "اكتشف الدار",
+    official: "الموقع الرسمي",
+    carriedBy: "متوفرة لدى العطور العربية",
+  },
+  whatsapp: { ask: "اسأل عن هذا العطر عبر واتساب", message: "مرحبًا العطور العربية، أود الاستفسار عن {name} ({url})" },
   nav: {
     brands: "دور العطور",
     allBrands: "جميع الدور",

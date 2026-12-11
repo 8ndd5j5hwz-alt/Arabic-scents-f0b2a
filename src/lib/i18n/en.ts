@@ -1,5 +1,15 @@
 const en = {
   brand: { name: "ARABIC SCENTS", nameAlt: "العطور العربية", tagline: "Maison de Parfum Arabe" },
+  houses: {
+    eyebrow: "The houses",
+    title: "Perfume houses",
+    subtitle: "Four Arabian houses, one curated shelf.",
+    fragrances: "{n} fragrances",
+    discover: "Discover the house",
+    official: "Official website",
+    carriedBy: "Carried by ARABIC SCENTS",
+  },
+  whatsapp: { ask: "Ask about this fragrance on WhatsApp", message: "Hello ARABIC SCENTS, I'd like to ask about {name} ({url})" },
   nav: {
     brands: "Perfume houses",
     allBrands: "All houses",

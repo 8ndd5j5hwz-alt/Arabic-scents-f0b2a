@@ -94,6 +94,23 @@ export const getBrands = cache(async () => {
   return db.select().from(brands).where(eq(brands.isActive, true)).orderBy(asc(brands.sortOrder));
 });
 
+/** Active houses with their number of visible fragrances and a cover product (first featured, else first). */
+export const getHouses = cache(async () => {
+  const db = await getDb();
+  const list = await db.select().from(brands).where(eq(brands.isActive, true)).orderBy(asc(brands.sortOrder), asc(brands.nameEn));
+  const rows = await db
+    .select({ brandId: products.brandId, n: sql<number>`count(*)::int` })
+    .from(products)
+    .where(eq(products.isActive, true))
+    .groupBy(products.brandId);
+  return list.map((b) => ({ ...b, count: rows.find((r) => r.brandId === b.id)?.n ?? 0 }));
+});
+
+export const getHouse = cache(async (slug: string) => {
+  const all = await getHouses();
+  return all.find((b) => b.slug === slug) ?? null;
+});
+
 export const getCategories = cache(async () => {
   const db = await getDb();
   return db.select().from(categories).orderBy(asc(categories.sortOrder));

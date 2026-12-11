@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Truck, Gift, ExternalLink } from "lucide-react";
-import { getDictionary, isLocale } from "@/lib/i18n";
+import { Truck, Gift, ExternalLink, MessageCircle } from "lucide-react";
+import { fmt, getDictionary, isLocale } from "@/lib/i18n";
 import { getApprovedReviews, getProduct, getRelated, getSettings, productDetail } from "@/lib/data";
 import { ProductGallery } from "@/components/shop/ProductGallery";
 import { AddToBag } from "@/components/shop/AddToBag";
@@ -92,7 +92,7 @@ export default async function ProductPage({ params }: P) {
         <ol className="flex flex-wrap gap-2">
           <li><Link href={`/${lang}`} className="hover:text-ivory">{t.nav.home}</Link> /</li>
           <li><Link href={`/${lang}/shop`} className="hover:text-ivory">{t.nav.shop}</Link> /</li>
-          <li><Link href={`/${lang}/shop?brand=${p.brandSlug}`} className="hover:text-ivory">{p.brand}</Link> /</li>
+          <li><Link href={`/${lang}/houses/${p.brandSlug}`} className="hover:text-ivory">{p.brand}</Link> /</li>
           <li aria-current="page" className="text-ivory">{p.name}</li>
         </ol>
       </nav>
@@ -102,7 +102,7 @@ export default async function ProductPage({ params }: P) {
           <ProductGallery images={p.images} bottle={p.bottle} modelUrl={p.modelUrl} videoMp4={p.videoMp4} videoWebm={p.videoWebm} name={p.name} brand={p.brand} />
         </div>
         <div>
-          <Link href={`/${lang}/shop?brand=${p.brandSlug}`} className="eyebrow hover:text-champagne">
+          <Link href={`/${lang}/houses/${p.brandSlug}`} className="eyebrow hover:text-champagne">
             {p.brand}
           </Link>
           <h1 className="mt-4 font-display text-[length:var(--text-h2)] leading-[1.02]">{p.name}</h1>
@@ -114,6 +114,19 @@ export default async function ProductPage({ params }: P) {
           <div className="mt-8">
             <AddToBag p={p} />
           </div>
+          {settings.whatsapp && settings.whatsapp.replace(/\D/g, "").length >= 8 && (
+            <a
+              href={`https://wa.me/${settings.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
+                fmt(t.whatsapp.message, { name: p.name, url: `${process.env.NEXT_PUBLIC_SITE_URL ?? ""}/${lang}/products/${p.slug}` }),
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-luxe mt-5 inline-flex items-center gap-2 text-sm text-ivory-dim hover:text-ivory"
+            >
+              <MessageCircle className="h-4 w-4 text-gold" strokeWidth={1.4} />
+              {t.whatsapp.ask}
+            </a>
+          )}
 
           <StarDivider className="my-12 justify-start" />
           <div className="prose-luxe max-w-xl">

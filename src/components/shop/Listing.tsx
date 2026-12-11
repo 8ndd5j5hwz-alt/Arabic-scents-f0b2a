@@ -12,6 +12,7 @@ export async function Listing({
   basePath,
   searchParams,
   hideCollection = false,
+  hideBrand = false,
   listName,
 }: {
   lang: Locale;
@@ -20,6 +21,7 @@ export async function Listing({
   basePath: string;
   searchParams: Record<string, string | string[] | undefined>;
   hideCollection?: boolean;
+  hideBrand?: boolean;
   listName: string;
 }) {
   const [{ items, total }, brands, collections, families, categories] = await Promise.all([
@@ -38,6 +40,7 @@ export async function Listing({
       <Suspense>
         <Filters
           hideCollection={hideCollection}
+          hideBrand={hideBrand}
           brands={brands.map((b) => ({ value: b.slug, label: L(b, "name", lang) }))}
           collections={collections.map((c) => ({ value: c.slug, label: L(c, "name", lang), count: c.count }))}
           families={families.map((f) => ({ value: f.en, label: f.label }))}

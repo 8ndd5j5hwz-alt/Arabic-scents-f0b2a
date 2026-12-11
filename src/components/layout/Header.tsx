@@ -147,11 +147,11 @@ export function Header({
                       </ul>
                     </div>
                     <div className="col-span-4">
-                      <p className="eyebrow mb-6">{t.nav.brands}</p>
+                      <Link href={`${base}/houses`} className="eyebrow mb-6 block hover:text-champagne">{t.nav.brands}</Link>
                       <ul className="grid grid-cols-1 gap-3">
                         {brands.map((b) => (
                           <li key={b.slug}>
-                            <Link href={`${base}/shop?brand=${b.slug}`} className="link-luxe text-sm tracking-wide text-ivory-dim hover:text-ivory">
+                            <Link href={`${base}/houses/${b.slug}`} className="link-luxe text-sm tracking-wide text-ivory-dim hover:text-ivory">
                               {b.name}
                             </Link>
                           </li>
@@ -226,11 +226,11 @@ export function Header({
                   </motion.li>
                 ))}
               </ul>
-              <p className="eyebrow mb-4 mt-12">{t.nav.brands}</p>
+              <Link href={`${base}/houses`} className="eyebrow mb-4 mt-12 block">{t.nav.brands}</Link>
               <ul className="grid grid-cols-2 gap-3 text-sm text-ivory-dim">
                 {brands.map((b) => (
                   <li key={b.slug}>
-                    <Link href={`${base}/shop?brand=${b.slug}`}>{b.name}</Link>
+                    <Link href={`${base}/houses/${b.slug}`}>{b.name}</Link>
                   </li>
                 ))}
               </ul>

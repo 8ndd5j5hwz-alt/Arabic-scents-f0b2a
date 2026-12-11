@@ -39,7 +39,7 @@ export default async function About({ params }: { params: Promise<{ lang: string
         <ul className="mt-12 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
           {brands.map((b) => (
             <li key={b.slug} className="bg-ink">
-              <Link href={`/${lang}/shop?brand=${b.slug}`} className="block px-8 py-14 font-display text-3xl transition hover:bg-ink-2 hover:text-champagne">
+              <Link href={`/${lang}/houses/${b.slug}`} className="block px-8 py-14 font-display text-3xl transition hover:bg-ink-2 hover:text-champagne">
                 {L(b, "name", lang)}
               </Link>
             </li>
