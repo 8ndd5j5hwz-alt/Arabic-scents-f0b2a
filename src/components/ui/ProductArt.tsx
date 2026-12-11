@@ -31,7 +31,7 @@ export function ProductArt({
   const bottom = b.shape === "tall" ? 208 : 204;
   const liquidTop = bottom - (bottom - top) * b.fill;
   return (
-    <div className={`relative isolate overflow-hidden bg-[radial-gradient(ellipse_at_50%_35%,#2a1f17_0%,#120e0b_55%,#080808_100%)] ${className}`}>
+    <div className={`relative isolate overflow-hidden bg-[radial-gradient(ellipse_at_50%_35%,#2a1f17_0%,#120e0b_55%,#0e0906_100%)] ${className}`}>
       <svg viewBox="0 0 200 260" className="absolute inset-0 h-full w-full" role="img" aria-label={label}>
         <defs>
           <linearGradient id={`${id}-l`} x1="0" x2="0" y1="0" y2="1">

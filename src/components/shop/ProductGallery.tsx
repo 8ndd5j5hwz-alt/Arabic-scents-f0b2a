@@ -1,11 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
 import { Box } from "lucide-react";
 import type { BottleStyle, MediaItem } from "@/lib/db/schema";
 import { useStore } from "@/components/providers/StoreProvider";
 import { ProductArt } from "@/components/ui/ProductArt";
+import { ProductImage } from "./ProductImage";
 import { ProductViewer } from "@/components/three/ProductViewer";
 import { CinematicVideo } from "@/components/video/CinematicVideo";
 
@@ -31,8 +31,10 @@ export function ProductGallery({
   const slides: Slide[] = [
     ...(images.length ? images.map((img) => ({ kind: "image" as const, img })) : [{ kind: "art" as const }]),
     ...(videoMp4 || videoWebm ? [{ kind: "video" as const }] : []),
-    { kind: "3d" as const },
+    // The 3D viewer is only offered for a real model of this bottle, or when no photography exists yet.
+    ...(modelUrl || !images.length ? [{ kind: "3d" as const }] : []),
   ];
+  const has3d = slides.some((x) => x.kind === "3d");
   const [i, setI] = useState(0);
   const s = slides[i];
 
@@ -48,9 +50,7 @@ export function ProductGallery({
             className={`relative aspect-square w-20 shrink-0 overflow-hidden border transition ${i === k ? "border-gold" : "border-line opacity-70 hover:opacity-100"}`}
           >
             {sl.kind === "image" ? (
-              <div className="relative h-full w-full bg-[#ece6db]">
-                <Image src={sl.img.url} alt="" fill sizes="80px" className="object-contain p-1" />
-              </div>
+              <ProductImage image={sl.img} bottle={bottle} alt="" placeholderLabel="" sizes="80px" className="h-full w-full" />
             ) : sl.kind === "art" ? (
               <ProductArt bottle={bottle} label="" showLabel={false} className="h-full w-full" />
             ) : (
@@ -70,9 +70,15 @@ export function ProductGallery({
       </div>
       <div className="relative flex-1">
         {s.kind === "image" && (
-          <div className="relative aspect-[4/5] overflow-hidden bg-white md:aspect-square">
-            <Image src={s.img.url} alt={locale === "ar" ? s.img.altAr : s.img.altEn} fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-contain p-[7%]" />
-          </div>
+          <ProductImage
+            image={s.img}
+            bottle={bottle}
+            alt={locale === "ar" ? s.img.altAr : s.img.altEn}
+            placeholderLabel={t.product.placeholderImage}
+            sizes="(min-width:1024px) 50vw, 100vw"
+            priority
+            className="aspect-[4/5] rounded-[4px] border border-line md:aspect-square"
+          />
         )}
         {s.kind === "art" && <ProductArt bottle={bottle} label={t.product.placeholderImage} className="aspect-[4/5] md:aspect-square" />}
         {s.kind === "video" && (
@@ -81,7 +87,7 @@ export function ProductGallery({
           </div>
         )}
         {s.kind === "3d" && <ProductViewer bottle={bottle} modelUrl={modelUrl} name={name} brand={brand} />}
-        {s.kind !== "3d" && (
+        {s.kind !== "3d" && has3d && (
           <button type="button" onClick={() => setI(slides.length - 1)} className="btn btn-ghost absolute bottom-4 end-4 min-h-10 bg-ink/60 px-4 backdrop-blur">
             <Box className="h-4 w-4" strokeWidth={1.3} /> {t.product.view3d}
           </button>

@@ -25,10 +25,10 @@ export function Footer({
   const placeholderContact = !settings.storeEmail || settings.storeEmail.endsWith("example.com");
 
   return (
-    <footer className="relative border-t border-line bg-ink pt-24" role="contentinfo">
+    <footer className="relative border-t border-line bg-ink-2/60 pt-16" role="contentinfo">
       <div className="container-luxe">
         <div className="flex flex-col items-center text-center">
-          <Image src="/assets/brand/lockup-ivory.webp" alt={t.brand.name} width={1878} height={1294} className="h-28 w-auto" />
+          <Image src="/assets/brand/lockup-ivory.webp" alt={t.brand.name} width={1878} height={1294} className="h-24 w-auto" />
           <StarDivider className="mt-10" />
         </div>
         <div className="mt-16 grid gap-12 border-b border-line pb-16 sm:grid-cols-2 lg:grid-cols-4">
@@ -60,13 +60,18 @@ export function Footer({
             </ul>
           </div>
           <div>
-            <h2 className="eyebrow mb-6">{t.contact.info}</h2>
-            <address className="space-y-2 text-sm not-italic text-ivory-dim">
+            <h2 className="eyebrow mb-6">{t.footer.follow}</h2>
+            {!placeholderContact && (<address className="space-y-2 text-sm not-italic text-ivory-dim">
               <p><a className="hover:text-ivory" href={`mailto:${settings.storeEmail}`}>{settings.storeEmail}</a></p>
               <p dir="ltr" className="rtl:text-right"><a className="hover:text-ivory" href={`tel:${settings.storePhone?.replace(/\s/g, "")}`}>{settings.storePhone}</a></p>
               <p>{settings.storeAddress}</p>
-              {placeholderContact && <p className="text-xs text-gold/70">{t.footer.placeholderNotice}</p>}
-            </address>
+            </address>)}
+            {placeholderContact && (
+              <ul className="space-y-3 text-sm text-ivory-dim">
+                <li><Link className="hover:text-ivory" href={`${base}/contact`}>{t.footer.contact}</Link></li>
+                {settings.whatsapp && <li><a className="hover:text-ivory" href={`https://wa.me/${settings.whatsapp.replace(/[^0-9]/g, "")}`}>WhatsApp</a></li>}
+              </ul>
+            )}
             {socials.length > 0 && (
               <>
                 <h2 className="eyebrow mb-4 mt-8">{t.footer.follow}</h2>

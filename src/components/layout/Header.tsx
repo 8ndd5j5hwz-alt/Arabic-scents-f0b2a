@@ -41,7 +41,7 @@ export function Header({
     document.documentElement.style.overflow = mobile ? "hidden" : "";
   }, [mobile]);
 
-  const solid = scrolled || !isHome || open !== null;
+  const solid = true; // mockup: header is always a solid dark bar
   const shopLinks: NavLink[] = [
     { href: `${base}/shop`, label: t.nav.shopAll },
     { href: `${base}/shop?sort=featured`, label: t.nav.newArrivals },
@@ -56,7 +56,7 @@ export function Header({
       <header
         className={`sticky top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-700 ${
           solid ? "border-b border-line bg-ink/92 backdrop-blur-xl" : "border-b border-transparent bg-transparent"
-        } ${isHome ? "-mb-[88px]" : ""}`}
+        }`}
         onMouseLeave={() => setOpen(null)}
       >
         <div className="container-luxe flex h-[88px] items-center justify-between gap-6">

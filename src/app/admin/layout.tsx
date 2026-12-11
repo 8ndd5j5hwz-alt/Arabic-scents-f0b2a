@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
   icons: { icon: "/icon.png" },
 };
-export const viewport: Viewport = { themeColor: "#080808" };
+export const viewport: Viewport = { themeColor: "#0e0906" };
 
 export default function AdminRoot({ children }: { children: React.ReactNode }) {
   return (

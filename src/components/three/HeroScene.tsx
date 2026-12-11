@@ -112,8 +112,8 @@ export default function HeroScene({
       aria-hidden="true"
     >
       <PerformanceMonitor onDecline={() => setDpr(1)} onIncline={() => setDpr(quality === "high" ? 1.7 : 1.2)} />
-      {withEnvironment && <color attach="background" args={["#080808"]} />}
-      {withEnvironment && <fog attach="fog" args={["#080808", 7.5, 20]} />}
+      {withEnvironment && <color attach="background" args={["#0e0906"]} />}
+      {withEnvironment && <fog attach="fog" args={["#0e0906", 7.5, 20]} />}
       <Rig intro={intro} progress={progress} reduced={reduced} />
       <Lights intro={intro} progress={progress} />
       <EnvFade intro={intro} />

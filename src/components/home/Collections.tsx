@@ -2,12 +2,10 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useStore } from "@/components/providers/StoreProvider";
 import { ProceduralFilm } from "@/components/video/ProceduralFilm";
-import { CinematicVideo } from "@/components/video/CinematicVideo";
-import { RevealText } from "@/components/ui/Reveal";
+import { COLLECTION_COVER } from "@/lib/editorial";
 
 export type CollectionCard = {
   slug: string;
@@ -61,60 +59,34 @@ export function CollectionMotif({ theme, className = "" }: { theme: CollectionCa
 
 export function CollectionsShowcase({ items, eyebrow, title }: { items: CollectionCard[]; eyebrow: string; title: string }) {
   const { t, locale } = useStore();
-  const [active, setActive] = useState(0);
   return (
-    <section className="relative py-28 md:py-40" aria-labelledby="collections-title">
+    <section className="relative border-y border-line/60 bg-ink-2/60 py-10 md:py-14" aria-label={title}>
       <div className="container-luxe">
-        <div className="mb-14 flex flex-wrap items-end justify-between gap-6">
-          <div>
-            <p className="eyebrow">{eyebrow}</p>
-            <RevealText as="h2" text={title} className="display-caps mt-4 text-[length:var(--text-h2)] leading-none" />
-          </div>
-          <Link href={`/${locale}/collections`} className="link-luxe text-xs uppercase tracking-[0.2em] text-champagne rtl:tracking-normal">
-            {t.home.viewAll}
-          </Link>
-        </div>
-        <div className="flex h-auto flex-col gap-3 lg:h-[78vh] lg:flex-row" id="collections-title">
-          {items.map((c, i) => {
-            const open = active === i;
-            const variant = c.theme === "special" ? "campaign" : c.theme;
+        <h2 className="sr-only">{title}</h2>
+        <p className="sr-only">{eyebrow}</p>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+          {items.map((c) => {
+            const cover = c.image ?? COLLECTION_COVER[c.theme] ?? null;
             return (
               <Link
                 key={c.slug}
                 href={`/${locale}/collections/${c.slug}`}
-                onMouseEnter={() => setActive(i)}
-                onFocus={() => setActive(i)}
-                className={`group relative isolate min-h-[340px] overflow-hidden border border-line transition-[flex-grow] duration-[1.1s] ease-[cubic-bezier(.22,1,.36,1)] lg:min-h-0 ${
-                  open ? "lg:flex-[3.2]" : "lg:flex-1"
-                }`}
+                className="panel group relative flex h-32 items-stretch overflow-hidden transition duration-500 hover:border-gold/70 hover:shadow-[0_0_40px_-12px_rgba(214,150,70,.55)] md:h-36"
               >
-                <div className="absolute inset-0 -z-10 transition-transform duration-[1.6s] group-hover:scale-105">
-                  {c.videoMp4 || c.videoWebm ? (
-                    <CinematicVideo mp4={c.videoMp4} webm={c.videoWebm} poster={c.image} label={c.name} background />
-                  ) : c.image ? (
-                    <Image src={c.image} alt="" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+                <div className="relative w-[48%] shrink-0 overflow-hidden">
+                  {cover ? (
+                    <Image src={cover} alt="" fill sizes="(min-width:1024px) 12vw, 45vw" className="object-cover transition-transform duration-[1.4s] group-hover:scale-110" />
                   ) : (
-                    <ProceduralFilm variant={variant} label={t.common.videoPlaceholder} showLabel={false} />
+                    <ProceduralFilm variant={c.theme === "special" ? "campaign" : c.theme} label={t.common.videoPlaceholder} showLabel={false} />
                   )}
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#1d140c] rtl:bg-gradient-to-l" />
                 </div>
-                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/40 to-ink/10" />
-                <div className="flex h-full flex-col justify-between p-7 md:p-9">
-                  <div className="flex items-start justify-between">
-                    <span className="eyebrow">0{i + 1}</span>
-                    <CollectionMotif theme={c.theme} className="h-14 w-14 text-gold/70 transition duration-700 group-hover:rotate-[22.5deg] group-hover:text-champagne" />
-                  </div>
-                  <div>
-                    <h3 className={`font-display text-4xl leading-none text-ivory transition-all duration-700 md:text-5xl ${open ? "" : "lg:text-3xl"}`}>{c.name}</h3>
-                    <div className={`grid transition-all duration-700 ${open ? "mt-4 grid-rows-[1fr] opacity-100" : "grid-rows-[1fr] opacity-100 lg:grid-rows-[0fr] lg:opacity-0"}`}>
-                      <div className="overflow-hidden">
-                        <p className="font-display text-xl italic text-champagne rtl:not-italic">{c.tagline}</p>
-                        <p className="mt-3 max-w-md text-sm leading-relaxed text-ivory/70">{c.description}</p>
-                        <span className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-ivory rtl:tracking-normal">
-                          {t.home.explore} · {c.count} <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" />
-                        </span>
-                      </div>
-                    </div>
-                  </div>
+                <div className="flex flex-1 flex-col justify-center gap-1 px-4">
+                  <h3 className="font-display text-[1.35rem] leading-tight text-ivory md:text-2xl">{c.name}</h3>
+                  <span className="inline-flex items-center gap-1.5 text-xs text-champagne/90">
+                    {t.home.explore} <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
+                  </span>
+                  <span className="text-[0.7rem] text-ivory-dim">{t.houses.fragrances.replace("{n}", String(c.count))}</span>
                 </div>
               </Link>
             );

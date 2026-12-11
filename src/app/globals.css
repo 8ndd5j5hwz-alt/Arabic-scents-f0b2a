@@ -2,15 +2,15 @@
 
 /* ───────────────────────── ARABIC SCENTS — design tokens ───────────────────────── */
 @theme {
-  --color-ink: #080808;
-  --color-ink-2: #15110e;
-  --color-ink-3: #1e1813;
-  --color-ivory: #f2eee5;
-  --color-ivory-dim: #bdb6a8;
-  --color-gold: #b89a62;
-  --color-champagne: #d6c19a;
+  --color-ink: #0e0906;
+  --color-ink-2: #1a120b;
+  --color-ink-3: #261a10;
+  --color-ivory: #f3e6cc;
+  --color-ivory-dim: #bfae90;
+  --color-gold: #c9a063;
+  --color-champagne: #e6c78e;
   --color-oud: #38271f;
-  --color-line: rgb(184 154 98 / 0.22);
+  --color-line: rgb(201 160 99 / 0.3);
   --color-danger: #d27a6b;
   --color-success: #a9b98a;
 
@@ -150,12 +150,12 @@
   .btn:disabled { opacity: 0.45; pointer-events: none; }
 
   /* Guide §05: gold is for threads & small details only, never large fills */
-  .btn-gold { background: var(--color-ivory); color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-gold); }
-  .btn-gold::before { background: var(--color-champagne); }
-  .btn-ghost { border: 1px solid rgb(214 193 154 / 0.45); color: var(--color-ivory); }
-  .btn-ghost::before { background: var(--color-ivory); }
-  .btn-ghost:hover { color: var(--color-ink); border-color: var(--color-ivory); }
-  .btn-ivory { background: transparent; color: var(--color-champagne); border: 1px solid var(--color-gold); }
+  .btn-gold { background: linear-gradient(180deg, #e2bd7f 0%, #c99a55 55%, #a87b3c 100%); color: #1a0f06; box-shadow: inset 0 1px 0 rgb(255 240 210 / 0.45), 0 8px 24px -10px rgb(201 140 62 / 0.6); border-radius: 3px; font-weight: 600; }
+  .btn-gold::before { background: linear-gradient(180deg, #f0d39b, #d6aa63); }
+  .btn-ghost { border: 1px solid rgb(201 160 99 / 0.75); color: var(--color-ivory); border-radius: 3px; }
+  .btn-ghost::before { background: rgb(201 160 99 / 0.16); }
+  .btn-ghost:hover { border-color: var(--color-champagne); }
+  .btn-ivory { background: transparent; color: var(--color-champagne); border: 1px solid var(--color-gold); border-radius: 3px; }
   .btn-ivory::before { background: rgb(184 154 98 / 0.14); }
 
   .link-luxe {
@@ -220,6 +220,13 @@
   }
   .prose-luxe p { margin-bottom: 1.1em; line-height: 1.85; color: rgb(242 238 229 / 0.78); }
   .prose-luxe h3 { margin: 2em 0 0.6em; font-size: 1.6rem; color: var(--color-champagne); }
+  /* Mockup surfaces: warm lit panels framed by thin antique-gold lines */
+  .panel { background: linear-gradient(180deg, rgb(38 26 16 / 0.85), rgb(20 13 8 / 0.92)); border: 1px solid var(--color-line); border-radius: 4px; }
+  .warm-glow { background: radial-gradient(ellipse at 70% 45%, rgb(214 140 60 / 0.28) 0%, rgb(90 52 24 / 0.22) 35%, transparent 70%); }
+  .arch { border-radius: 999px 999px 0 0 / 46% 46% 0 0; }
+  .title-rule { display: flex; align-items: center; gap: 1.25rem; }
+  .title-rule::before, .title-rule::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--color-gold)); max-width: 9rem; }
+  .title-rule::after { transform: scaleX(-1); }
   .no-scrollbar::-webkit-scrollbar { display: none; }
   .no-scrollbar { scrollbar-width: none; }
 }

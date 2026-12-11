@@ -1,48 +1,41 @@
 import { notFound } from "next/navigation";
 import { getDictionary, isLocale, L } from "@/lib/i18n";
-import { getBanners, getCollections, getContent, getLatestApprovedReviews, getSettings, listProducts } from "@/lib/data";
+import { getBanners, getCollections, getContent, listProducts } from "@/lib/data";
 import { Hero } from "@/components/home/Hero";
 import { CollectionsShowcase } from "@/components/home/Collections";
-import {
-  ArtOfOudTeaser,
-  BrandStory,
-  Campaign,
-  GiftExperience,
-  InstagramGallery,
-  Newsletter,
-  SignatureExperience,
-  SignatureScents,
-  Testimonials,
-} from "@/components/home/Sections";
+import { HeritageSplit, OudBanner, Pillars, SignatureShelf } from "@/components/home/Mockup";
+import { DARK_SHOTS, HERO_FILES, HERO_SHOTS, MOCKUP, numOf } from "@/lib/editorial";
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const t = getDictionary(lang);
-  const [heroB, campaignB, giftB, collections, featured, content, reviews, settings, gallery] = await Promise.all([
+  const [heroB, collections, all, content] = await Promise.all([
     getBanners("hero"),
-    getBanners("campaign"),
-    getBanners("gift"),
     getCollections(),
-    listProducts({ featuredOnly: true, limit: 12 }, lang),
-    getContent(["brand-story", "art-of-oud", "oud-origins", "oud-ritual", "oud-character"]),
-    getLatestApprovedReviews(3),
-    getSettings(),
-    listProducts({ limit: 6, sort: "newest" }, lang),
+    listProducts({ limit: 200 }, lang),
+    getContent(["brand-story", "art-of-oud"]),
   ]);
   const hero = heroB[0];
-  const campaign = campaignB[0];
-  const gift = giftB[0];
   const story = content["brand-story"];
   const oud = content["art-of-oud"];
-  const exp =
-    lang === "ar"
-      ? ["زجاج متعدد الأوجه", "غطاء على شكل تاج", "نجمة ثمانية من قلب الهوية"]
-      : ["Faceted octagonal glass", "Crown-shaped cap", "The eight-point star of the house"];
+
+  // Real catalogue photography: hero slides and a shelf of the houses' cinematic shots.
+  const bySlugNum = new Map(all.items.map((p) => [numOf(p.slug), p]));
+  const slides = HERO_SHOTS.flatMap((n) => {
+    const p = bySlugNum.get(n);
+    return p ? [{ src: HERO_FILES[n], name: p.name, brand: p.brand, href: `/products/${p.slug}` }] : [];
+  });
+  const shelf = all.items
+    .map((p) => ({ p, dark: p.images.find((im) => DARK_SHOTS.has(im.url)) }))
+    .sort((a, b) => Number(!!b.dark) - Number(!!a.dark) || Number(!!b.p.image) - Number(!!a.p.image))
+    .slice(0, 12)
+    .map(({ p, dark }) => (dark ? { ...p, image: dark } : p));
 
   return (
     <>
       <Hero
+        slides={slides}
         c={{
           title: hero ? L(hero, "title", lang) : t.brand.name,
           subtitle: hero ? L(hero, "subtitle", lang) : "",
@@ -69,55 +62,10 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           videoWebm: c.videoWebm,
         }))}
       />
-      <SignatureScents items={featured.items} eyebrow={t.home.signatureEyebrow} title={t.home.signatureTitle} />
-      {story && (
-        <BrandStory
-          title={L(story, "title", lang)}
-          body={L(story, "body", lang)}
-          media={{ image: story.imageUrl, videoMp4: story.videoMp4 }}
-          cta={t.home.storyCta}
-        />
-      )}
-      {campaign && (
-        <Campaign
-          eyebrow={L(campaign, "subtitle", lang) || t.home.campaignEyebrow}
-          title={L(campaign, "title", lang)}
-          body={L(campaign, "body", lang)}
-          cta={L(campaign, "cta", lang)}
-          href={campaign.href}
-          media={{ image: campaign.imageUrl, videoMp4: campaign.videoMp4, videoWebm: campaign.videoWebm }}
-        />
-      )}
-      {oud && (
-        <ArtOfOudTeaser
-          eyebrow={t.home.oudEyebrow}
-          title={L(oud, "title", lang)}
-          intro={L(oud, "body", lang)}
-          chapters={["oud-origins", "oud-ritual", "oud-character"].map((k) => ({ title: L(content[k]!, "title", lang), body: L(content[k]!, "body", lang) })).filter((c) => c.title)}
-          media={{ image: oud.imageUrl, videoMp4: oud.videoMp4 }}
-          cta={t.home.oudCta}
-        />
-      )}
-      <SignatureExperience eyebrow={t.home.experienceEyebrow} title={t.home.experienceTitle} body={t.home.experienceBody} steps={exp} products={featured.items.slice(2)} />
-      {gift && (
-        <GiftExperience
-          eyebrow={t.home.giftEyebrow}
-          title={L(gift, "title", lang)}
-          subtitle={L(gift, "subtitle", lang)}
-          body={L(gift, "body", lang)}
-          cta={L(gift, "cta", lang)}
-          href={gift.href}
-          image={gift.imageUrl}
-        />
-      )}
-      <Testimonials
-        eyebrow={t.home.testimonialsEyebrow}
-        title={t.home.testimonialsTitle}
-        empty={t.home.testimonialsEmpty}
-        items={reviews.map(({ r, nameAr, nameEn, slug }) => ({ id: r.id, author: r.authorName, rating: r.rating, body: r.body, product: lang === "ar" ? nameAr : nameEn, slug }))}
-      />
-      <InstagramGallery handle={settings.instagram ?? ""} items={gallery.items} eyebrow={t.home.instagramEyebrow} title={t.home.instagramTitle} follow={t.home.instagramFollow} />
-      <Newsletter eyebrow={t.home.newsletterEyebrow} title={t.home.newsletterTitle} />
+      <SignatureShelf items={shelf} eyebrow={t.home.signatureEyebrow} title={t.home.signatureTitle} />
+      {story && <HeritageSplit title={L(story, "title", lang)} body={L(story, "body", lang)} image={story.imageUrl || MOCKUP.heritageArch} cta={t.home.storyCta} />}
+      <Pillars />
+      {oud && <OudBanner title={L(oud, "title", lang)} body={L(oud, "body", lang)} image={oud.imageUrl || MOCKUP.oudBanner} cta={t.home.oudCta} />}
     </>
   );
 }

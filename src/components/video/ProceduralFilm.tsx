@@ -37,7 +37,7 @@ export function ProceduralFilm({
   const [glow, deep, smoke] = tones[variant];
   return (
     <div ref={ref} className={`relative isolate h-full w-full overflow-hidden bg-ink ${className}`} data-playing={on} aria-hidden={!showLabel}>
-      <div className="absolute inset-0" style={{ background: `radial-gradient(ellipse at 60% 30%, ${glow} 0%, ${deep} 45%, #080808 85%)` }} />
+      <div className="absolute inset-0" style={{ background: `radial-gradient(ellipse at 60% 30%, ${glow} 0%, ${deep} 45%, #0e0906 85%)` }} />
       {/* light passing through geometric screens */}
       <div className="pf-beams absolute -inset-[20%]">
         {[0, 1, 2, 3, 4].map((i) => (
