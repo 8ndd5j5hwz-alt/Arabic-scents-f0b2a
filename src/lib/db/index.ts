@@ -12,7 +12,7 @@ export type DB = PostgresJsDatabase<typeof schema>;
 const g = globalThis as unknown as { __asDb?: Promise<DB> };
 
 async function create(): Promise<DB> {
-  const url = process.env.DATABASE_URL;
+  const url = process.env.DATABASE_URL || process.env.POSTGRES_URL;
   if (url) {
     const postgres = (await import("postgres")).default;
     const client = postgres(url, { max: Number(process.env.DATABASE_POOL_SIZE ?? 5), prepare: false });
