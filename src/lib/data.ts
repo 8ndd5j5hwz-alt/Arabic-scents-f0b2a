@@ -185,7 +185,8 @@ export async function listProducts(f: ProductFilters, l: Locale) {
       )!,
     );
   }
-  const minPrice = sql<number | null>`(select min(${variants.price}) from ${variants} where ${variants.productId} = ${products.id} and ${variants.price} > 0)`;
+  // Raw column names: inside relational queries drizzle re-aliases table references.
+  const minPrice = sql<number | null>`(select min(v.price) from variants v where v.product_id = ${products.id} and v.price > 0)`;
   if (f.min != null) where.push(sql`${minPrice} >= ${Math.round(f.min * 100)}`);
   if (f.max != null) where.push(sql`${minPrice} <= ${Math.round(f.max * 100)}`);
 

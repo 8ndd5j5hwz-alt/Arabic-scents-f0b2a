@@ -11,7 +11,8 @@
     "db:setup": "tsx --env-file-if-exists=.env.local scripts/db-setup.ts",
     "typecheck": "tsc --noEmit",
     "vercel-build": "next build",
-    "db:snapshot": "tsx scripts/db-snapshot.ts"
+    "db:snapshot": "tsx scripts/db-snapshot.ts",
+    "build:cf": "STATIC_EXPORT=1 NEXT_PUBLIC_STATIC=1 next build && node scripts/static-export.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",

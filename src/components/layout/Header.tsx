@@ -107,9 +107,9 @@ export function Header({
             <IconBtn label={t.nav.search} onClick={() => setSearchOpen(true)}>
               <Search className="h-[18px] w-[18px]" strokeWidth={1.3} />
             </IconBtn>
-            <Link href={`${base}/account`} className="hidden h-10 w-10 place-items-center text-ivory transition hover:text-gold sm:grid" aria-label={t.nav.account}>
+            {process.env.NEXT_PUBLIC_STATIC !== "1" && <Link href={`${base}/account`} className="hidden h-10 w-10 place-items-center text-ivory transition hover:text-gold sm:grid" aria-label={t.nav.account}>
               <User className="h-[18px] w-[18px]" strokeWidth={1.3} />
-            </Link>
+            </Link>}
             <Link href={`${base}/wishlist`} className="relative hidden h-10 w-10 place-items-center text-ivory transition hover:text-gold sm:grid" aria-label={t.nav.wishlist}>
               <Heart className="h-[18px] w-[18px]" strokeWidth={1.3} />
               {hydrated && wishlist.length > 0 && <Badge n={wishlist.length} />}
@@ -217,7 +217,7 @@ export function Header({
                   { href: `${base}/about`, label: t.nav.about },
                   { href: `${base}/art-of-oud`, label: t.nav.artOfOud },
                   { href: `${base}/wishlist`, label: t.nav.wishlist },
-                  { href: `${base}/account`, label: t.nav.account },
+                  ...(process.env.NEXT_PUBLIC_STATIC === "1" ? [] : [{ href: `${base}/account`, label: t.nav.account }]),
                 ].map((l, i) => (
                   <motion.li key={l.href} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.05 * i + 0.1 }}>
                     <Link href={l.href} className="font-display text-4xl text-ivory">

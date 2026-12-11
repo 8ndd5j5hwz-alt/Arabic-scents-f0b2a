@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
     "/**": ["./data/preview-db.tar.gz", "./node_modules/@electric-sql/pglite/dist/*.{wasm,data}"],
   },
   images: {
+    // Static Cloudflare build: images are served as files, no optimisation server.
+    unoptimized: process.env.STATIC_EXPORT === "1",
     formats: ["image/avif", "image/webp"],
     remotePatterns: process.env.NEXT_PUBLIC_MEDIA_HOST
       ? [{ protocol: "https", hostname: process.env.NEXT_PUBLIC_MEDIA_HOST }]
