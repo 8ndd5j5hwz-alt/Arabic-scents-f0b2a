@@ -70,7 +70,7 @@ export function ProductGallery({
       </div>
       <div className="relative flex-1">
         {s.kind === "image" && (
-          <div className="relative aspect-[4/5] overflow-hidden bg-[radial-gradient(ellipse_at_50%_40%,#f4efe6_0%,#e3dccf_100%)] md:aspect-square">
+          <div className="relative aspect-[4/5] overflow-hidden bg-white md:aspect-square">
             <Image src={s.img.url} alt={locale === "ar" ? s.img.altAr : s.img.altEn} fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-contain p-[7%]" />
           </div>
         )}

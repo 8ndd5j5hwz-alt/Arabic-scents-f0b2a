@@ -73,7 +73,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "001_01.png",
+     "file": "001_01.jpg",
      "folder": "perfume-assets/001",
      "archive": "part1"
     }
@@ -207,7 +207,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "003_01.png",
+     "file": "003_01.jpg",
      "folder": "perfume-assets/003",
      "archive": "part1"
     }
@@ -392,7 +392,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "006_01.png",
+     "file": "006_01.jpg",
      "folder": "perfume-assets/006",
      "archive": "part1"
     }
@@ -520,7 +520,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "008_01.webp",
+     "file": "008_01.jpg",
      "folder": "perfume-assets/008",
      "archive": "part1"
     }
@@ -650,7 +650,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "010_01.png",
+     "file": "010_01.jpg",
      "folder": "perfume-assets/010",
      "archive": "part1"
     }
@@ -709,7 +709,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "011_01.png",
+     "file": "011_01.jpg",
      "folder": "perfume-assets/011",
      "archive": "part1"
     }
@@ -780,7 +780,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "012_01.png",
+     "file": "012_01.jpg",
      "folder": "perfume-assets/012",
      "archive": "part1"
     }
@@ -849,7 +849,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "013_01.webp",
+     "file": "013_01.jpg",
      "folder": "perfume-assets/013",
      "archive": "part1"
     }
@@ -918,7 +918,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "014_01.png",
+     "file": "014_01.jpg",
      "folder": "perfume-assets/014",
      "archive": "part1"
     }
@@ -1046,7 +1046,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "016_01.png",
+     "file": "016_01.jpg",
      "folder": "perfume-assets/016",
      "archive": "part1"
     }
@@ -1109,7 +1109,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "017_01.png",
+     "file": "017_01.jpg",
      "folder": "perfume-assets/017",
      "archive": "part1"
     }
@@ -1180,7 +1180,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "018_01.png",
+     "file": "018_01.jpg",
      "folder": "perfume-assets/018",
      "archive": "part1"
     }
@@ -1245,7 +1245,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "019_01.png",
+     "file": "019_01.jpg",
      "folder": "perfume-assets/019",
      "archive": "part1"
     }
@@ -1310,7 +1310,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "020_01.png",
+     "file": "020_01.jpg",
      "folder": "perfume-assets/020",
      "archive": "part1"
     }
@@ -1520,7 +1520,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "023_01.png",
+     "file": "023_01.jpg",
      "folder": "perfume-assets/023",
      "archive": "part1"
     }
@@ -1791,12 +1791,12 @@
      "archive": "part1"
     },
     {
-     "file": "027_02.png",
+     "file": "027_02.jpg",
      "folder": "perfume-assets/027",
      "archive": "part1"
     },
     {
-     "file": "027_03.png",
+     "file": "027_03.jpg",
      "folder": "perfume-assets/027",
      "archive": "part1"
     }
@@ -2007,7 +2007,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "030_01.png",
+     "file": "030_01.jpg",
      "folder": "perfume-assets/030",
      "archive": "part1"
     }
@@ -2080,7 +2080,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "031_01.png",
+     "file": "031_01.jpg",
      "folder": "perfume-assets/031",
      "archive": "part1"
     }
@@ -2226,7 +2226,7 @@
    "accordAr": null,
    "images": [
     {
-     "file": "033_01.png",
+     "file": "033_01.jpg",
      "folder": "perfume-assets/033",
      "archive": "part1"
     }
@@ -2493,12 +2493,12 @@
      "archive": "part1"
     },
     {
-     "file": "037_02.png",
+     "file": "037_02.jpg",
      "folder": "perfume-assets/037",
      "archive": "part1"
     },
     {
-     "file": "037_03.png",
+     "file": "037_03.jpg",
      "folder": "perfume-assets/037",
      "archive": "part1"
     }
@@ -2790,7 +2790,7 @@
      "archive": "part1"
     },
     {
-     "file": "041_02.png",
+     "file": "041_02.jpg",
      "folder": "perfume-assets/041",
      "archive": "part1"
     }
@@ -3212,12 +3212,12 @@
      "archive": "part1"
     },
     {
-     "file": "047_03.png",
+     "file": "047_03.jpg",
      "folder": "perfume-assets/047",
      "archive": "part1"
     },
     {
-     "file": "047_04.png",
+     "file": "047_04.jpg",
      "folder": "perfume-assets/047",
      "archive": "part1"
     }
@@ -3289,7 +3289,7 @@
      "archive": "part1"
     },
     {
-     "file": "048_02.png",
+     "file": "048_02.jpg",
      "folder": "perfume-assets/048",
      "archive": "part1"
     }
@@ -5393,7 +5393,7 @@
      "archive": "part2"
     },
     {
-     "file": "077_06.png",
+     "file": "077_06.jpg",
      "folder": "perfume-assets/077",
      "archive": "part2"
     }
@@ -7034,7 +7034,7 @@
      "archive": "part2"
     },
     {
-     "file": "097_03.png",
+     "file": "097_03.jpg",
      "folder": "perfume-assets/097",
      "archive": "part2"
     },
@@ -7106,22 +7106,22 @@
    "accordAr": null,
    "images": [
     {
-     "file": "098_01.webp",
+     "file": "098_01.jpg",
      "folder": "perfume-assets/098",
      "archive": "part2"
     },
     {
-     "file": "098_02.webp",
+     "file": "098_02.jpg",
      "folder": "perfume-assets/098",
      "archive": "part2"
     },
     {
-     "file": "098_03.webp",
+     "file": "098_03.jpg",
      "folder": "perfume-assets/098",
      "archive": "part2"
     },
     {
-     "file": "098_04.webp",
+     "file": "098_04.jpg",
      "folder": "perfume-assets/098",
      "archive": "part2"
     }
