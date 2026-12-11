@@ -74,13 +74,28 @@ export default async function ProductPage({ params }: P) {
       : {}),
   };
 
+  // Ingredient imagery from the brand moodboard (visual direction, matched to the note names).
+  const ING: [RegExp, string][] = [
+    [/oud|agarwood|عود/i, "oud"],
+    [/amber|عنبر|كهرمان/i, "amber"],
+    [/saffron|زعفران/i, "saffron"],
+    [/jasmine|ياسمين/i, "jasmine"],
+    [/frankincense|incense|olibanum|لبان|بخور/i, "frankincense"],
+  ];
+  const ingOf = (notes: string[]) => ING.find(([re]) => notes.some((x) => re.test(x)))?.[1];
   const tier = (label: string, notes: string[], n: number) =>
     notes.length ? (
-      <div className="grid grid-cols-[88px_1fr] items-baseline gap-4 border-t border-line py-5">
+      <div className="grid grid-cols-[88px_1fr_auto] items-center gap-4 border-t border-line py-5">
         <span className="flex items-center gap-2 text-[0.62rem] uppercase tracking-[0.2em] text-gold rtl:text-xs rtl:tracking-normal">
           <span className="inline-block h-px w-4 bg-gold" style={{ width: 6 + n * 6 }} /> {label}
         </span>
         <p className="font-display text-xl leading-snug text-ivory">{notes.join(" · ")}</p>
+        {ingOf(notes) ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`/assets/ingredients/${ingOf(notes)}.webp`} alt="" className="h-14 w-20 rounded-[3px] border border-line object-cover" loading="lazy" />
+        ) : (
+          <span />
+        )}
       </div>
     ) : null;
 
