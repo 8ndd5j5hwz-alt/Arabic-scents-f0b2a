@@ -9,7 +9,7 @@ import type { ProductCardData } from "@/lib/data";
 import { money } from "@/lib/format";
 import { ProductImage } from "@/components/shop/ProductImage";
 import { Pattern } from "@/components/ui/Pattern";
-import { MOCKUP } from "@/lib/editorial";
+import { DARK_SHOTS, MOCKUP } from "@/lib/editorial";
 
 /* ───────────── Signature scents shelf (mockup: "Our Signature Scents") ───────────── */
 export function SignatureShelf({ items, eyebrow, title }: { items: ProductCardData[]; eyebrow: string; title: string }) {
@@ -37,7 +37,7 @@ export function SignatureShelf({ items, eyebrow, title }: { items: ProductCardDa
             <ChevronRight className="h-5 w-5 rtl:-scale-x-100" strokeWidth={1.3} />
           </button>
 
-          <div ref={track} className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth md:mx-14">
+          <div ref={track} className="no-scrollbar relative flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth md:mx-14">
             {items.map((p, k) => {
               const v = p.variants.find((x) => x.price && x.stock > 0) ?? p.variants[0];
               const href = `/${locale}/products/${p.slug}`;
@@ -48,20 +48,24 @@ export function SignatureShelf({ items, eyebrow, title }: { items: ProductCardDa
               };
               return (
                 <article key={p.id} className="group w-[62vw] shrink-0 snap-start sm:w-[38vw] md:w-[calc((100%-3.75rem)/4)]">
-                  <Link href={href} className="block">
-                    <div className="relative">
-                      <ProductImage
-                        image={p.image}
-                        bottle={p.bottle}
-                        alt={p.name}
-                        placeholderLabel={t.product.placeholderImage}
-                        sizes="(min-width:1024px) 22vw, 60vw"
-                        seed={k}
-                        className="arch aspect-[3/4] w-full border border-line transition duration-700 group-hover:border-gold/80"
-                      />
-                      {/* marble ledge */}
-                      <div className="mx-[-6%] h-3 rounded-[2px] bg-gradient-to-b from-[#5b4330] via-[#2c1f15] to-[#140d08] shadow-[0_14px_24px_-8px_rgba(0,0,0,.9)]" />
+                  <Link href={href} className="relative block">
+                    {/* Bottle standing in the lit scene: black studio backgrounds dissolve into the warm light */}
+                    <div className="relative aspect-[3/4] w-full">
+                      <div className="absolute inset-x-[8%] bottom-[6%] top-[18%] rounded-full bg-[radial-gradient(ellipse_at_50%_60%,rgba(214,150,70,.35),transparent_70%)] blur-xl transition-opacity duration-700 group-hover:opacity-100 opacity-70" />
+                      {p.image && DARK_SHOTS.has(p.image.url) ? (
+                        <Image
+                          src={p.image.url}
+                          alt={p.name}
+                          fill
+                          sizes="(min-width:1024px) 22vw, 60vw"
+                          className="object-cover mix-blend-lighten transition-transform duration-[1.2s] [mask-image:radial-gradient(ellipse_50%_58%_at_50%_52%,#000_62%,transparent_100%)] group-hover:scale-[1.04]"
+                        />
+                      ) : (
+                        <ProductImage image={p.image} bottle={p.bottle} alt={p.name} placeholderLabel={t.product.placeholderImage} sizes="(min-width:1024px) 22vw, 60vw" seed={k} className="arch absolute inset-[6%] border border-line" />
+                      )}
                     </div>
+                    {/* continuous marble ledge (cards are 1.25rem apart: -0.625rem each side joins them) */}
+                    <div className="-mx-2.5 h-4 bg-[linear-gradient(180deg,#7a5b3e_0%,#3d2c1e_30%,#1c130c_100%)] shadow-[0_18px_26px_-8px_rgba(0,0,0,.95)]" />
                   </Link>
                   <div className="mt-4 text-center">
                     <h3 className="font-display text-[1.35rem] leading-tight text-ivory">

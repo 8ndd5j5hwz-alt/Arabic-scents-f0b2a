@@ -37,7 +37,7 @@ export const MOCKUP = {
   hero: "/assets/scenes/hero-wide.webp",
   oudBanner: "/assets/mockup/oud-banner.jpg",
   aboutArches: "/assets/scenes/heritage.webp",
-  heritageIncense: "/assets/scenes/sec-censer.webp",
+  heritageIncense: "/assets/scenes/censer-oud.webp",
   heritageArch: "/assets/scenes/heritage.webp",
   collections: {
     oud: "/assets/scenes/col-oud.webp",
