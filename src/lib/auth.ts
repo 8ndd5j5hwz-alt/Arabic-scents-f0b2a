@@ -3,9 +3,11 @@ import { cookies } from "next/headers";
 import { SignJWT, jwtVerify } from "jose";
 import bcrypt from "bcryptjs";
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { eq } from "drizzle-orm";
 import { cache } from "react";
-import { getDb, schema } from "./db";
+import { getDb, isPreview, schema } from "./db";
 
 export const SESSION_COOKIE = "as_session";
 const MAX_AGE = 60 * 60 * 24 * 14; // 14 days
@@ -13,11 +15,23 @@ const MAX_AGE = 60 * 60 * 24 * 14; // 14 days
 export type Role = "customer" | "editor" | "admin";
 export type Session = { userId: string; role: Role; name: string; email: string };
 
+/** Hosted preview without AUTH_SECRET: a stable secret from the site id and the private bundled snapshot. */
+let _preview: string | undefined;
+function previewSecret() {
+  if (!isPreview()) return undefined;
+  if (!_preview) {
+    const file = readFileSync(join(process.cwd(), "data/preview-db.tar.gz"));
+    _preview = createHash("sha256").update(`as-preview:${process.env.SITE_ID ?? ""}:`).update(file).digest("base64");
+  }
+  return _preview;
+}
+
 function secret() {
   // Prefer AUTH_SECRET. If only DATABASE_URL is set (e.g. a quick Vercel preview), derive a stable secret from it.
   const s =
     process.env.AUTH_SECRET ||
-    (process.env.DATABASE_URL ? createHash("sha256").update(`as-session:${process.env.DATABASE_URL}`).digest("base64") : undefined);
+    (process.env.DATABASE_URL ? createHash("sha256").update(`as-session:${process.env.DATABASE_URL}`).digest("base64") : undefined) ||
+    previewSecret();
   if (!s || s.length < 32) {
     if (process.env.NODE_ENV === "production" && process.env.NEXT_PHASE !== "phase-production-build") {
       throw new Error("AUTH_SECRET must be set to a random string of at least 32 characters");

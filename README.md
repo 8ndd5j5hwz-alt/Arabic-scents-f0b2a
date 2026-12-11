@@ -84,3 +84,10 @@ src/app/api/…         search, quick view, quote   src/lib/actions/…      ser
 src/components/three  3D scenes                   src/lib/db             schema, client, seed data
 src/lib/i18n          dictionaries                scripts/               db setup, catalogue import
 ```
+
+## Netlify preview (no database, free, no card)
+
+1. Open https://app.netlify.com/start/deploy?repository=https://github.com/8ndd5j5hwz-alt/Arabic-scents and sign in with GitHub, then tap Deploy.
+2. With no `DATABASE_URL`, the site runs in **preview mode**: it loads the bundled snapshot `data/preview-db.tar.gz` into an in-memory PGlite. Orders and admin edits are NOT kept (they reset when the function restarts). A banner says so.
+3. To go live, set `DATABASE_URL` (e.g. a free Neon Postgres), `AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `NEXT_PUBLIC_SITE_URL` in Netlify env vars and redeploy; run `npm run db:setup` once against that database.
+4. Rebuild the snapshot after catalogue changes: `ADMIN_EMAIL=... ADMIN_PASSWORD=... npm run db:snapshot`.

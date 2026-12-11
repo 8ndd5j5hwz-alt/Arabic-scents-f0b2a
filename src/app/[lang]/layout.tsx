@@ -5,6 +5,7 @@ import "../globals.css";
 import { fontVars } from "@/lib/fonts";
 import { dir, getDictionary, isLocale, L } from "@/lib/i18n";
 import { getBanners, getBrands, getCollections, getSettings } from "@/lib/data";
+import { isPreview } from "@/lib/db";
 import { StoreProvider } from "@/components/providers/StoreProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -68,6 +69,13 @@ export default async function LangLayout({ children, params }: { children: React
               <a href={`/${lang}${announcement[0].href}`} className="hover:text-ivory">
                 {L(announcement[0], "title", lang)}
               </a>
+            </div>
+          )}
+          {isPreview() && (
+            <div className="relative z-[60] border-b border-gold/30 bg-ink py-1.5 text-center text-[0.68rem] text-ivory-dim">
+              {lang === "ar"
+                ? "نسخة معاينة: الطلبات والتعديلات لا تُحفظ بشكل دائم حتى ربط قاعدة البيانات."
+                : "Preview version: orders and edits are not saved permanently until the database is connected."}
             </div>
           )}
           <Header collections={cols} brands={brands.map((b) => ({ slug: b.slug, name: L(b, "name", lang) }))} />

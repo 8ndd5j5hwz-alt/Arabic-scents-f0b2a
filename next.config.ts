@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
   // Classic request-time rendering: storefront data comes from the database on each request.
   cacheComponents: false,
   serverExternalPackages: ["@electric-sql/pglite"],
+  // Ship the preview database snapshot and PGlite's runtime files with every server function.
+  outputFileTracingIncludes: {
+    "/**": ["./data/preview-db.tar.gz", "./node_modules/@electric-sql/pglite/dist/*.{wasm,data}"],
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: process.env.NEXT_PUBLIC_MEDIA_HOST

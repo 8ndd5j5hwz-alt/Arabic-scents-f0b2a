@@ -20,10 +20,24 @@ async function create(): Promise<DB> {
   }
   const { PGlite } = await import("@electric-sql/pglite");
   const { drizzle } = await import("drizzle-orm/pglite");
+  if (isPreview()) {
+    // Hosted preview without Postgres: load the bundled snapshot into memory (changes are not kept).
+    const fs = await import("node:fs");
+    const path = await import("node:path");
+    const file = fs.readFileSync(path.join(process.cwd(), "data/preview-db.tar.gz"));
+    const client = await PGlite.create({ loadDataDir: new Blob([file]) });
+    return drizzle(client, { schema }) as unknown as DB;
+  }
   const dir = process.env.PGLITE_DIR ?? "./.data/pglite";
   (await import("node:fs")).mkdirSync(dir, { recursive: true });
   const client = new PGlite(dir);
   return drizzle(client, { schema }) as unknown as DB;
+}
+
+/** True on a hosted preview that runs on the bundled snapshot database instead of a real Postgres. */
+export function isPreview() {
+  if (process.env.DATABASE_URL || process.env.POSTGRES_URL) return false;
+  return process.env.PREVIEW_DB === "1" || !!process.env.NETLIFY || !!process.env.VERCEL || !!process.env.AWS_LAMBDA_FUNCTION_NAME;
 }
 
 export function getDb(): Promise<DB> {
