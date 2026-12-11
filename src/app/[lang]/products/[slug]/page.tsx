@@ -12,7 +12,7 @@ import { ViewItem } from "@/components/shop/ViewItem";
 import { StarDivider } from "@/components/ui/Pattern";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:3000";
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { lang, slug } = await params;
@@ -117,7 +117,7 @@ export default async function ProductPage({ params }: P) {
           {settings.whatsapp && settings.whatsapp.replace(/\D/g, "").length >= 8 && (
             <a
               href={`https://wa.me/${settings.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
-                fmt(t.whatsapp.message, { name: p.name, url: `${process.env.NEXT_PUBLIC_SITE_URL ?? ""}/${lang}/products/${p.slug}` }),
+                fmt(t.whatsapp.message, { name: p.name, url: `${SITE}/${lang}/products/${p.slug}` }),
               )}`}
               target="_blank"
               rel="noopener noreferrer"

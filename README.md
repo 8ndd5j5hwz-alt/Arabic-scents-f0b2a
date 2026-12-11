@@ -23,6 +23,11 @@ Graphics tier can be forced for testing with `?gfx=high`, `?gfx=low` or `?gfx=no
 
 ## 2. Deploy
 
+### One-click on Render (sign in with GitHub)
+
+Open https://render.com/deploy?repo=https://github.com/8ndd5j5hwz-alt/Arabic-scents , enter `ADMIN_EMAIL` and `ADMIN_PASSWORD`, then Deploy Blueprint. `render.yaml` creates a free Postgres database and the web service; the database is prepared on start. (Render's free Postgres expires after 30 days — upgrade or move to Neon for production.)
+
+
 ### Quick preview on Vercel (about 5 minutes)
 
 1. vercel.com → Add New → Project → import the `Arabic-scents` GitHub repo.

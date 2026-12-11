@@ -3,7 +3,7 @@ import { eq } from "drizzle-orm";
 import { getDb, schema } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:3000";
 const PAGES = ["", "/shop", "/houses", "/collections", "/about", "/art-of-oud", "/contact", "/faq", "/shipping-returns", "/privacy", "/terms"];
 
 function entry(path: string, lastModified?: Date, priority = 0.6): MetadataRoute.Sitemap[number] {

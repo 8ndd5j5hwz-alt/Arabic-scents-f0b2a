@@ -1,0 +1,32 @@
+# One-click deploy on Render: https://render.com/deploy?repo=https://github.com/8ndd5j5hwz-alt/Arabic-scents
+# Creates a free Postgres database and the store web service. The database is set up on each start
+# (migrations, starter content, the 100-perfume catalogue and the admin account; existing data is never overwritten).
+services:
+  - type: web
+    name: arabic-scents
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npx tsx scripts/db-setup.ts && npx next start -p $PORT
+    healthCheckPath: /robots.txt
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: arabic-scents-db
+          property: connectionString
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: STORE_CURRENCY
+        value: AED
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+
+databases:
+  - name: arabic-scents-db
+    plan: free
+    region: frankfurt
